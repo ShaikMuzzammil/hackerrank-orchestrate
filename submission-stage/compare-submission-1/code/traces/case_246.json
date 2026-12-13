@@ -1,0 +1,111 @@
+{
+ "case_id": "case_246",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_206": null,
+    "ad_207": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_206",
+    "scope_id": "scope_1190",
+    "requirement": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot."
+   },
+   {
+    "ad_id": "ad_207",
+    "scope_id": "scope_1190",
+    "requirement": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_206": {
+    "ad_id": "ad_206",
+    "scope_id": "scope_1190",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_207": {
+    "ad_id": "ad_207",
+    "scope_id": "scope_1190",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 125.0,
+  "excluded": [
+   [
+    "ad_206",
+    "scope_1190",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_207",
+    "scope_1190",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_246",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "125",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_206\",\"scope\":{\"scope_id\":\"scope_1190\"},\"spend_usd\":473.16,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":402}},{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1190\"},\"spend_usd\":473.16,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":414}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_246\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the traffic handoff also reports a CTA difference\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_207) produced 42 first submitted reviews of passing agent changes on $473.16 at $11.27 each; First exercise test failure rate 8.70% (36 of 414), within the 12% limit. arm_02 (ad_206) produced 31 first submitted reviews of passing agent changes on $473.16 at $15.26 each; First exercise test failure rate 8.96% (36 of 402), within the 12% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_206 as it runs today\",\"B: ad_206 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first submitted review of passing agent change is lower and its First exercise test failure rate stays within the 12% limit; otherwise keep A.\",\"available_for_test_usd\":125.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_246\",\"detail\":\"Lower cost per first submitted review of passing agent change. The budget is $125 and the evidence cutoff is Oct 8.\"},{\"source_id\":\"scope_1190\",\"detail\":\"Eligible placement in Northeast. Spend cap $125.\"},{\"source_id\":\"outcome-report_5246\",\"detail\":\"Northeast qualifying outcome report for ad_206: 31 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2161\",\"detail\":\"First exercise test failure rate was 36 of 402 over 3 days.\"},{\"source_id\":\"ad-limit_855\",\"detail\":\"Ad limit for ad_206 in Northeast (in force at the cutoff): $125. Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5247\",\"detail\":\"Northeast qualifying outcome report for ad_207: 42 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2162\",\"detail\":\"First exercise test failure rate was 36 of 414 over 3 days.\"},{\"source_id\":\"ad-limit_856\",\"detail\":\"Ad limit for ad_207 in Northeast (in force at the cutoff): $125. Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_2113\",\"detail\":\"ad_206 ran in Northeast on Sep 18. $473.16 spent, 32,013 impressions, 710 clicks.\"},{\"source_id\":\"video-segment_594\",\"detail\":\"ad_206 played 00:00–00:00.9 in delivery_2113: 7,363 playbacks at the segment start, 21 CTA clicks.\"},{\"source_id\":\"video-segment_595\",\"detail\":\"ad_206 played 00:00.9–00:02.1 in delivery_2113: 5,816 playbacks at the segment start, 35 CTA clicks.\"},{\"source_id\":\"video-segment_596\",\"detail\":\"ad_206 played 00:02.1–00:02.9 in delivery_2113: 4,565 playbacks at the segment start, 28 CTA clicks.\"},{\"source_id\":\"ad_206\",\"detail\":\"Cursor ad ad_206. Copy: “Open the assigned starter repository, run the tests, then submit your first review.” CTA: “Open the starter exercise”. Linked video: review-agent-work-faster-1594766782215046.mp4.\"},{\"source_id\":\"delivery_2114\",\"detail\":\"ad_207 ran in Northeast on Sep 18. $473.16 spent, 36,415 impressions, 960 clicks.\"},{\"source_id\":\"video-segment_591\",\"detail\":\"ad_207 played 00:00–00:01.0 in delivery_2114: 8,375 playbacks at the segment start, 28 CTA clicks.\"},{\"source_id\":\"video-segment_592\",\"detail\":\"ad_207 played 00:01.0–00:02.1 in delivery_2114: 6,616 playbacks at the segment start, 48 CTA clicks.\"},{\"source_id\":\"video-segment_593\",\"detail\":\"ad_207 played 00:02.1–00:03 in delivery_2114: 5,192 playbacks at the segment start, 38 CTA clicks.\"},{\"source_id\":\"ad_207\",\"detail\":\"Cursor ad ad_207. Copy: “Open the assigned starter repository, run the tests, then submit your first review.” CTA: “Sign Up”. Linked video: demo-first-review-1533986461599660.mp4.\"},{\"source_id\":\"scope_1191\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4443\",\"detail\":\"West Coast qualifying outcome report for ad_137: 102 confirmed.\"},{\"source_id\":\"secondary-report_2163\",\"detail\":\"First exercise test failure rate was 60 of 582 over 3 days.\"},{\"source_id\":\"delivery_2115\",\"detail\":\"ad_137 ran in West Coast on Sep 13. $561.84 spent, 32,212 impressions, 1,360 clicks.\"},{\"source_id\":\"ad_137\",\"detail\":\"Cursor ad ad_137. Copy: “Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.” CTA: “Sign Up”. Linked video: demo-first-review-1533986461599660.mp4.\"},{\"source_id\":\"ab-test_246\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_206 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_207 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $125 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

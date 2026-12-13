@@ -1,0 +1,94 @@
+{
+ "case_id": "case_36",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 12
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {
+   "ad_09": 22.0,
+   "ad_11": 25.0
+  },
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [
+   "ad_154",
+   "ad_155",
+   "ad_214",
+   "ad_215",
+   "ad_37",
+   "ad_38"
+  ],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1379"
+    },
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_11",
+    "scope_1379",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_36",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"allocation_usd\":125.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":280,\"primary\":{\"name\":\"net_value\",\"value\":4819.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":1162}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"value\":4259.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":728}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_36\",\"detail\":\"Maximize net value from net fulfilled featured Apple unit. The budget is $125 and the evidence cutoff is Dec 16.\"},{\"source_id\":\"scope_1379\",\"detail\":\"Eligible placement in Twin Cities. Spend cap $125.\"},{\"source_id\":\"outcome-report_4980\",\"detail\":\"Twin Cities qualifying outcome report for ad_09: 280 confirmed.\"},{\"source_id\":\"secondary-report_2383\",\"detail\":\"Late gift fulfillment rate was 42 of 1,162 over 3 days.\"},{\"source_id\":\"outcome-report_4982\",\"detail\":\"Twin Cities qualifying outcome report for ad_11: 224 confirmed.\"},{\"source_id\":\"secondary-report_2384\",\"detail\":\"Late gift fulfillment rate was 28 of 728 over 3 days.\"},{\"source_id\":\"delivery_2372\",\"detail\":\"ad_09 ran in Twin Cities on Dec 1. $1,340.64 spent, 103,491 impressions, 3,537 clicks.\"},{\"source_id\":\"ad_09\",\"detail\":\"Target ad ad_09. Copy: “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: apple-watch-series-12-1413050974101019.jpg.\"},{\"source_id\":\"delivery_2373\",\"detail\":\"ad_11 ran in Twin Cities on Dec 1. $1,340.64 spent, 82,667 impressions, 1,967 clicks.\"},{\"source_id\":\"ad_11\",\"detail\":\"Target ad ad_11. Copy: “Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: airpods-max-sound-waves-3648227128660176.jpg.\"}]",
+  "rationale": "Fund ad_09 in Twin Cities with $125: $4,819.36 historical net value, 3.61% late gift fulfillment rate against the 6% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_11 in Twin Cities."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

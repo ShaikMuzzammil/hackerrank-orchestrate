@@ -1,0 +1,112 @@
+{
+ "case_id": "case_454",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 27
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_214": null,
+    "ad_215": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_214",
+    "scope_id": "scope_1299",
+    "requirement": "The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. Check the media as served. A preview master is available for production reference."
+   },
+   {
+    "ad_id": "ad_215",
+    "scope_id": "scope_1299",
+    "requirement": "The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. Check the media as served. A preview master is available for production reference."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "test_feasibility": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_214": {
+    "ad_id": "ad_214",
+    "scope_id": "scope_1299",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_215": {
+    "ad_id": "ad_215",
+    "scope_id": "scope_1299",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 155.0,
+  "excluded": [
+   [
+    "ad_214",
+    "scope_1299",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_215",
+    "scope_1299",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_454",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "155",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_214\",\"scope\":{\"scope_id\":\"scope_1299\"},\"spend_usd\":703.52,\"qualifying_outcomes\":74,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":504}},{\"ad_variant_id\":\"ad_215\",\"scope\":{\"scope_id\":\"scope_1299\"},\"spend_usd\":703.52,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":536}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_454\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_215) produced 100 first completed eligible trade in estimates on $703.52 at $7.04 each; Invalid estimate rate 5.97% (32 of 536), within the 8% limit. arm_02 (ad_214) produced 74 first completed eligible trade in estimates on $703.52 at $9.51 each; Invalid estimate rate 4.76% (24 of 504), within the 8% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_214 as it runs today\",\"B: ad_214 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first completed eligible trade in estimate is lower and its Invalid estimate rate stays within the 8% limit; otherwise keep A.\",\"available_for_test_usd\":155.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_454\",\"detail\":\"Lower cost per first completed eligible trade in estimate. The budget is $155 and the evidence cutoff is Nov 6.\"},{\"source_id\":\"scope_1299\",\"detail\":\"Eligible placement in California. Spend cap $155.\"},{\"source_id\":\"outcome-report_5264\",\"detail\":\"California qualifying outcome report for ad_214: 74 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2287\",\"detail\":\"Invalid estimate rate was 24 of 504 over 3 days.\"},{\"source_id\":\"ad-limit_909\",\"detail\":\"Ad limit for ad_214 in California (in force at the cutoff): $155. Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5265\",\"detail\":\"California qualifying outcome report for ad_215: 100 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2288\",\"detail\":\"Invalid estimate rate was 32 of 536 over 3 days.\"},{\"source_id\":\"ad-limit_910\",\"detail\":\"Ad limit for ad_215 in California (in force at the cutoff): $155. Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"delivery_2262\",\"detail\":\"ad_214 ran in California on Oct 16. $703.52 spent, 42,016 impressions, 1,372 clicks.\"},{\"source_id\":\"ad_214\",\"detail\":\"Apple ad ad_214. Copy: “Check your current phone model and condition for an eligible trade-in estimate.” CTA: “Check trade-in value”. Linked image: android-trade-in-1059952120380116.jpg.\"},{\"source_id\":\"delivery_2263\",\"detail\":\"ad_215 ran in California on Oct 16. $703.52 spent, 55,334 impressions, 1,615 clicks.\"},{\"source_id\":\"ad_215\",\"detail\":\"Apple ad ad_215. Copy: “Check your current phone model and condition for an eligible trade-in estimate.” CTA: “Check trade-in value”. Linked image: iphone-trade-in-1446205074020714.jpg.\"},{\"source_id\":\"scope_1300\",\"detail\":\"New York is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4757\",\"detail\":\"New York qualifying outcome report for ad_40: 171 confirmed.\"},{\"source_id\":\"secondary-report_2289\",\"detail\":\"Invalid estimate rate was 48 of 784 over 3 days.\"},{\"source_id\":\"delivery_2264\",\"detail\":\"ad_40 ran in New York on Oct 10. $982.08 spent, 71,646 impressions, 2,826 clicks.\"},{\"source_id\":\"ad_40\",\"detail\":\"Apple ad ad_40. Copy: “Save on a new iPhone 18 Pro by trading in your current iPhone.” CTA: “Shop Now”. Linked image: iphone-trade-in-1446205074020714.jpg.\"},{\"source_id\":\"ab-test_454\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_214 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_215 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $155 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

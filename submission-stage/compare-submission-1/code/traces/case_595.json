@@ -1,0 +1,109 @@
+{
+ "case_id": "case_595",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_71": null,
+    "ad_72": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1355",
+    "requirement": "The shipped creative must use Panchvati, Nashik parlour wording and storefront creative."
+   },
+   {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1356",
+    "requirement": "The shipped creative must use Panchvati, Nashik parlour wording and storefront creative."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_71": {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1355",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_72": {
+    "ad_id": "ad_72",
+    "scope_id": "scope_1356",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 150.0,
+  "excluded": [
+   [
+    "ad_71",
+    "scope_1355",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_72",
+    "scope_1356",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_595",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "150",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1355\"},\"spend_usd\":249.36,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":156}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1356\"},\"spend_usd\":249.36,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":150}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_595\",\"detail\":\"Lower cost per verified eligible in store purchase. The budget is $150 and the evidence cutoff is May 21.\"},{\"source_id\":\"scope_1355\",\"detail\":\"Eligible placement in Nashik. Spend cap $150.\"},{\"source_id\":\"outcome-report_4912\",\"detail\":\"Nashik qualifying outcome report for ad_71: 48 confirmed.\"},{\"source_id\":\"secondary-report_2353\",\"detail\":\"Invalid campaign code rate was 12 of 156 over 3 days.\"},{\"source_id\":\"scope_1356\",\"detail\":\"Eligible placement in Parbhani. Spend cap $150.\"},{\"source_id\":\"outcome-report_4914\",\"detail\":\"Parbhani qualifying outcome report for ad_72: 48 confirmed.\"},{\"source_id\":\"secondary-report_2354\",\"detail\":\"Invalid campaign code rate was 12 of 150 over 3 days.\"},{\"source_id\":\"delivery_2339\",\"detail\":\"ad_71 ran in Nashik on Mar 15. $249.36 spent, 48,086 impressions, 838 clicks.\"},{\"source_id\":\"ad_71\",\"detail\":\"Amul ad ad_71. Copy: “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” CTA: “Learn more”. Linked image: nashik-scooping-parlour-1931441694681199.jpg.\"},{\"source_id\":\"delivery_2340\",\"detail\":\"ad_72 ran in Parbhani on Mar 15. $249.36 spent, 44,407 impressions, 559 clicks.\"},{\"source_id\":\"ad_72\",\"detail\":\"Amul ad ad_72. Copy: “Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.” CTA: “Learn more”. Linked image: parbhani-parlour-1705825387657865.jpg.\"},{\"source_id\":\"scope_1357\",\"detail\":\"Nashik is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4916\",\"detail\":\"Nashik qualifying outcome report for ad_73: 66 confirmed.\"},{\"source_id\":\"secondary-report_2355\",\"detail\":\"Invalid campaign code rate was 27 of 378 over 3 days.\"},{\"source_id\":\"delivery_2341\",\"detail\":\"ad_73 ran in Nashik on Mar 1. $288.90 spent, 45,219 impressions, 1,165 clicks.\"},{\"source_id\":\"ad_73\",\"detail\":\"Amul ad ad_73. Copy: “Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.” CTA: “Learn more”. Linked image: parbhani-parlour-1705825387657865.jpg.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_71 in Nashik cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_72 in Parbhani cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $150 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

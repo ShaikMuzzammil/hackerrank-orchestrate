@@ -1,0 +1,76 @@
+{
+ "case_id": "case_237",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 31
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_1181"
+    },
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_23",
+    "scope_1181",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_237",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1181\"},\"allocation_usd\":135.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1181\"},\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":360}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1181\"},\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":264}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_237\",\"detail\":\"Lower cost per confirmed eligible gift claim. The budget is $135 and the evidence cutoff is Dec 11.\"},{\"source_id\":\"scope_1181\",\"detail\":\"Eligible placement in Greater London. Spend cap $135.\"},{\"source_id\":\"outcome-report_4412\",\"detail\":\"Greater London qualifying outcome report for ad_21: 108 confirmed.\"},{\"source_id\":\"secondary-report_2149\",\"detail\":\"Rejected eligible area claim rate was 18 of 360 over 3 days.\"},{\"source_id\":\"ad-limit_677\",\"detail\":\"Ad limit for ad_21 in Greater London (in force at the cutoff): $135. Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.\"},{\"source_id\":\"outcome-report_4414\",\"detail\":\"Greater London qualifying outcome report for ad_23: 108 confirmed.\"},{\"source_id\":\"secondary-report_2150\",\"detail\":\"Rejected eligible area claim rate was 12 of 264 over 3 days.\"},{\"source_id\":\"ad-limit_674\",\"detail\":\"Ad limit for ad_23 in Greater London (in force at the cutoff): $135. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.\"},{\"source_id\":\"delivery_2100\",\"detail\":\"ad_21 ran in Greater London on Nov 29. $554.64 spent, 49,139 impressions, 1,085 clicks.\"},{\"source_id\":\"video-segment_452\",\"detail\":\"ad_21 played 00:00–00:01.5 in delivery_2100: 13,986 playbacks at the segment start, 68 CTA clicks.\"},{\"source_id\":\"video-segment_453\",\"detail\":\"ad_21 played 00:01.5–00:03.3 in delivery_2100: 11,730 playbacks at the segment start, 91 CTA clicks.\"},{\"source_id\":\"video-segment_454\",\"detail\":\"ad_21 played 00:03.3–00:04.8 in delivery_2100: 10,744 playbacks at the segment start, 153 CTA clicks.\"},{\"source_id\":\"video-segment_476\",\"detail\":\"ad_21 played 00:04.8–00:06.1 in delivery_2100: 9,897 playbacks at the segment start, 54 CTA clicks.\"},{\"source_id\":\"ad_21\",\"detail\":\"Cadbury ad ad_21. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-jeff-6s-1654608049659933.mp4.\"},{\"source_id\":\"delivery_2101\",\"detail\":\"ad_23 ran in Greater London on Nov 29. $554.64 spent, 65,256 impressions, 1,820 clicks.\"},{\"source_id\":\"video-segment_455\",\"detail\":\"ad_23 played 00:00–00:01.2 in delivery_2101: 9,186 playbacks at the segment start, 118 CTA clicks.\"},{\"source_id\":\"video-segment_456\",\"detail\":\"ad_23 played 00:01.2–00:04 in delivery_2101: 7,936 playbacks at the segment start, 78 CTA clicks.\"},{\"source_id\":\"video-segment_477\",\"detail\":\"ad_23 played 00:04–00:10 in delivery_2101: 7,103 playbacks at the segment start, 304 CTA clicks.\"},{\"source_id\":\"ad_23\",\"detail\":\"Cadbury ad ad_23. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-shushing-santa-10s-4489686971290814.mp4.\"},{\"source_id\":\"scope_1182\",\"detail\":\"West Midlands is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4416\",\"detail\":\"West Midlands qualifying outcome report for ad_18: 144 confirmed.\"},{\"source_id\":\"secondary-report_2151\",\"detail\":\"Rejected eligible area claim rate was 48 of 816 over 3 days.\"},{\"source_id\":\"delivery_2102\",\"detail\":\"ad_18 ran in West Midlands on Nov 15. $612.72 spent, 51,886 impressions, 2,514 clicks.\"},{\"source_id\":\"ad_18\",\"detail\":\"Cadbury ad ad_18. Copy: “Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.” CTA: “Learn More”. Linked video: secret-santa-jeff-6s-1654608049659933.mp4.\"}]",
+  "rationale": "Fund ad_21 in Greater London with $135: $5.14 per confirmed eligible gift claim, 5.00% rejected eligible area claim rate against the 8% limit. The amount is bounded by its signed ad limit and the placement spend cap. Left unfunded because the money ran out: ad_23 in Greater London."
+ }
+}

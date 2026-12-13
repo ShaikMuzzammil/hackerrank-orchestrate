@@ -1,0 +1,89 @@
+{
+ "case_id": "case_288",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 22
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2155",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [],
+  "asks": {
+   "benchmark": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_29",
+    "scope_1220",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_288",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"allocation_usd\":145.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":225}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":300}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_288\",\"detail\":\"Lower cost per four distinct lines active and ports complete. The budget is $145 and the evidence cutoff is Mar 15.\"},{\"source_id\":\"scope_1220\",\"detail\":\"Eligible placement in Dallas–Fort Worth. Spend cap $145.\"},{\"source_id\":\"outcome-report_4520\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_28: 105 confirmed.\"},{\"source_id\":\"secondary-report_2194\",\"detail\":\"Number transfer failure rate was 15 of 225 over 3 days.\"},{\"source_id\":\"outcome-report_4522\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_29: 85 confirmed.\"},{\"source_id\":\"secondary-report_2195\",\"detail\":\"Number transfer failure rate was 20 of 300 over 3 days.\"},{\"source_id\":\"delivery_2152\",\"detail\":\"ad_28 ran in Dallas–Fort Worth on Mar 4. $566.50 spent, 37,375 impressions, 850 clicks.\"},{\"source_id\":\"ad_28\",\"detail\":\"AT&T ad ad_28. Copy: “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.” CTA: “Shop Now”. Linked image: bring-your-phone-still-1448495016928983.jpg.\"},{\"source_id\":\"delivery_2153\",\"detail\":\"ad_29 ran in Dallas–Fort Worth on Mar 4. $566.50 spent, 42,114 impressions, 796 clicks.\"},{\"source_id\":\"ad_29\",\"detail\":\"AT&T ad ad_29. Copy: “Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.” CTA: “Learn More”. Linked video: bring-your-phone-video-1001434886017838.mp4.\"},{\"source_id\":\"scope_1219\",\"detail\":\"Dallas–Fort Worth is not an eligible placement for this request.\"},{\"source_id\":\"scope_1221\",\"detail\":\"Houston is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4524\",\"detail\":\"Houston qualifying outcome report for ad_29: 155 confirmed.\"},{\"source_id\":\"secondary-report_2196\",\"detail\":\"Number transfer failure rate was 18 of 224 over 3 days.\"},{\"source_id\":\"delivery_2155\",\"detail\":\"ad_28 ran in Dallas–Fort Worth on Feb 11. $535 spent, 36,880 impressions, 880 clicks.\"},{\"source_id\":\"delivery_2154\",\"detail\":\"ad_29 ran in Houston on Feb 4. $667.20 spent, 40,282 impressions, 777 clicks.\"}]",
+  "rationale": "Fund ad_28 in Dallas–Fort Worth with $145: $5.40 per four distinct lines active and ports complete, 6.67% number transfer failure rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_29 in Dallas–Fort Worth. delivery_2155 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

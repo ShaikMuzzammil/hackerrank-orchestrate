@@ -1,0 +1,149 @@
+SESSION START
+Time: 2026-12-12 12:30 UTC (hackathon start) - log written 2026-12-12 14:36 UTC
+Agent: ZCode interactive coding agent (model: zgo/glm-5.4), working alone in a Linux sandbox
+Project: HackerRank Orchestrate December-26 - "Are the Campaigns Working?"
+Note: this log is a faithful SUMMARY of the session, written from the agent's own working notes and
+command history. The harness keeps no raw export of this coding session in this environment, so the
+agent-trace.zip beside this file contains the per-request traces of the SOLUTION agent (the program
+built in this session) instead of the coding-agent session; this substitution is an omission of the
+raw coding transcript, marked here. Nothing was redacted except credential values, which were never
+printed or stored (see last turn).
+
+================ TURN 1 ================
+User Prompt:
+"Hey Muzzammil, The wait is over, Orchestrate is now live. ... help me with it all detailed steps what
+to do all please fully i am unable to understand above zip also they give too many are there please
+help me with it above detailed steps pleaase all kinds what to do all above all full refer please zip
+also i given, alo text file all kinds full please lets conquer all fully please all kinds full give all
+i possoble all kids built huge all please"
+Attachments: hackerrank-orchestrate-december26-main.zip (official starter repository), refer.txt
+(challenge page + help article). Task understood as: build the complete solution (agent, evaluator,
+output.csv, the three submission archives) and explain every step for a beginner.
+
+Agent Response Summary:
+Studied the problem statement, the starter repository and the dataset; found the traps in the data
+(decoy outcome rows, signed reports that replace snapshots, pending reports, ad limits with several
+effective dates, pooled A/B arms); built and validated a deterministic planning core; built the
+model-driven layer on top (request reading with grounding, vision checks of creatives, validated
+explanation); built the evaluator; started the full model-driven run, which was stopped by the
+provider's rate limit; packaged a complete, valid submission from the deterministic core plus the
+model-completed cases.
+
+Actions:
+- Read refer.txt, README.md, problem_statement.md, SUBMISSION.md, agent_trace_instructions.md.
+- Extracted the starter zip to work/zip_extract (treated as untrusted, never modified).
+- Analysed dataset schemas (case_scopes, ad_limits, ads, delivery_report, outcome_reports,
+  secondary_reports, ab_tests, video_segment_metrics), 37 sample requests and sample_output.csv.
+- Grouped the 500 scored requests into families by the distinct sentences they contain.
+- Wrote code/tools/store.py, metrics.py, evidence.py, planner.py, report.py, main.py (offline mode).
+- Validated: 37/37 sample plans match allocations, unallocated budget and metrics.
+- Wrote code/agent/llm.py, vision.py, prompts.py, analyst.py, orchestrator.py and prompts/*.md.
+- Fixed: prompt placeholder bug (triple brace), KeyError on missing report_id, plan mode marker,
+  model copying example numbers, hidden errors in the sample run, Path suffix bug in vision.
+- Measured the model service: about 100k tokens are accepted in a burst, then HTTP 429 for minutes;
+  cut prompt size by about 40% (compact placement lines, decision-relevant catalog only), added a
+  token pacer, threaded workers, priority order, resume and transient-only retries.
+- Verified the vision path on a video creative-review case (frames of the played window; verdicts
+  with cited evidence for both ads).
+- Wrote code/evaluation/main.py, evaluator_lib.py, judge prompts, usage_report.py; calibrated the
+  evaluator on the official worked plans (31 pass, 6 pass with notes, 0 fail).
+- Fixed a crash in cost-per-outcome ranking for net-value requests without a stated value (case_626).
+- Built output.csv (500 rows), evaluation/evaluation.md, evaluation/usage_report.md, README.md.
+- Packaged code.zip, output.csv, chat_transcript.zip and wrote the step-by-step guide.
+
+Context:
+tool=zcode (Bash, Read, Write, Edit, TodoWrite) model=zgo/glm-5.4
+solution models: Z.ai `z-ai chat` SDK endpoint (labelled glm-4-plus) for reading requests and writing
+explanations; Z.ai `z-ai vision` SDK endpoint (labelled glm-5.3-flash) for creative inspection.
+tool=python3, sqlite3, ffmpeg, zip; web search for Z.ai list prices (docs.z.ai/guides/overview/pricing).
+State at the end of the turn: code complete and validated offline (37/37); model-driven run completed
+for 2 of the 500 scored requests before the provider's rate limit made further progress impossible in
+the remaining time, so 498 rows are the tools-only plan with templated text. The run is resumable:
+`python3 main.py --dataset ../dataset --requests ../dataset/marketing_requests.csv --out ../output.csv
+--workers 3 --traces traces --usage-dir traces/usage --work-dir /tmp/orch --resume`.
+Omissions: intermediate experimental outputs and development scripts are not included; no credentials
+were read, printed or stored (the z-ai SDK is pre-configured in the sandbox).
+
+================ TURN 2 ================
+User Prompt:
+"no above is half done pelase make all done full use what evr resources fully please and give all fully i
+need best score with atleast 90 percent please full for ai interview after we can prepaete 1st lets make
+remaining all full strong please fully and give pelase", followed by a pasted audit request
+("URGENT: AUDIT AND IMPROVE EXISTING HACKERRANK ORCHESTRATE SOLUTION") in eight phases: back up and
+inspect the existing solution; build a case-family inventory from the real requests; make the request
+interpretation robust; answer every creative and experiment question with real creative evidence; add
+regression tests; check the model provider with a small sample and no unapproved paid calls; regenerate
+and evaluate the output; package three files and never submit.
+
+Agent Actions:
+- Backed the solution up (work/backup_20261212_1523) and checked every claim of the earlier report
+  against the real files: the earlier run had completed only 2 of 500 cases with the model and the
+  usage report was stale.
+- Built a deterministic request reader (agent/reader.py) that extracts every stated rule from the
+  request text and the notes in force (booking options, whole blocks, shared caps, per-ad value,
+  audits, priced test slots, deadlines, creative requirements, conditional follow-ups). The model's
+  reading is merged with it and the literal request wins. No case id or answer is hard-coded.
+- The vision model inspects the creatives a decision depends on (compliance with the signed
+  requirement, crop checks, descriptions for new-creative briefs, both arms of a study whose record
+  does not say what changed); the strategist model writes the evidence, comparisons, creative
+  recommendations and rationale, and a validator rejects numbers, citations or visual references that
+  are not in the material.
+- Added code/tests (40 tests: metric classification, cut-off and report replacement, budgets, caps,
+  ad limits, whole blocks, booking options, slot arithmetic, request grounding, output contract, the
+  37 worked examples).
+- Ran an 11-case model sample across the request families (vision, text, latency, throttling measured
+  from the usage log) and started the model-driven run over the 500 scored requests.
+
+Result:
+The three submission files were rebuilt from the rows the models had produced by then and the
+tools-only rows for the rest. The coverage of that moment was partial and is superseded by the next
+turn; nothing was submitted to HackerRank.
+
+================ TURN 3 ================
+User Prompt:
+"ok now still more strength ... current solution need to be improved more strength full ... above tables
+need to pass more ... also llm is 0 ... full all cases must pass a most strong outputs ... any llm if need
+compulsory use ... all full controls i am giving to you please amke it most powerful output"
+(the user's words, shortened). Understood as: use the models on the cases, not only on a few; make
+every case pass the evaluator checks; produce the strongest output with the model provider that is
+configured in this sandbox.
+
+Agent Actions:
+- Measured from the usage log where the model tokens go (request reading, creative inspection,
+  strategy writing, each with and without repairs) and how the provider behaves (refusals with HTTP
+  429, counted per five-minute window).
+- Cut the cost of a case: the description of a creative is produced in the same vision call as its
+  compliance check; the frame-by-frame lists stay in the trace and out of the strategist's prompt;
+  evidence notes are one short clause.
+- Quality rules for the strategist's draft: the draft is sent back for repair when the request asks
+  for a test and none is proposed or when a creative call is missing; a decision rule that only names
+  the metrics is replaced by the computed rule; every proposed test changes one concrete element seen
+  in the creative inspection.
+- Citations are completed by code for every row, whoever wrote the text: the request, the scope, the
+  outcome and secondary reports and the ad limit of every funded placement, every completed
+  comparison the row reports, and the catalog entry behind each figure of the rationale.
+- Evaluator: corrected false alarms found while reviewing every note (dates read as negative numbers,
+  word numbers, the parts of a booked option, a test slot priced by the signed test inventory, a
+  proposal that names another slot than the first one, a worst-case funding asked by the request).
+- Ran the cases in the order of their dependence on the models (a creative to inspect first, then
+  creative, comparison and test wording), with four workers under a token pacer and with resume, and
+  rebuilt the submission files from the current state after every change so that a valid set of files
+  always existed.
+- Tests after the changes: 43 passed; the tools-only plan agrees with all 37 worked examples on
+  allocations, unallocated budget and metric values and statuses.
+
+Result:
+Of the 500 scored cases, 0 used a vision inspection and the text model, 0 used the text model only, and 500 are the plan of the tools alone (no model call was completed for them before packaging).
+The model runs made 0 model calls totalling 0 tokens for the cases in the output.
+The provider refused 227 calls with HTTP 429 during the model runs; each refusal was waited
+out and the call was repeated, so a refusal is not counted as a model call.
+Evaluator verdicts in evaluation/evaluation.md (deterministic checks, no model judge): PASS 500, WARN 0, FAIL 0.
+
+Commands of the final run:
+python3 main.py --dataset ../dataset --requests ../dataset/marketing_requests.csv --out ../output.csv --workers 4 --resume --traces traces --usage-dir traces/usage --tokens-per-minute 10000
+python3 -m unittest discover -s tests
+python3 evaluation/main.py --dataset ../dataset --requests ../dataset/marketing_requests.csv --output ../output.csv --traces traces --judge none --report evaluation/evaluation.md
+
+Omissions: the harness keeps no raw export of this coding session, so this log is a summary written
+by the agent from its own working notes (as stated in the header). Development scripts and
+intermediate experimental outputs are not included. No credential was read, printed or stored.

@@ -1,0 +1,117 @@
+{
+ "case_id": "case_610",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_123": null,
+    "ad_124": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1369",
+    "requirement": "The shipped creative must use Coastal Collection open-ear earbuds still."
+   },
+   {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1369",
+    "requirement": "The shipped creative must use Coastal Collection open-ear earbuds still."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_123": {
+    "ad_id": "ad_123",
+    "scope_id": "scope_1369",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_124": {
+    "ad_id": "ad_124",
+    "scope_id": "scope_1369",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 155.0,
+  "excluded": [
+   [
+    "ad_123",
+    "scope_1369",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_124",
+    "scope_1369",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_610",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "155",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"spend_usd\":518.72,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":360}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1369\"},\"spend_usd\":518.72,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":248}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_610\",\"detail\":\"Maximize net value from retained eligible Coastal Collection order. The budget is $155 and the evidence cutoff is Jun 19.\"},{\"source_id\":\"scope_1369\",\"detail\":\"Eligible placement in New York. Spend cap $155.\"},{\"source_id\":\"outcome-report_4950\",\"detail\":\"New York qualifying outcome report for ad_123: 112 confirmed.\"},{\"source_id\":\"secondary-report_2368\",\"detail\":\"Coastal collection return rate was 18 of 360 over 7 days.\"},{\"source_id\":\"outcome-report_4952\",\"detail\":\"New York qualifying outcome report for ad_124: 112 confirmed.\"},{\"source_id\":\"secondary-report_2369\",\"detail\":\"Coastal collection return rate was 12 of 248 over 7 days.\"},{\"source_id\":\"delivery_2357\",\"detail\":\"ad_123 ran in New York on Jun 6. $518.72 spent, 49,398 impressions, 1,629 clicks.\"},{\"source_id\":\"ad_123\",\"detail\":\"Bose ad ad_123. Copy: “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.” CTA: “Shop Now”. Linked image: coastal-sport-open-earbuds-2400310990780695.jpg.\"},{\"source_id\":\"delivery_2358\",\"detail\":\"ad_124 ran in New York on Jun 6. $518.72 spent, 39,644 impressions, 1,166 clicks.\"},{\"source_id\":\"ad_124\",\"detail\":\"Bose ad ad_124. Copy: “QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection” CTA: “Check availability”. Linked video: coastal-quietcomfort-headphones-4530401040552792.mp4.\"},{\"source_id\":\"scope_1370\",\"detail\":\"Massachusetts is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4954\",\"detail\":\"Massachusetts qualifying outcome report for ad_126: 160 confirmed.\"},{\"source_id\":\"secondary-report_2370\",\"detail\":\"Coastal collection return rate was 28 of 496 over 7 days.\"},{\"source_id\":\"delivery_2359\",\"detail\":\"ad_126 ran in Massachusetts on May 23. $560 spent, 49,759 impressions, 2,281 clicks.\"},{\"source_id\":\"ad_126\",\"detail\":\"Bose ad ad_126. Copy: “QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection” CTA: “Shop Now”. Linked video: coastal-quietcomfort-headphones-4530401040552792.mp4.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_123 in New York cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_124 in New York cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $155 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

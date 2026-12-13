@@ -1,0 +1,100 @@
+{
+ "case_id": "case_229",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2096",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [
+   "ad_06",
+   "ad_07",
+   "ad_08",
+   "ad_09",
+   "ad_11",
+   "ad_145"
+  ],
+  "asks": {
+   "new_creative": true,
+   "comparison": true,
+   "test": true,
+   "benchmark": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_1177"
+    },
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_23",
+    "scope_1177",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_229",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"allocation_usd\":135.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":400}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":468}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_21\",\"reference\":\"Current copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_21 with the current creative\",\"B: ad_21 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per confirmed eligible gift claim is lower and its Rejected eligible area claim rate stays within the 8% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_229\",\"detail\":\"Lower cost per confirmed eligible gift claim. The budget is $135 and the evidence cutoff is Dec 13.\"},{\"source_id\":\"scope_1177\",\"detail\":\"Eligible placement in Greater London. Spend cap $135.\"},{\"source_id\":\"outcome-report_4397\",\"detail\":\"Greater London qualifying outcome report for ad_21: 126 confirmed.\"},{\"source_id\":\"secondary-report_2143\",\"detail\":\"Rejected eligible area claim rate was 16 of 400 over 3 days.\"},{\"source_id\":\"outcome-report_4399\",\"detail\":\"Greater London qualifying outcome report for ad_23: 90 confirmed.\"},{\"source_id\":\"secondary-report_2144\",\"detail\":\"Rejected eligible area claim rate was 27 of 468 over 3 days.\"},{\"source_id\":\"delivery_2093\",\"detail\":\"ad_21 ran in Greater London on Dec 2. $1,011.24 spent, 52,236 impressions, 810 clicks.\"},{\"source_id\":\"ad_21\",\"detail\":\"Cadbury ad ad_21. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-jeff-6s-1654608049659933.mp4.\"},{\"source_id\":\"delivery_2094\",\"detail\":\"ad_23 ran in Greater London on Dec 2. $1,011.24 spent, 61,961 impressions, 1,379 clicks.\"},{\"source_id\":\"ad_23\",\"detail\":\"Cadbury ad ad_23. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-shushing-santa-10s-4489686971290814.mp4.\"},{\"source_id\":\"scope_1178\",\"detail\":\"West Midlands is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4401\",\"detail\":\"West Midlands qualifying outcome report for ad_23: 216 confirmed.\"},{\"source_id\":\"secondary-report_2145\",\"detail\":\"Rejected eligible area claim rate was 54 of 1,026 over 3 days.\"},{\"source_id\":\"delivery_2095\",\"detail\":\"ad_23 ran in West Midlands on Nov 4. $1,190.97 spent, 81,750 impressions, 2,459 clicks.\"},{\"source_id\":\"delivery_2096\",\"detail\":\"ad_20 ran in Greater London on Dec 2 and spent $895.70.\"}]",
+  "rationale": "Fund ad_21 in Greater London with $135: $8.03 per confirmed eligible gift claim, 4.00% rejected eligible area claim rate against the 8% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_23 in Greater London. delivery_2096 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "case_id": "case_78",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 27
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_219": null,
+    "ad_218": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_219",
+    "scope_id": "scope_1104",
+    "requirement": "The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. Check the media as served. A preview master is available for production reference."
+   },
+   {
+    "ad_id": "ad_218",
+    "scope_id": "scope_1104",
+    "requirement": "The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. Check the media as served. A preview master is available for production reference."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_219": {
+    "ad_id": "ad_219",
+    "scope_id": "scope_1104",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_218": {
+    "ad_id": "ad_218",
+    "scope_id": "scope_1104",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 125.0,
+  "excluded": [
+   [
+    "ad_219",
+    "scope_1104",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_218",
+    "scope_1104",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_78",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "125",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":399}},{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":23,\"denominator\":322}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_78\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_218) produced 69 retained eligible Air Monarch IV orders on $518.14 at $7.51 each; Eligible air monarch iv return rate 7.14% (23 of 322), within the 10% limit. arm_02 (ad_219) produced 93 retained eligible Air Monarch IV orders on $518.14 at $5.57 each; Eligible air monarch iv return rate 7.02% (28 of 399), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_219 as it runs today\",\"B: ad_219 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per retained eligible Air Monarch IV order is lower and its Eligible air monarch iv return rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":125.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_78\",\"detail\":\"Lower cost per retained eligible Air Monarch IV order. The budget is $125 and the evidence cutoff is Sep 25.\"},{\"source_id\":\"scope_1104\",\"detail\":\"Eligible placement in California. Spend cap $125.\"},{\"source_id\":\"outcome-report_5270\",\"detail\":\"California qualifying outcome report for ad_219: 93 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2056\",\"detail\":\"Eligible air monarch iv return rate was 28 of 399 over 7 days.\"},{\"source_id\":\"ad-limit_927\",\"detail\":\"Ad limit for ad_219 in California (in force at the cutoff): $125. Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5271\",\"detail\":\"California qualifying outcome report for ad_218: 69 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2057\",\"detail\":\"Eligible air monarch iv return rate was 23 of 322 over 7 days.\"},{\"source_id\":\"ad-limit_928\",\"detail\":\"Ad limit for ad_218 in California (in force at the cutoff): $125. Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"delivery_1992\",\"detail\":\"ad_219 ran in California on Jul 26. $518.14 spent, 66,481 impressions, 1,211 clicks.\"},{\"source_id\":\"ad_219\",\"detail\":\"Nike ad ad_219. Copy: “See available sizes for the Nike Air Monarch IV before ordering.” CTA: “Shop Now”. Linked image: air-monarch-on-and-off-field-1362780035846833.jpg.\"},{\"source_id\":\"delivery_1993\",\"detail\":\"ad_218 ran in California on Jul 26. $518.14 spent, 35,907 impressions, 705 clicks.\"},{\"source_id\":\"ad_218\",\"detail\":\"Nike ad ad_218. Copy: “See available sizes for the Nike Air Monarch IV before ordering.” CTA: “Shop Now”. Linked image: air-monarch-work-3422506447952881.jpg.\"},{\"source_id\":\"scope_1105\",\"detail\":\"New York is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4190\",\"detail\":\"New York qualifying outcome report for ad_173: 154 confirmed.\"},{\"source_id\":\"secondary-report_2058\",\"detail\":\"Eligible air monarch iv return rate was 66 of 864 over 7 days.\"},{\"source_id\":\"delivery_1994\",\"detail\":\"ad_173 ran in New York on Jul 12. $546.98 spent, 51,207 impressions, 1,769 clicks.\"},{\"source_id\":\"ad_173\",\"detail\":\"Nike ad ad_173. Copy: “Check available Air Monarch IV sizes before ordering.\\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.” CTA: “Shop Now”. Linked image: air-monarch-on-and-off-field-1362780035846833.jpg.\"},{\"source_id\":\"ab-test_78\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_219 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_218 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $125 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

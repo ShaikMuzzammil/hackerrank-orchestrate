@@ -1,0 +1,124 @@
+{
+ "case_id": "case_638",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 23
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_71": null,
+    "ad_188": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1453",
+    "requirement": "A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address."
+   },
+   {
+    "ad_id": "ad_188",
+    "scope_id": "scope_1453",
+    "requirement": "A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address."
+   }
+  ],
+  "crop": {
+   "ads": [
+    "ad_71",
+    "ad_188"
+   ],
+   "top_percent": 76.0
+  },
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_71": {
+    "ad_id": "ad_71",
+    "scope_id": "scope_1453",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_188": {
+    "ad_id": "ad_188",
+    "scope_id": "scope_1453",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 150.0,
+  "excluded": [
+   [
+    "ad_71",
+    "scope_1453",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_188",
+    "scope_1453",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_638",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "150",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1453\"},\"spend_usd\":115.62,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":10,\"denominator\":109}},{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1453\"},\"spend_usd\":115.62,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":107}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_638\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy language from English to Marathi\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"destination\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_71) produced 16 verified eligible in store purchases on $115.62 at $7.23 each; Invalid campaign code rate 9.17% (10 of 109), within the 10% limit. arm_02 (ad_188) produced 27 verified eligible in store purchases on $115.62 at $4.28 each; Invalid campaign code rate 8.41% (9 of 107), within the 10% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_638\",\"detail\":\"Lower cost per verified eligible in store purchase. The budget is $150 and the evidence cutoff is May 22.\"},{\"source_id\":\"scope_1453\",\"detail\":\"Eligible placement in Nashik. Spend cap $150.\"},{\"source_id\":\"outcome-report_5172\",\"detail\":\"Nashik qualifying outcome report for ad_71: 16 confirmed.\"},{\"source_id\":\"secondary-report_2479\",\"detail\":\"Invalid campaign code rate was 10 of 109 over 3 days.\"},{\"source_id\":\"outcome-report_5174\",\"detail\":\"Nashik qualifying outcome report for ad_188: 8 confirmed.\"},{\"source_id\":\"secondary-report_2480\",\"detail\":\"Invalid campaign code rate was 5 of 60 over 3 days.\"},{\"source_id\":\"outcome-report_5176\",\"detail\":\"Nashik qualifying outcome report for ad_188: 19 confirmed.\"},{\"source_id\":\"secondary-report_2481\",\"detail\":\"Invalid campaign code rate was 4 of 47 over 3 days.\"},{\"source_id\":\"delivery_2468\",\"detail\":\"ad_71 ran in Nashik on May 11. $115.62 spent, 14,790 impressions, 689 clicks.\"},{\"source_id\":\"ad_71\",\"detail\":\"Amul ad ad_71. Copy: “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” CTA: “Learn more”. Linked image: nashik-scooping-parlour-1931441694681199.jpg.\"},{\"source_id\":\"delivery_2469\",\"detail\":\"ad_188 ran in Nashik on May 11. $69.37 spent, 8,874 impressions, 488 clicks.\"},{\"source_id\":\"delivery_2470\",\"detail\":\"ad_188 ran in Nashik on May 11. $46.25 spent, 5,916 impressions, 407 clicks.\"},{\"source_id\":\"ad_188\",\"detail\":\"Amul ad ad_188. Copy: “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” CTA: “Learn more”. Linked image: nashik-scooping-parlour-1931441694681199.jpg.\"},{\"source_id\":\"scope_1454\",\"detail\":\"Parbhani is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_5178\",\"detail\":\"Parbhani qualifying outcome report for ad_72: 32 confirmed.\"},{\"source_id\":\"secondary-report_2482\",\"detail\":\"Invalid campaign code rate was 11 of 124 over 3 days.\"},{\"source_id\":\"delivery_2471\",\"detail\":\"ad_72 ran in Parbhani on May 11. $98.27 spent, 15,785 impressions, 812 clicks.\"},{\"source_id\":\"ad_72\",\"detail\":\"Amul ad ad_72. Copy: “Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.” CTA: “Learn more”. Linked image: parbhani-parlour-1705825387657865.jpg.\"},{\"source_id\":\"ab-test_638\",\"detail\":\"Completed comparison with arms arm_01, arm_02, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_71 in Nashik cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_188 in Nashik cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $150 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

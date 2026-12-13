@@ -1,0 +1,2 @@
+# The offline agent uses only the Python standard library.
+# Optional API refinement uses urllib, so no secret-bearing SDK is required.

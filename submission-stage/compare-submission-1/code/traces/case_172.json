@@ -1,0 +1,83 @@
+{
+ "case_id": "case_172",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_75",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_406"
+    },
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_budget_usd": 78.0,
+  "excluded": [
+   [
+    "ad_75",
+    "scope_406",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_172",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"allocation_usd\":77.0}]",
+  "unallocated_budget_usd": "78",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"spend_usd\":533.04,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.93,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":452}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_406\"},\"spend_usd\":448.88,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":38,\"denominator\":244}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_75\",\"reference\":\"Current copy: “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_75 as it runs today\",\"B: ad_75 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per attended eligible Kangoo E-Tech test drive is lower and its Dealer no show rate stays within the 18% limit; otherwise keep A.\",\"available_for_test_usd\":78.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_172\",\"detail\":\"Lower cost per attended eligible Kangoo E-Tech test drive. The budget is $155 and the evidence cutoff is Apr 22.\"},{\"source_id\":\"scope_406\",\"detail\":\"Eligible placement in Greater London. Spend cap $155.\"},{\"source_id\":\"outcome-report_1903\",\"detail\":\"Greater London qualifying outcome report for ad_75: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_1001\",\"detail\":\"Dealer no show rate was 38 of 244 over 3 days.\"},{\"source_id\":\"outcome-report_1901\",\"detail\":\"Greater London qualifying outcome report for ad_76: 44 confirmed.\"},{\"source_id\":\"secondary-report_1002\",\"detail\":\"Dealer no show rate was 72 of 452 over 3 days.\"},{\"source_id\":\"ad-limit_88\",\"detail\":\"Ad limit for ad_76 in Greater London (in force at the cutoff): $77. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_932\",\"detail\":\"ad_75 ran in Greater London on Apr 9. $448.88 spent, 37,873 impressions, 735 clicks.\"},{\"source_id\":\"ad_75\",\"detail\":\"Renault ad ad_75. Copy: “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.” CTA: “Learn More”. Linked image: discover-kangoo-28046608111677272.jpg.\"},{\"source_id\":\"delivery_933\",\"detail\":\"ad_76 ran in Greater London on Apr 9. $533.04 spent, 41,966 impressions, 1,611 clicks.\"},{\"source_id\":\"ad_76\",\"detail\":\"Renault ad ad_76. Copy: “Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.” CTA: “Book Now”. Linked image: kangoo-electric-test-drive-958576530566999.jpg.\"},{\"source_id\":\"scope_407\",\"detail\":\"West Midlands is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1905\",\"detail\":\"West Midlands qualifying outcome report for ad_75: 8 confirmed.\"},{\"source_id\":\"secondary-report_1003\",\"detail\":\"Dealer no show rate was 28 of 175 over 3 days.\"},{\"source_id\":\"delivery_934\",\"detail\":\"ad_75 ran in West Midlands on Mar 31. $224.44 spent, 23,534 impressions, 500 clicks.\"}]",
+  "rationale": "Fund ad_76 in Greater London with $77: $12.11 per attended eligible Kangoo E-Tech test drive, 15.93% dealer no show rate against the 18% limit. The amount is bounded by its signed ad limit. Not funded: ad_75 in Greater London has no confirmed qualifying outcome. $78 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_75 has a settled count of zero, so a follow-up creative test is recommended."
+ }
+}

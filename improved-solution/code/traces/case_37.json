@@ -1,0 +1,93 @@
+{
+ "case_id": "case_37",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_656"
+    },
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_budget_usd": 30.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_97",
+    "scope_655",
+    "placement cap reached"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_37",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"allocation_usd\":65.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"allocation_usd\":35.0}]",
+  "unallocated_budget_usd": "30",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.91,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":88,\"denominator\":1112}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"spend_usd\":1110.34,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":22,\"denominator\":352}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":33,\"denominator\":561}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_37\",\"detail\":\"Lower cost per fulfilled first app order from new install. The budget is $130 and the evidence cutoff is Oct 15.\"},{\"source_id\":\"scope_655\",\"detail\":\"Eligible placement in Colorado. Spend cap $65.\"},{\"source_id\":\"outcome-report_2768\",\"detail\":\"Colorado qualifying outcome report for ad_98: 154 confirmed.\"},{\"source_id\":\"secondary-report_1383\",\"detail\":\"Seven day uninstall rate was 88 of 1,112 over 7 days.\"},{\"source_id\":\"ad-limit_131\",\"detail\":\"Ad limit for ad_98 in Colorado (in force at the cutoff): $65. Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_2770\",\"detail\":\"Colorado qualifying outcome report for ad_97: 88 confirmed.\"},{\"source_id\":\"secondary-report_1384\",\"detail\":\"Seven day uninstall rate was 33 of 561 over 7 days.\"},{\"source_id\":\"ad-limit_132\",\"detail\":\"Ad limit for ad_97 in Colorado (in force at the cutoff): $65. Placement approval for this variant and segment.\"},{\"source_id\":\"scope_656\",\"detail\":\"Eligible placement in Texas. Spend cap $35.\"},{\"source_id\":\"outcome-report_2772\",\"detail\":\"Texas qualifying outcome report for ad_98: 55 confirmed.\"},{\"source_id\":\"secondary-report_1385\",\"detail\":\"Seven day uninstall rate was 22 of 352 over 7 days.\"},{\"source_id\":\"delivery_1314\",\"detail\":\"ad_98 ran in Colorado on Sep 4. $1,045 spent, 82,906 impressions, 3,179 clicks.\"},{\"source_id\":\"ad_98\",\"detail\":\"PUMA ad ad_98. Copy: “Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.” CTA: “Install Now”. Linked image: app-exclusive-drops-1080446293931056.jpg.\"},{\"source_id\":\"delivery_1315\",\"detail\":\"ad_97 ran in Colorado on Sep 4. $1,045 spent, 64,213 impressions, 2,492 clicks.\"},{\"source_id\":\"ad_97\",\"detail\":\"PUMA ad ad_97. Copy: “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” CTA: “Install Now”. Linked image: app-early-access-1829335934289583.jpg.\"},{\"source_id\":\"delivery_1316\",\"detail\":\"ad_98 ran in Texas on Sep 4. $1,110.34 spent, 60,837 impressions, 1,335 clicks.\"}]",
+  "rationale": "Fund ad_98 in Colorado with $65: $6.79 per fulfilled first app order from new install, 7.91% seven day uninstall rate against the 10% limit. The amount is bounded by its signed ad limit and the placement spend cap. Fund ad_98 in Texas with $35: $20.19 per fulfilled first app order from new install, 6.25% seven day uninstall rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_97 in Colorado. $30 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

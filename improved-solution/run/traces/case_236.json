@@ -1,0 +1,88 @@
+{
+ "case_id": "case_236",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 28
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_1179"
+    },
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_13",
+    "scope_1179",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_236",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1179\"},\"allocation_usd\":130.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1179\"},\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":368}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1179\"},\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":408}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening shot\",\"proposed_change\":\"Test a cut that opens on the footage played at 00:04–00:07.8 of the linked video and moves the current opener later.\",\"reference\":\"00:04–00:07.8 in the linked original video\",\"reason\":\"That segment drew 244 CTA clicks from 6,772 playbacks at its start (3.60 per 100), the highest rate of the played segments.\",\"source_id\":\"video-segment_451\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_12 with the current creative\",\"B: ad_12 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first fulfilled attributed app order is lower and its Seven day uninstall rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_236\",\"detail\":\"Lower cost per first fulfilled attributed app order. The budget is $130 and the evidence cutoff is Jun 4.\"},{\"source_id\":\"scope_1179\",\"detail\":\"Eligible placement in Seattle. Spend cap $130.\"},{\"source_id\":\"outcome-report_4406\",\"detail\":\"Seattle qualifying outcome report for ad_13: 104 confirmed.\"},{\"source_id\":\"secondary-report_2146\",\"detail\":\"Seven day uninstall rate was 32 of 408 over 7 days.\"},{\"source_id\":\"ad-limit_626\",\"detail\":\"Ad limit for ad_13 in Seattle (in force at the cutoff): $105. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.\"},{\"source_id\":\"outcome-report_4408\",\"detail\":\"Seattle qualifying outcome report for ad_12: 104 confirmed.\"},{\"source_id\":\"secondary-report_2147\",\"detail\":\"Seven day uninstall rate was 24 of 368 over 7 days.\"},{\"source_id\":\"ad-limit_629\",\"detail\":\"Ad limit for ad_12 in Seattle (in force at the cutoff): $130. Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.\"},{\"source_id\":\"delivery_2097\",\"detail\":\"ad_13 ran in Seattle on Apr 21. $666.32 spent, 54,207 impressions, 1,683 clicks.\"},{\"source_id\":\"video-segment_449\",\"detail\":\"ad_13 played 00:00–00:03 in delivery_2097: 12,736 playbacks at the segment start, 114 CTA clicks.\"},{\"source_id\":\"video-segment_450\",\"detail\":\"ad_13 played 00:03–00:04 in delivery_2097: 7,739 playbacks at the segment start, 70 CTA clicks.\"},{\"source_id\":\"video-segment_451\",\"detail\":\"ad_13 played 00:04–00:07.8 in delivery_2097: 6,772 playbacks at the segment start, 244 CTA clicks.\"},{\"source_id\":\"video-segment_475\",\"detail\":\"ad_13 played 00:07.8–00:10 in delivery_2097: 4,990 playbacks at the segment start, 47 CTA clicks.\"},{\"source_id\":\"ad_13\",\"detail\":\"Starbucks ad ad_13. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked video: scheduled-pickup-1094349916323568.mp4.\"},{\"source_id\":\"delivery_2098\",\"detail\":\"ad_12 ran in Seattle on Apr 21. $666.32 spent, 38,848 impressions, 1,136 clicks.\"},{\"source_id\":\"ad_12\",\"detail\":\"Starbucks ad ad_12. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked image: .\"},{\"source_id\":\"scope_1180\",\"detail\":\"Boston is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4410\",\"detail\":\"Boston qualifying outcome report for ad_146: 152 confirmed.\"},{\"source_id\":\"secondary-report_2148\",\"detail\":\"Seven day uninstall rate was 55 of 750 over 7 days.\"},{\"source_id\":\"delivery_2099\",\"detail\":\"ad_146 ran in Boston on Apr 7. $753.52 spent, 50,387 impressions, 1,987 clicks.\"},{\"source_id\":\"ad_146\",\"detail\":\"Starbucks ad ad_146. Copy: “Choose a pickup time in the Starbucks app before you leave.\\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked video: scheduled-pickup-1094349916323568.mp4.\"}]",
+  "rationale": "Fund ad_12 in Seattle with $130: $6.41 per first fulfilled attributed app order, 6.52% seven day uninstall rate against the 10% limit. The amount is bounded by its signed ad limit and the placement spend cap. Left unfunded because the money ran out: ad_13 in Seattle."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

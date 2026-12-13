@@ -1,0 +1,86 @@
+{
+ "case_id": "case_135",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "funnel_gap": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_384"
+    },
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_58",
+    "scope_384",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_135",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"allocation_usd\":135.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.3,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":344}},{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":384}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_135\",\"detail\":\"Lower cost per first confirmed two channel cross post. The budget is $135 and the evidence cutoff is Apr 9.\"},{\"source_id\":\"scope_384\",\"detail\":\"Eligible placement in US Eastern. Spend cap $135.\"},{\"source_id\":\"outcome-report_1826\",\"detail\":\"US Eastern qualifying outcome report for ad_58: 52 confirmed. Signed review replacing the cumulative snapshot. Exclusions include one channel never confirms, or repeated runs by the same workspace.\"},{\"source_id\":\"secondary-report_967\",\"detail\":\"Two channel publication failure rate was 36 of 384 over 3 days.\"},{\"source_id\":\"outcome-report_1825\",\"detail\":\"US Eastern qualifying outcome report for ad_61: 68 confirmed.\"},{\"source_id\":\"secondary-report_968\",\"detail\":\"Two channel publication failure rate was 32 of 344 over 3 days.\"},{\"source_id\":\"delivery_898\",\"detail\":\"ad_58 ran in US Eastern on Feb 11. $388.88 spent, 42,903 impressions, 1,363 clicks.\"},{\"source_id\":\"ad_58\",\"detail\":\"Fanout ad ad_58. Copy: “Schedule a test post\\nOpen on the calendar” CTA: “Schedule a test post”. Linked image: .\"},{\"source_id\":\"delivery_899\",\"detail\":\"ad_61 ran in US Eastern on Feb 11. $388.88 spent, 41,322 impressions, 1,423 clicks.\"},{\"source_id\":\"ad_61\",\"detail\":\"Fanout ad ad_61. Copy: “Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist” CTA: “Schedule a test post”. Linked image: .\"},{\"source_id\":\"scope_385\",\"detail\":\"Sydney is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1828\",\"detail\":\"Sydney qualifying outcome report for ad_58: 112 confirmed.\"},{\"source_id\":\"secondary-report_969\",\"detail\":\"Two channel publication failure rate was 44 of 448 over 3 days.\"},{\"source_id\":\"delivery_900\",\"detail\":\"ad_58 ran in Sydney on Feb 11. $388.88 spent, 36,384 impressions, 896 clicks.\"}]",
+  "rationale": "Fund ad_61 in US Eastern with $135: $5.72 per first confirmed two channel cross post, 9.30% two channel publication failure rate against the 12% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_58 in US Eastern. For ad_61 in US Eastern, 344 announcement scheduled were recorded before verification, but 68 first confirmed two channel cross posts survived the signed review, a gap of 276. The earlier step is counted before the review, so it includes cases that did not end as qualifying outcomes."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

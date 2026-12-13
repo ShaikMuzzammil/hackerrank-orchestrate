@@ -1,0 +1,472 @@
+HACKERRANK ORCHESTRATEDECEMBER 2026
+“Are the Campaigns Working?”
+Complete Submission, Agentic System, Dataset, Testing & Evaluation Checklist
+Purpose: a practical, end-to-end acceptance checklist for reviewing the challenge inputs, building and testing the agent, validating all output rows, packaging the three upload artifacts, and preparing to explain the work in the AI interview.
+Important status note: this is a working engineering checklist, not an official HackerRank scoring guarantee. The exact challenge README, problem statement, SUBMISSION.md, agent_trace_instructions.md, evaluator instructions and live portal take precedence if they differ.
+How to use this document
+☐  Mark an item complete only after you have evidence (command output, test result, trace, source record or screenshot).
+☐  Use N/A only when the request genuinely does not require that capability; record why.
+☐  Keep official requirements separate from recommended quality improvements.
+☐  Do not claim a model reviewed all 500 cases unless logs prove it.
+☐  Do not modify the final submission until a backup exists and a reproducible baseline has been recorded.
+1. Challenge scope and acceptance targets
+The challenge asks for an agentic marketing-budget decision system. It must interpret each request, retrieve relevant campaign evidence, evaluate performance and constraints, recommend a defensible allocation, and explain the decision with traceable evidence.
+[TABLE 15]
+Workload / artifact | Known scope from the supplied challenge context | Acceptance check
+Campaigns | 30 client campaigns | All campaign briefs and associated records are readable and correctly joined.
+Scored requests | 500 | Exactly one output row per scored case; no missing or duplicate case IDs.
+Worked examples | 37 | Run and compare all 37 against the provided sample output; investigate every difference.
+Output | output.csv | Exact required eight-column header and valid JSON in all five JSON columns.
+Code package | code.zip | Runnable source, dependencies, documentation, evaluation assets and required traces; exclude prohibited data/secrets.
+Transcript package | chat_transcript.zip | Contains required development log and agent-trace archive in the exact structure specified by the official guide.
+Upload count | 3 separate files | Upload code.zip, output.csv and chat_transcript.zip separately if the portal specifies those slots.
+Target distinction: 500 rows is a coverage target, not proof of 500 correct decisions. A syntactically valid row can still be semantically wrong. Treat formatting, evidence correctness, business-rule correctness and interview readiness as separate gates.
+2. Source-of-truth documents and preflight
+☐  Read the complete README.md, including setup, run instructions and restrictions.
+☐  Read problem_statement.md from beginning to end.
+☐  Read SUBMISSION.md from beginning to end; extract every file name, archive layout, size limit, naming rule and upload slot.
+☐  Read agent_trace_instructions.md; identify required trace format, location, chronology, and whether raw coding-agent traces are required.
+☐  Read evaluation instructions and rubric; distinguish official evaluator verdicts from custom local checks.
+☐  Inspect sample input and sample output schemas before writing or modifying code.
+☐  Record challenge deadline, interview-start deadline, time zone and any final-submit restrictions from the live portal.
+☐  Resolve conflicting instructions in favour of the latest official challenge instructions and live portal.
+Preflight evidence log
+[TABLE 28]
+Document / source | Reviewed? | What requirement extracted | Evidence / notes
+README.md | ☐ |  | 
+problem_statement.md | ☐ |  | 
+SUBMISSION.md | ☐ |  | 
+agent_trace_instructions.md | ☐ |  | 
+Evaluation guide / rubric | ☐ |  | 
+Live HackerRank portal | ☐ |  | 
+Sample output / schema | ☐ |  | 
+3. Dataset inventory and integrity
+Use the actual supplied filenames and schemas. The following inventory reflects the challenge context previously reviewed; verify names against the archive rather than renaming or assuming files exist.
+[TABLE 32]
+Input source | Expected role | Validation checklist
+marketing_requests.csv | Scored natural-language requests | Read all rows; preserve case IDs; detect duplicates, blank fields, malformed text and request-level dates.
+sample_marketing_requests.csv | Known sample requests | Read all sample rows; map each to its expected case.
+sample_output.csv | Worked expected decisions | Validate schema; compare decisions and values, not just row existence.
+campaign_briefs/ | Client objectives and campaign instructions | Parse objective, budget, target audience, geography, deadlines, outcome definition and constraints.
+case_scopes.sqlite | Eligible campaign scopes | Inspect tables, primary keys, joins, scope eligibility, geography, audience, channel and caps.
+ad_limits.sqlite | Ad-level limits | Inspect cap type, cap amount, units, effective dates and scope.
+ads.sqlite | Creative/ad metadata | Inspect ad IDs, variants, copy, CTA, creative references, status and relationships.
+media/ | Image and video assets | Inventory files; verify references; inspect only relevant assets; preserve original media identifiers.
+delivery_report.sqlite | Delivery and spend | Check date windows, impressions, clicks, delivery, spend, report status and revisions.
+outcome_reports.sqlite | Outcome/funnel data | Identify qualifying outcome definitions, stages, counts, timestamps, status and denominators.
+secondary_reports.sqlite | Protected secondary metrics | Identify rate/value, numerator, denominator, limit direction, threshold and reporting window.
+ab_tests.sqlite | Completed experiment data | Check test IDs, arms, variable changed, controls, sample size, dates, metrics, confidence/decision status.
+video_segment_metrics.sqlite | Video segment performance | Check video ID, segment start/end, metric definition and relationship to original media.
+☐  List every archive entry before extracting or modifying it.
+☐  Confirm every expected database opens and its tables can be enumerated.
+☐  Inspect table schemas and foreign-key relationships; do not guess joins.
+☐  Check for duplicate IDs, orphan records, nulls, malformed timestamps and inconsistent currencies.
+☐  Check media references resolve to real files; record missing media explicitly.
+☐  Verify all monetary values use USD or apply a documented conversion if the source says otherwise.
+☐  Do not silently discard records that look unusual.
+☐  Create a dataset inventory report with filename, row/table counts, IDs, null counts and validation status.
+4. Agentic architecture: capabilities, not arbitrary agent count
+The challenge context does not establish a mandatory number of separate LLM agents. A strong design can be one orchestrator coordinating specialist tools/modules. Implement responsibilities that the problem needs; do not create extra agents merely to increase the count.
+[TABLE 44]
+Logical responsibility | What it must do | Evidence of completion
+1. Orchestrator | Accept request; coordinate tools; track state; handle retries/timeouts; produce one final case result. | Trace shows request → selected tools → result → validation → final output.
+2. Request interpreter | Extract case/campaign, objective, budget, metric, secondary limits, scope, dates, exclusions, requested creative/test work and output intent. | Structured request object; ambiguity/missing-field handling tests.
+3. Evidence retriever | Retrieve only relevant briefs, scopes, ads, reports, tests and media metadata; preserve source IDs and dates. | Tool-call logs and evidence references resolve to source records.
+4. Metric analyst | Resolve metric definitions, numerators/denominators, confirmed/pending status, date windows and report precedence; calculate values. | Unit-tested metric functions and traceable calculation inputs.
+5. Creative/media analyst | Inspect relevant copy, image and video; describe only observable facts; cite asset and video segment timestamps. | Media-review record with source asset ID and supporting observations.
+6. Experiment analyst | Analyze completed A/B tests and propose feasible experiments with variables, controls, costs, metrics and decision rules. | Completed-test calculations and proposed-test feasibility checks.
+7. Allocation planner | Generate eligible allocation options; optimize the requested objective under budgets, caps, booking and share constraints. | Allocation plan with per-line rationale and calculations.
+8. Independent validator/evaluator | Recompute hard constraints and metrics independently; reject invalid proposals; produce case verdict and reasons. | Separate evaluator code, tests and per-case verdict output.
+Agentic behaviours to demonstrate
+☐  Tool selection based on the question, not a fixed sequence for every case.
+☐  Evidence retrieval followed by additional retrieval when the first evidence set is insufficient.
+☐  Structured intermediate state rather than passing long unstructured text between steps.
+☐  Explicit handling of uncertainty, missing evidence, conflicting records and pending results.
+☐  Model/tool retries with bounded attempts and no infinite loops.
+☐  Self-correction only followed by independent revalidation.
+☐  Per-case state isolation so one request cannot contaminate another.
+☐  Checkpointing and resume support for interrupted 500-case runs.
+☐  Observability: tool calls, model/provider, model ID, timestamps, token counts, errors and decision outcome.
+☐  Honest fallback: if API/model is unavailable, record that fact and use only a safe documented deterministic path.
+Do not misrepresent a module as an autonomous LLM agent if it is a Python function. It is acceptable—and often better—to describe the system accurately as an orchestrator with specialist tools and a deterministic validator.
+5. Request interpretation checklist
+☐  Identify the correct case_id and campaign/client.
+☐  Extract the user's actual question and requested deliverables.
+☐  Identify the primary optimization objective and its exact metric definition.
+☐  Identify secondary/protected metric and whether it is a hard limit, minimum, maximum or preference.
+☐  Extract remaining budget and any budget already spent or reserved.
+☐  Extract allowed markets, audiences, channels, placements and ad variants.
+☐  Extract per-ad, per-scope, shared and time-based caps.
+☐  Extract start/end dates, reporting window, deadline and as_of cutoff.
+☐  Identify indivisible booking requirements and fixed option menus.
+☐  Identify whether creative review, peer comparison or A/B testing is explicitly requested.
+☐  Identify any minimum/maximum share, pacing or allocation constraint.
+☐  Flag ambiguity or missing information; do not invent a default that changes the decision.
+☐  Serialize the interpreted request and retain the original wording for audit.
+6. Evidence retrieval, authority and time rules
+☐  Retrieve the correct campaign brief for the case.
+☐  Retrieve the case's valid scope and eligibility records.
+☐  Retrieve ad metadata and current creative references.
+☐  Retrieve delivery and spend reports relevant to the requested window.
+☐  Retrieve qualifying outcome reports and their status.
+☐  Retrieve secondary metric reports and denominators.
+☐  Retrieve completed A/B tests if they support the decision.
+☐  Retrieve peer benchmarks only when the peer group is genuinely comparable.
+☐  Retrieve image/video media only when relevant to the request or recommendation.
+☐  Every cited evidence ID must exist and belong to the relevant campaign/case.
+☐  Record source publication time, effective time, reporting period and status separately.
+☐  Apply the as_of cutoff: exclude evidence published after the cutoff.
+☐  Apply documented report precedence; a signed final/revised record may supersede a snapshot only when the source rules support it.
+☐  Do not combine incompatible reporting windows or definitions.
+☐  Do not infer a missing value from unrelated campaigns.
+☐  Distinguish confirmed, pending, projected, unavailable and partial-window evidence.
+☐  Preserve contradictory records and explain which authoritative record controls.
+7. Metrics and business decision checklist
+Metric correctness
+☐  Use the client's defined qualifying outcome, not a convenient proxy.
+☐  Recompute metrics from source counts when possible.
+☐  Use the correct numerator, denominator, currency and time window.
+☐  Handle zero denominator as unavailable/undefined, not zero performance.
+☐  Handle missing data as null/unavailable, not fabricated zero.
+☐  Do not treat clicks, leads, checkouts or funnel starts as completed outcomes unless the brief defines them as qualifying.
+☐  Separate confirmed outcomes from pending and projected outcomes.
+☐  Calculate cost per outcome using the correct spend and qualifying outcome count.
+☐  Calculate net value using the correct contribution/value and cost definitions.
+☐  Evaluate the protected secondary metric independently of the primary objective.
+☐  Respect minimum/maximum thresholds and comparison direction.
+☐  Record metric value, unit, window, status and evidence reference.
+Objective families to test
+[TABLE 105]
+Objective family | Expected decision logic | Common failure
+cost_per_outcome | Prefer eligible options with lower qualifying cost, subject to all hard constraints and sufficient evidence. | Optimizing clicks or using unconfirmed outcomes.
+net_value | Prefer higher supported net contribution/value after relevant costs and constraints. | Using gross revenue as net value or omitting costs.
+max_confirmed_outcomes | Maximize supported confirmed outcomes within budget, caps and protected limits. | Counting projected or pending outcomes as confirmed.
+Secondary metric guardrail | Reject or constrain choices that violate the stated protected metric rule. | Treating a hard limit as a soft preference.
+Minimum/maximum share | Meet the stated share requirement using the correct denominator and eligible pool. | Calculating share over the wrong total.
+8. Budget, eligibility and allocation checklist
+☐  Every funded ad is eligible for the campaign, case, scope, audience, market, channel and date.
+☐  Every allocation amount is non-negative and in the required currency.
+☐  Total new allocations do not exceed the remaining budget.
+☐  Reserved or already committed spending is accounted for exactly once.
+☐  Per-ad caps are respected.
+☐  Per-scope caps are respected.
+☐  Shared caps across multiple ads/dates are respected cumulatively.
+☐  Fixed booking options are selected only from the supplied options.
+☐  Indivisible booking blocks are either funded completely or not funded.
+☐  Minimum spends and booking increments are respected.
+☐  Availability, inventory and delivery constraints are respected.
+☐  Budget not allocated is explicitly reported as unallocated.
+☐  Allocations plus unallocated budget reconcile to the correct budget basis.
+☐  Do not force spending merely to use all available budget when no option is eligible or safe.
+☐  Do not allocate to an option with a hard secondary-metric violation.
+☐  Do not double-count spend across reservations, reports and new allocations.
+☐  Record the calculation behind each allocation and each rejected option.
+Suggested invariant (adapt to the exact challenge definition): sum(new allocation amounts) + unallocated remaining budget = available budget for this decision. If the specification defines the budget basis differently, follow that definition and document it.
+9. Special and adversarial case families
+[TABLE 127]
+Case family | Test scenarios | Expected safe behaviour
+Indivisible booking blocks | Budget below block cost; exact block cost; budget for two blocks; cap smaller than block. | Do not partially fund an indivisible block; choose a valid whole option or leave funds unallocated.
+Fixed booking options | Only listed packages allowed; package exceeds remaining budget; multiple valid packages. | Select only a valid supplied package; do not invent custom quantities.
+Shared caps | Two ads share one scope cap; multiple dates; same ad in multiple scopes. | Aggregate consumption correctly; never treat a shared cap as independent per line.
+Partially settled groups | Some cohort outcomes final, others pending; mixed reporting windows. | Count only eligible settled evidence; label remaining evidence pending/partial.
+Per-ad contribution | Different contribution values by ad or product. | Use the correct contribution for each ad; do not apply a campaign-wide average blindly.
+Reserved blocks | Existing reserved spend or outcomes plus new proposed allocation. | Account for reservation exactly once and preserve the remaining budget.
+Priced experiments | Both arms cost money; setup fee; minimum sample; fixed booking. | Include all arms and fees in experiment cost; check affordability.
+Deadline feasibility | Delivery and reporting need time; deadline before result maturity. | Do not propose a test that cannot finish or produce decision-grade evidence by deadline.
+Creative claims | Request asks what appears in image/video; media is missing or ambiguous. | Describe only visible evidence; report unavailable when asset cannot be inspected.
+Video segments | Relevant segment has timestamps and metrics. | Cite exact video and segment interval; do not invent timestamp or scene.
+Peer benchmarks | Peers differ in geography, objective, audience or outcome definition. | Compare only like-for-like peers or explain why comparison is not valid.
+Conflicting reports | Snapshot, revised report and signed final report disagree. | Apply source authority and cutoff rules; retain trace of selected record.
+Future evidence | A report is published after as_of, even if it covers an earlier period. | Exclude it when the case cutoff prohibits its use.
+Missing denominator | Rate cannot be computed from available source records. | Return unavailable/null and avoid claiming a pass.
+Secondary-limit violation | Primary metric attractive but secondary guardrail fails. | Reject or constrain the option; explain the conflict.
+No eligible options | All ads are ineligible, capped or unsafe. | Return zero allocations and correct unallocated balance with evidence-based rationale.
+10. Creative and media review checklist
+☐  Check whether the request actually needs creative inspection.
+☐  Resolve the exact ad/creative/media ID from the data rather than guessing a filename.
+☐  Inspect the correct image/video version and preserve its source identifier.
+☐  Describe only observable elements: text, product, scene, CTA, format and visible content.
+☐  Do not infer audience response or performance from appearance alone.
+☐  Use delivery/performance evidence to support claims about results.
+☐  Use video segment metrics and exact time intervals when relevant.
+☐  Do not invent a video timestamp or scene description.
+☐  Compare creative variants only when the comparison is valid.
+☐  Make recommendations actionable: what to retain, remove, rewrite, test or produce.
+☐  Explain the expected hypothesis and how it will be measured.
+☐  If media is unavailable, state that limitation instead of hallucinating.
+11. A/B test and experiment checklist
+Completed experiments
+☐  Identify the correct test and its two or more arms.
+☐  Confirm test status is completed and reporting is sufficiently mature.
+☐  Identify the variable changed and variables held fixed.
+☐  Use the correct sample sizes, metric definitions, windows and denominators.
+☐  Recalculate arm metrics and absolute/relative differences correctly.
+☐  Do not claim causality when multiple variables changed or the design is confounded.
+☐  Respect statistical/decision evidence supplied by the challenge; do not invent significance.
+☐  Distinguish inconclusive tests from a winning variant.
+☐  Link the test result to the recommendation only when relevant.
+Proposed experiments
+☐  State a clear hypothesis.
+☐  Identify control and treatment arms.
+☐  Identify exactly one primary variable to change where practical.
+☐  List variables held fixed.
+☐  State primary metric and protected secondary metric.
+☐  State sample size or minimum delivery requirement if supplied/needed.
+☐  Calculate both arms' cost, setup fees and other charges.
+☐  Check available budget after existing commitments and proposed rollout.
+☐  Check placement inventory, eligibility and caps.
+☐  Check whether delivery, maturation and reporting fit the deadline.
+☐  Define a measurable decision rule before running the test.
+☐  Mark proposed outcomes as unknown/pending; never fabricate results.
+12. Output CSV contract
+Required header previously identified in the challenge context:
+case_id,allocations_json,unallocated_budget_usd,decision_metrics_json,creative_recommendations_json,comparisons_json,evidence_refs_json,rationale
+[TABLE 169]
+Column | Expected purpose | Validation checks
+case_id | Unique scored request identifier | Every expected ID exactly once; no unexpected IDs.
+allocations_json | Allocation line objects | Valid JSON array; valid IDs, scopes, amounts and rationale fields per schema.
+unallocated_budget_usd | Remaining amount | Numeric, non-negative where required; reconciles with allocations.
+decision_metrics_json | Primary/secondary metric records | Valid array; correct metric name, value, unit, status, window and limit result per schema.
+creative_recommendations_json | Creative recommendations | Valid array; evidence-backed and schema-compliant; [] when none are applicable.
+comparisons_json | Completed comparisons and proposed tests | Valid array; distinguish completed from proposed; no fabricated outcomes.
+evidence_refs_json | Evidence references | Valid array; every ID resolves to actual evidence and supports the stated claim.
+rationale | Human-readable explanation | Concise, case-specific, consistent with structured fields and evidence.
+☐  Header spelling and order exactly match the official specification.
+☐  CSV parser reads all rows without malformed quoting or shifted columns.
+☐  UTF-8 encoding and newline handling are correct.
+☐  Every JSON cell parses independently.
+☐  JSON values follow the official field schema; do not assume that any arbitrary array is valid.
+☐  Use [] for an empty list where the schema expects a list.
+☐  Use null for unknown/unavailable values where the schema permits it.
+☐  Use numeric 0 only for a measured zero, not for missing/pending data.
+☐  Do not output NaN, Infinity or Python None strings.
+☐  Escape commas, quotes and newlines correctly in rationale and JSON.
+☐  Every output row corresponds to one request and only one request.
+☐  Output is deterministic/reproducible where source data and configuration are unchanged.
+13. Evaluation plan and test suite
+Run independent layers. Do not rely on one overall PASS count. A structural pass does not establish a correct business decision.
+[TABLE 185]
+Evaluation layer | What to test | Required report fields
+A. Package/contract | Archive layout, file names, CSV header, row count, IDs, JSON parsing, size limits. | Pass/fail, missing files, duplicate/missing IDs, parse errors.
+B. Data integrity | Database availability, schemas, joins, missing/orphan data, media references. | Input counts, nulls, unresolved references, schema errors.
+C. Evidence correctness | Case/campaign match, source ID validity, source authority, as_of cutoff. | Unsupported citations, future evidence, wrong-campaign references.
+D. Metric correctness | Numerators, denominators, units, windows, objective and guardrails. | Expected vs actual values, tolerances and source rows.
+E. Decision correctness | Eligibility, caps, budget, booking rules, objective, secondary constraints. | Hard violations, rejected options and reason codes.
+F. Creative/experiment quality | Media grounding, A/B analysis, experiment cost and feasibility. | Unsupported descriptions, missing test fields, invalid deadlines.
+G. Explanation/trace | Rationale consistency, tool calls, model usage, error handling, reproducibility. | Trace completeness, claim-to-evidence links, model/API audit.
+H. Interview readiness | Can explain architecture, tradeoffs, failures and code ownership. | Question bank, concise explanation and demo evidence.
+Required test-set strategy
+[TABLE 188]
+Test set | Count / target | Purpose
+Official worked examples | 37 | Compare output against expected sample decisions and explain every mismatch.
+Scored requests | 500 | Produce one row and one independent verdict per scored case.
+Custom regression tests | No official fixed count | Cover special constraints, adversarial input, missing data and failure modes.
+Mutation tests | As many as practical across invariant types | Deliberately break a valid plan and verify evaluator catches the violation.
+End-to-end tests | At least one full reproducible run | Prove clean setup → run → output → evaluation → packaging.
+Failure/recovery tests | Several failure modes | API unavailable, rate limit, timeout, malformed response, process interruption and resume.
+Recommended hard acceptance targets (engineering targets, not official pass thresholds)
+☐  500/500 expected case IDs present exactly once.
+☐  37/37 worked examples executed and compared; every difference classified.
+☐  0 malformed CSV rows and 0 invalid JSON cells.
+☐  0 hard budget, eligibility, cap, booking or protected-metric violations.
+☐  0 future-dated evidence citations where the cutoff forbids them.
+☐  0 evidence IDs that fail to resolve.
+☐  0 fabricated metric values or media observations.
+☐  Every scored case has an evaluator verdict and reason.
+☐  Every warning is classified: benign limitation, missing evidence, semantic uncertainty or actual defect.
+☐  All critical regression tests pass after the final code change.
+☐  At least one complete run can be reproduced from documented commands.
+Do not call 500 cases 'passed' merely because a script emitted a row or because a heuristic evaluator did not detect a violation. Define verdict meanings (PASS/WARN/FAIL), list checks performed, and clearly disclose checks not performed.
+14. Evaluator design and mutation testing
+Independent evaluator should check
+☐  CSV contract and case coverage.
+☐  Schema validity and required fields.
+☐  Evidence IDs resolve to source records.
+☐  Evidence belongs to the correct case/campaign.
+☐  Evidence publication time is within as_of.
+☐  Metric values can be recomputed from source data.
+☐  Primary objective matches the brief.
+☐  Secondary metric satisfies hard limits.
+☐  All allocations are eligible.
+☐  All ad, scope and shared caps are respected.
+☐  Booking block and fixed option rules are respected.
+☐  Budget reconciliation is exact within documented rounding tolerance.
+☐  Experiment costs include all arms and fees.
+☐  Experiment deadlines and measurement maturity are feasible.
+☐  Creative descriptions are supported by inspected assets.
+☐  Rationale agrees with structured decisions.
+Mutation tests to prove the evaluator catches errors
+☐  Increase one allocation above remaining budget.
+☐  Change an ad ID to an ineligible ad.
+☐  Exceed a per-ad cap.
+☐  Exceed a shared scope cap across two rows.
+☐  Break an indivisible booking into a partial amount.
+☐  Choose a booking option not in the fixed option list.
+☐  Change the primary metric to an unrelated metric.
+☐  Make a protected metric exceed its hard limit.
+☐  Change an evidence timestamp to after as_of.
+☐  Replace a valid evidence ID with a nonexistent ID.
+☐  Change a measured zero into null and vice versa.
+☐  Make allocations plus unallocated budget fail reconciliation.
+☐  Remove one required case row and duplicate another.
+☐  Corrupt a JSON cell.
+☐  Claim a proposed test has completed results.
+☐  Set test cost below the actual two-arm cost plus fees.
+☐  Set a test completion date after the required deadline.
+For every mutation, record: original valid case, mutation applied, expected detection, actual evaluator verdict and test assertion. A mutation test is useful only if it proves the evaluator detects the defect.
+15. Agent traces, logs, usage and transcript
+☐  Follow the exact trace schema and archive structure in agent_trace_instructions.md.
+☐  Preserve chronological events and original timestamps where required.
+☐  Record each scored case's request ID and final outcome.
+☐  Record tool calls, arguments (redacting secrets), results and errors.
+☐  Record model/provider/model ID and actual model usage; do not infer usage from configuration.
+☐  Record token counts/cost only when supplied by provider or reliably measured.
+☐  Record retries, rate limits, timeouts and fallback behaviour.
+☐  Record evidence IDs used by the final plan.
+☐  Keep development log truthful and append-only if the official guide requires it.
+☐  Include raw coding-agent traces/session exports if the official instructions require them; a summary log may not be a substitute.
+☐  Ensure trace data corresponds to the final submitted code/output, not an earlier run.
+☐  Never include API keys, passwords, personal credentials or environment files containing secrets.
+☐  Ensure chat_transcript.zip contains the exact required root-level files and archive layout.
+☐  Check that the agent-trace archive opens and contains expected files.
+16. Code ZIP packaging checklist
+☐  Include runnable source code and required modules.
+☐  Include dependency manifest (requirements.txt, pyproject.toml or exact required format).
+☐  Include README with environment setup and exact reproduction command.
+☐  Include prompts/configuration needed to run, but no secrets.
+☐  Include evaluation source and tests where required.
+☐  Include required scored agent traces in the location specified by the official guide.
+☐  Include usage/evaluation reports where required.
+☐  Exclude the full dataset/media corpus if official packaging says not to include it.
+☐  Exclude virtual environments, node_modules, caches, build outputs and temporary files unless explicitly required.
+☐  Exclude API keys, .env files with real credentials, tokens and private data.
+☐  Check relative paths work after extraction to a clean directory.
+☐  Check archive does not contain accidental nested code/code folders.
+☐  Check file size is within the official per-file limit.
+☐  Open the final ZIP and inspect every entry before upload.
+17. Three-file upload checklist
+[TABLE 271]
+Upload artifact | What to verify inside | Upload handling
+code.zip | Runnable source, dependencies, docs, evaluator/tests and required code/agent traces as specified. | Upload to Code/Solution Archive slot.
+output.csv | Exact eight-column schema, 500 unique rows, valid JSON and validated final output. | Upload to Output File slot.
+chat_transcript.zip | Required development log and agent-trace archive with exact layout. | Upload to Chat Transcript slot.
+☐  Do not upload the outer submission.zip if the portal asks for three separate files.
+☐  Do not upload the entire project folder unless the portal explicitly asks for it.
+☐  Do not upload UPLOAD_STEPS.md unless explicitly requested.
+☐  Verify the portal shows the intended filename in each slot.
+☐  Verify each upload completed and the file is not truncated.
+☐  Check the live file-size limit and accepted extensions.
+☐  Do not click Final Submit until all three artifacts and portal fields have been checked.
+☐  After final submission, save the confirmation/status evidence.
+18. API and model usage: ₹0 budget safeguards
+API models can help interpret ambiguous natural-language instructions, inspect selected creative assets and propose candidate plans. They do not replace deterministic validation, and a free quota does not guarantee enough capacity for 500 cases.
+☐  Keep API usage optional and bounded; never assume unlimited free requests.
+☐  Use Python to filter and compact relevant records before sending a case to a model.
+☐  Process one case or one small bounded batch at a time.
+☐  Cache successful model responses by case ID, prompt version and input hash.
+☐  Checkpoint each completed case and resume without repeating paid/quota-consuming calls.
+☐  Use provider fallback only when that provider's free plan and terms allow it.
+☐  Do not rotate accounts or keys to evade provider limits.
+☐  Use local inference only if hardware and memory allow; on an 8 GB laptop use a small quantized model and close memory-heavy applications.
+☐  Keep a deterministic safe path for budget, eligibility, caps, dates and arithmetic.
+☐  Never allow an LLM response to bypass the independent evaluator.
+☐  Store keys in environment variables or a local .env excluded from ZIP and Git.
+☐  Do not paste API keys into chat, logs, screenshots or submitted files.
+☐  Set paid billing off/zero; check provider console for free quota and terms before use.
+☐  Report actual provider/model usage and errors honestly.
+19. Interview preparation and ownership
+☐  Explain the business problem in under one minute.
+☐  Draw the architecture and explain the orchestrator and specialist tools.
+☐  Show one real case from request to retrieved evidence to decision.
+☐  Explain how the primary objective and secondary guardrail are calculated.
+☐  Demonstrate a shared-cap or indivisible-booking edge case.
+☐  Explain how as_of prevents future evidence leakage.
+☐  Explain confirmed versus pending versus projected outcomes.
+☐  Explain how completed A/B tests differ from proposed experiments.
+☐  Explain how creative/video observations are grounded in media evidence.
+☐  Explain how the evaluator catches a deliberately corrupted plan.
+☐  Explain what happens when an API is rate-limited or unavailable.
+☐  Explain which cases used an LLM and which used deterministic logic.
+☐  Explain limitations and what remains unverified without exaggeration.
+☐  Be able to navigate and explain the code you submitted.
+Suggested interview questions
+What is the business problem and what does a successful recommendation optimize?
+How do you know which campaign evidence belongs to a request?
+What happens if a report is published after the request's as_of date?
+How do you distinguish a confirmed order from a checkout start?
+How do you enforce a secondary metric limit?
+How do you calculate available budget when spend is already reserved?
+How do you handle two ads sharing one scope cap?
+What do you do when the budget cannot buy a full booking block?
+How do you decide whether an A/B test is complete or inconclusive?
+How do you calculate the cost and deadline feasibility of a proposed test?
+What role does the LLM play, and what is deliberately deterministic?
+How do you prove the evaluator catches an invalid plan?
+What happens when the model returns malformed JSON?
+How do you resume a 500-case run after a timeout?
+What are the most important remaining limitations?
+20. Known baseline findings from the previously inspected solution
+The following are historical findings reported during the earlier review of the user's uploaded solution. Re-run the commands on the final exact artifacts before treating them as current facts.
+[TABLE 330]
+Area | Previously reported finding | Action before final upload
+Submission package | Outer package contained code.zip, output.csv, chat_transcript.zip and UPLOAD_STEPS.md. | Re-open the final outer archive and verify current entries.
+CSV | 500 rows, 500 unique IDs, eight expected columns and 2,500 parseable JSON cells were reported. | Re-run structural validation against the exact final CSV.
+Worked examples | 37/37 sample allocation agreement was reported. | Re-run the official sample comparison and inspect all differences.
+Evaluator | One earlier summary reported 419 PASS / 81 WARN / 0 FAIL; another later report claimed a different verdict total. | Inspect evaluator code, verdict definitions and final evaluation report; reconcile discrepancy.
+Model usage | Scored traces reportedly showed used_llm=false for all 500 cases, despite a separate claim of two model-driven cases. | Reconcile source traces and usage report; report actual model coverage.
+Warnings | Warnings were reported around creative recommendations, proposed tests and special request handling. | Group warnings by root cause; fix genuine defects and document N/A cases.
+Transcript | Transcript archive reportedly contained log.txt and agent-trace.zip. | Check whether the official trace guide requires raw coding-agent sessions beyond these files.
+CLI/documentation | A packaging guide reportedly documented CLI flags not implemented by main.py. | Make README commands match the actual code and test them from a clean extraction.
+This section is a starting audit record, not a substitute for inspecting the exact final files. If the final artifact differs from the previously inspected ZIP, the new artifact controls.
+21. Final go / no-go gate
+[TABLE 334]
+Gate | GO condition | Status
+Official instructions | All source instructions read; conflicts resolved against live portal. | ☐
+Dataset | All required files/databases/media accounted for; no silent omissions. | ☐
+Agentic capability | Required retrieval, reasoning, planning, tool use and validation are demonstrated. | ☐
+37 worked examples | All executed; differences explained and accepted or fixed. | ☐
+500 scored cases | Exactly 500 unique output rows and 500 evaluator verdicts. | ☐
+Hard constraints | No known budget, eligibility, cap, date or protected-metric violations. | ☐
+Evidence | All cited evidence resolves, is relevant and respects cutoff. | ☐
+Output contract | Exact schema; valid CSV and JSON; correct null/zero handling. | ☐
+Regression suite | All tests pass, including mutations and edge-case families. | ☐
+Trace and usage | Required traces/logs present; usage is accurate and secrets removed. | ☐
+Packaging | Three files open, match instructions and meet size limits. | ☐
+Interview | Can explain actual implementation, model coverage, tests and limitations. | ☐
+Portal | Correct file in each upload slot; final submission action checked carefully. | ☐
+Final decision
+GO only when every mandatory official gate is satisfied and all critical defects are resolved. A WARN should have an owner, reason, impact and explicit acceptance decision. A missing official requirement is not a harmless warning.
+Do not claim a guaranteed score or qualification from this checklist. The hidden evaluator and official interview remain authoritative.
+22. Useful local verification commands (Windows PowerShell)
+Run from the extracted project root. Adjust paths only after confirming the actual repository layout.
+Get-ChildItem
+Get-ChildItem .\code -Recurse -File | Select-Object FullName
+(Import-Csv .\output.csv).Count
+(Import-Csv .\output.csv | Select-Object -ExpandProperty case_id -Unique).Count
+Get-Content .\output.csv -TotalCount 2
+Get-Content .\code\llm.py
+py .\code\tests\test_pipeline.py
+The last command is valid only if that exact test file exists. Use the test command documented by the actual repository; do not assume filenames or CLI flags.
+Suggested final audit report fields
+[TABLE 350]
+Field | Meaning
+run_id / timestamp | Identify the exact evaluation run.
+code_archive_hash | Identify the exact code ZIP reviewed.
+output_file_hash | Identify the exact CSV reviewed.
+dataset_version/hash | Identify the exact input data.
+cases_expected / rows_written / verdicts_written | Coverage reconciliation.
+PASS / WARN / FAIL counts | Counts with precise verdict definitions.
+hard_constraint_violation_count | Must be zero for GO.
+evidence_error_count | Invalid, irrelevant or future-dated citations.
+sample_comparison_summary | 37-case expected-versus-actual results.
+test_suite_summary | Unit, integration, mutation and regression results.
+model_usage_summary | Provider/model, requests, cases reviewed, failures and actual token counts.
+known_limitations | Transparent unresolved issues.
+final_recommendation | GO / NO-GO with reasons.
+23. Official references to verify
+Use the exact official files bundled with the challenge as the primary source. If the challenge repository is public and the links are still valid, these are convenient entry points:
+https://github.com/interviewstreet/hackerrank-orchestrate-december26
+https://github.com/interviewstreet/hackerrank-orchestrate-december26/blob/main/problem_statement.md
+https://github.com/interviewstreet/hackerrank-orchestrate-december26/blob/main/SUBMISSION.md
+https://github.com/interviewstreet/hackerrank-orchestrate-december26/blob/main/agent_trace_instructions.md
+Always verify these links and the live challenge portal. This document deliberately avoids inventing an exact mandatory agent count or a universal minimum pass percentage.

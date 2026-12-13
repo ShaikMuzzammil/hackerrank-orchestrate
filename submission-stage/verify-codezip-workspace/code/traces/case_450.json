@@ -1,0 +1,95 @@
+{
+ "case_id": "case_450",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 6,
+   "catalog": 30
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_933"
+    },
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_127",
+    "scope_932",
+    "scope spend cap is zero"
+   ],
+   [
+    "ad_128",
+    "scope_932",
+    "scope spend cap is zero"
+   ]
+  ],
+  "blocked": [
+   [
+    "ad_127",
+    "scope_933",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_450",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_933\"},\"allocation_usd\":160.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_933\"},\"spend_usd\":523.8,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":420}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_933\"},\"spend_usd\":523.8,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":360}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_932\"},\"spend_usd\":523.8,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.21,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":536}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_932\"},\"spend_usd\":523.8,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":420}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_450\",\"detail\":\"Lower cost per retained order with featured Creme Bar. The budget is $160 and the evidence cutoff is May 8.\"},{\"source_id\":\"scope_932\",\"detail\":\"Eligible placement in Northeast. Spend cap $0.\"},{\"source_id\":\"outcome-report_3656\",\"detail\":\"Northeast qualifying outcome report for ad_127: 85 confirmed.\"},{\"source_id\":\"secondary-report_1808\",\"detail\":\"Featured bar substitution rate was 44 of 536 over 3 days.\"},{\"source_id\":\"outcome-report_3658\",\"detail\":\"Northeast qualifying outcome report for ad_128: 45 confirmed.\"},{\"source_id\":\"secondary-report_1809\",\"detail\":\"Featured bar substitution rate was 30 of 420 over 3 days.\"},{\"source_id\":\"scope_933\",\"detail\":\"Eligible placement in Northeast. Spend cap $160.\"},{\"source_id\":\"outcome-report_3660\",\"detail\":\"Northeast qualifying outcome report for ad_127: 40 confirmed.\"},{\"source_id\":\"secondary-report_1810\",\"detail\":\"Featured bar substitution rate was 25 of 360 over 3 days.\"},{\"source_id\":\"outcome-report_3662\",\"detail\":\"Northeast qualifying outcome report for ad_128: 105 confirmed.\"},{\"source_id\":\"secondary-report_1811\",\"detail\":\"Featured bar substitution rate was 35 of 420 over 3 days.\"},{\"source_id\":\"delivery_1739\",\"detail\":\"ad_127 ran in Northeast on Apr 23. $523.80 spent, 44,667 impressions, 1,922 clicks.\"},{\"source_id\":\"ad_127\",\"detail\":\"Hershey’s ad ad_127. Copy: “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.” CTA: “Shop Now”. Linked video: creme-bars-15s-1419606686685883.mp4.\"},{\"source_id\":\"delivery_1740\",\"detail\":\"ad_128 ran in Northeast on Apr 23. $523.80 spent, 46,768 impressions, 1,493 clicks.\"},{\"source_id\":\"ad_128\",\"detail\":\"Hershey’s ad ad_128. Copy: “Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.” CTA: “Shop Now”. Linked video: creme-bars-6s-1071196952278470.mp4.\"},{\"source_id\":\"delivery_1741\",\"detail\":\"ad_127 ran in Northeast on Apr 23. $523.80 spent, 45,479 impressions, 1,222 clicks.\"},{\"source_id\":\"delivery_1742\",\"detail\":\"ad_128 ran in Northeast on Apr 23. $523.80 spent, 41,084 impressions, 1,640 clicks.\"},{\"source_id\":\"scope_934\",\"detail\":\"Midwest is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3664\",\"detail\":\"Midwest qualifying outcome report for ad_127: 100 confirmed.\"},{\"source_id\":\"secondary-report_1812\",\"detail\":\"Featured bar substitution rate was 35 of 470 over 3 days.\"},{\"source_id\":\"outcome-report_3666\",\"detail\":\"Midwest qualifying outcome report for ad_128: 145 confirmed.\"},{\"source_id\":\"secondary-report_1813\",\"detail\":\"Featured bar substitution rate was 10 of 185 over 3 days.\"},{\"source_id\":\"delivery_1743\",\"detail\":\"ad_127 ran in Midwest on Apr 23. $1,396.80 spent, 121,952 impressions, 2,545 clicks.\"},{\"source_id\":\"delivery_1744\",\"detail\":\"ad_128 ran in Midwest on Apr 23. $989.40 spent, 62,377 impressions, 1,311 clicks.\"}]",
+  "rationale": "Fund ad_128 in Northeast with $160: $4.99 per retained order with featured Creme Bar, 8.33% featured bar substitution rate against the 10% limit. The amount is bounded by the placement spend cap. Not funded: ad_127 in Northeast is not fundable (scope spend cap is zero); ad_128 in Northeast is not fundable (scope spend cap is zero). Left unfunded because the money ran out: ad_127 in Northeast."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

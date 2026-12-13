@@ -1,0 +1,76 @@
+{
+ "case_id": "case_443",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_923"
+    },
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_64",
+    "scope_924",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_443",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_923\"},\"allocation_usd\":140.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_923\"},\"spend_usd\":986.15,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":708}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_924\"},\"spend_usd\":986.15,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":936}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_443\",\"detail\":\"Lower cost per eligible attributed first app open. The budget is $140 and the evidence cutoff is Sep 16.\"},{\"source_id\":\"scope_923\",\"detail\":\"Eligible placement in designated area A. Spend cap $140.\"},{\"source_id\":\"outcome-report_3626\",\"detail\":\"designated area A qualifying outcome report for ad_63: 231 confirmed.\"},{\"source_id\":\"secondary-report_1794\",\"detail\":\"Install eligibility rejection rate was 18 of 708 over 3 days.\"},{\"source_id\":\"ad-limit_347\",\"detail\":\"Ad limit for ad_63 in designated area A (in force at the cutoff): $140. Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred.\"},{\"source_id\":\"scope_924\",\"detail\":\"Eligible placement in designated area B. Spend cap $140.\"},{\"source_id\":\"outcome-report_3628\",\"detail\":\"designated area B qualifying outcome report for ad_64: 165 confirmed.\"},{\"source_id\":\"secondary-report_1795\",\"detail\":\"Install eligibility rejection rate was 18 of 936 over 3 days.\"},{\"source_id\":\"ad-limit_349\",\"detail\":\"Ad limit for ad_64 in designated area B (in force at the cutoff): $70. Approved local backup capacity.\"},{\"source_id\":\"delivery_1725\",\"detail\":\"ad_63 ran in designated area A on Aug 30. $986.15 spent, 68,726 impressions, 2,381 clicks.\"},{\"source_id\":\"ad_63\",\"detail\":\"DraftKings ad ad_63. Copy: “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” CTA: “Install Now”. Linked image: battle-royale-app-1697032385453118.jpg.\"},{\"source_id\":\"delivery_1726\",\"detail\":\"ad_64 ran in designated area B on Aug 30. $986.15 spent, 84,759 impressions, 3,059 clicks.\"},{\"source_id\":\"ad_64\",\"detail\":\"DraftKings ad ad_64. Copy: “New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.” CTA: “Install Now”. Linked image: football-season-app-1321092556798997.jpg.\"}]",
+  "rationale": "Fund ad_63 in designated area A with $140: $4.27 per eligible attributed first app open, 2.54% install eligibility rejection rate against the 5% limit. The amount is bounded by its signed ad limit and the placement spend cap. Left unfunded because the money ran out: ad_64 in designated area B."
+ }
+}

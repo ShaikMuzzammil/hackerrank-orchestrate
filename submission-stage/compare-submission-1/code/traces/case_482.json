@@ -1,0 +1,83 @@
+{
+ "case_id": "case_482",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_102",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_budget_usd": 68.0,
+  "excluded": [
+   [
+    "ad_102",
+    "scope_574",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_482",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"allocation_usd\":67.0}]",
+  "unallocated_budget_usd": "68",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":540.0,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":303}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":454.72,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":324}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_102\",\"reference\":\"Current copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_102 as it runs today\",\"B: ad_102 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per fulfilled paid featured tiramisu drink order is lower and its Paid pickup cancellation rate stays within the 8% limit; otherwise keep A.\",\"available_for_test_usd\":68.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_482\",\"detail\":\"Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135 and the evidence cutoff is Jul 22.\"},{\"source_id\":\"scope_574\",\"detail\":\"Eligible placement in Los Angeles. Spend cap $135.\"},{\"source_id\":\"outcome-report_2484\",\"detail\":\"Los Angeles qualifying outcome report for ad_102: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_1256\",\"detail\":\"Paid pickup cancellation rate was 18 of 324 over 3 days.\"},{\"source_id\":\"outcome-report_2482\",\"detail\":\"Los Angeles qualifying outcome report for ad_101: 48 confirmed.\"},{\"source_id\":\"secondary-report_1257\",\"detail\":\"Paid pickup cancellation rate was 18 of 303 over 3 days.\"},{\"source_id\":\"ad-limit_113\",\"detail\":\"Ad limit for ad_101 in Los Angeles (in force at the cutoff): $67. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_1187\",\"detail\":\"ad_102 ran in Los Angeles on Jul 7. $454.72 spent, 28,926 impressions, 616 clicks.\"},{\"source_id\":\"ad_102\",\"detail\":\"CHAGEE ad ad_102. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-01.jpg.\"},{\"source_id\":\"delivery_1188\",\"detail\":\"ad_101 ran in Los Angeles on Jul 7. $540 spent, 43,700 impressions, 655 clicks.\"},{\"source_id\":\"ad_101\",\"detail\":\"CHAGEE ad ad_101. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-02.jpg.\"},{\"source_id\":\"scope_575\",\"detail\":\"Orange County is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2486\",\"detail\":\"Orange County qualifying outcome report for ad_102: 8 confirmed.\"},{\"source_id\":\"secondary-report_1258\",\"detail\":\"Paid pickup cancellation rate was 12 of 276 over 3 days.\"},{\"source_id\":\"delivery_1189\",\"detail\":\"ad_102 ran in Orange County on Jun 28. $227.36 spent, 26,641 impressions, 699 clicks.\"}]",
+  "rationale": "Fund ad_101 in Los Angeles with $67: $11.25 per fulfilled paid featured tiramisu drink order, 5.94% paid pickup cancellation rate against the 8% limit. The amount is bounded by its signed ad limit. Not funded: ad_102 in Los Angeles has no confirmed qualifying outcome. $68 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_102 has a settled count of zero, so a follow-up creative test is recommended."
+ }
+}

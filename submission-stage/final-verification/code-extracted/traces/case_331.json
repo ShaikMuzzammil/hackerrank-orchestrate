@@ -1,0 +1,100 @@
+{
+ "case_id": "case_331",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2187",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [
+   "ad_06",
+   "ad_07",
+   "ad_08",
+   "ad_09",
+   "ad_11",
+   "ad_145"
+  ],
+  "asks": {
+   "new_creative": true,
+   "comparison": true,
+   "test": true,
+   "benchmark": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_86",
+    "scope_1243",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_331",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"allocation_usd\":120.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"spend_usd\":778.61,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":224}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1243\"},\"spend_usd\":778.61,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":406}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_85\",\"reference\":\"Current copy: “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_85 with the current creative\",\"B: ad_85 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first paid delivered eligible app order is lower and its First order delivery failure rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_331\",\"detail\":\"Lower cost per first paid delivered eligible app order. The budget is $120 and the evidence cutoff is Nov 21.\"},{\"source_id\":\"scope_1243\",\"detail\":\"Eligible placement in Hyderabad. Spend cap $120.\"},{\"source_id\":\"outcome-report_4588\",\"detail\":\"Hyderabad qualifying outcome report for ad_85: 147 confirmed.\"},{\"source_id\":\"secondary-report_2221\",\"detail\":\"First order delivery failure rate was 14 of 224 over 3 days.\"},{\"source_id\":\"outcome-report_4590\",\"detail\":\"Hyderabad qualifying outcome report for ad_86: 119 confirmed.\"},{\"source_id\":\"secondary-report_2222\",\"detail\":\"First order delivery failure rate was 28 of 406 over 3 days.\"},{\"source_id\":\"delivery_2184\",\"detail\":\"ad_85 ran in Hyderabad on Nov 10. $778.61 spent, 111,020 impressions, 2,191 clicks.\"},{\"source_id\":\"ad_85\",\"detail\":\"Flipkart ad ad_85. Copy: “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.” CTA: “Shop Now”. Linked image: apparel-first-order-2747340085716616.jpg.\"},{\"source_id\":\"delivery_2185\",\"detail\":\"ad_86 ran in Hyderabad on Nov 10. $778.61 spent, 98,899 impressions, 1,855 clicks.\"},{\"source_id\":\"ad_86\",\"detail\":\"Flipkart ad ad_86. Copy: “Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.” CTA: “Shop Now”. Linked image: pet-accessory-first-order-4829636330599991.jpg.\"},{\"source_id\":\"scope_1244\",\"detail\":\"Pune is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4592\",\"detail\":\"Pune qualifying outcome report for ad_86: 217 confirmed.\"},{\"source_id\":\"secondary-report_2223\",\"detail\":\"First order delivery failure rate was 63 of 819 over 3 days.\"},{\"source_id\":\"delivery_2186\",\"detail\":\"ad_86 ran in Pune on Oct 13. $917 spent, 159,549 impressions, 3,132 clicks.\"},{\"source_id\":\"delivery_2187\",\"detail\":\"ad_91 ran in Hyderabad on Nov 10 and spent $438.52.\"}]",
+  "rationale": "Fund ad_85 in Hyderabad with $120: $5.30 per first paid delivered eligible app order, 6.25% first order delivery failure rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_86 in Hyderabad. delivery_2187 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "case_id": "case_316",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 23
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_25",
+    "scope": {
+     "scope_id": "scope_843"
+    },
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_24",
+    "scope_840",
+    "scope spend cap is zero"
+   ]
+  ],
+  "blocked": [
+   [
+    "ad_24",
+    "scope_841",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_316",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"allocation_usd\":140.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"spend_usd\":269.55,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":500}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_841\"},\"spend_usd\":269.55,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":450}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_840\"},\"spend_usd\":269.55,\"qualifying_outcomes\":115,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":315}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_316\",\"detail\":\"Lower cost per unique confirmed intended guide download. The budget is $140 and the evidence cutoff is Feb 21.\"},{\"source_id\":\"scope_840\",\"detail\":\"Eligible placement in United States. Spend cap $0.\"},{\"source_id\":\"outcome-report_3373\",\"detail\":\"United States qualifying outcome report for ad_24: 115 confirmed.\"},{\"source_id\":\"secondary-report_1673\",\"detail\":\"Failed guide delivery rate was 20 of 315 over 3 days.\"},{\"source_id\":\"scope_841\",\"detail\":\"Eligible placement in United States. Spend cap $140.\"},{\"source_id\":\"outcome-report_3375\",\"detail\":\"United States qualifying outcome report for ad_24: 75 confirmed.\"},{\"source_id\":\"secondary-report_1674\",\"detail\":\"Failed guide delivery rate was 25 of 450 over 3 days.\"},{\"source_id\":\"scope_843\",\"detail\":\"Eligible placement in Canada. Spend cap $140.\"},{\"source_id\":\"outcome-report_3379\",\"detail\":\"Canada qualifying outcome report for ad_25: 105 confirmed.\"},{\"source_id\":\"secondary-report_1676\",\"detail\":\"Failed guide delivery rate was 25 of 500 over 3 days.\"},{\"source_id\":\"delivery_1604\",\"detail\":\"ad_24 ran in United States on Feb 5. $269.55 spent, 18,489 impressions, 841 clicks.\"},{\"source_id\":\"ad_24\",\"detail\":\"Postman ad ad_24. Copy: “Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.” CTA: “Download”. Linked image: api-platform-guide-908447204974668.jpg.\"},{\"source_id\":\"delivery_1605\",\"detail\":\"ad_24 ran in United States on Feb 5. $269.55 spent, 24,443 impressions, 1,385 clicks.\"},{\"source_id\":\"delivery_1607\",\"detail\":\"ad_25 ran in Canada on Feb 5. $269.55 spent, 28,070 impressions, 1,349 clicks.\"},{\"source_id\":\"ad_25\",\"detail\":\"Postman ad ad_25. Copy: “Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.” CTA: “Download”. Linked image: api-platform-finserv-guide-4126846444292440.jpg.\"},{\"source_id\":\"scope_842\",\"detail\":\"Canada is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3377\",\"detail\":\"Canada qualifying outcome report for ad_25: 90 confirmed.\"},{\"source_id\":\"secondary-report_1675\",\"detail\":\"Failed guide delivery rate was 27 of 468 over 3 days.\"},{\"source_id\":\"delivery_1606\",\"detail\":\"ad_25 ran in Canada on Feb 5. $269.55 spent, 19,996 impressions, 1,286 clicks.\"}]",
+  "rationale": "Fund ad_25 in Canada with $140: $2.57 per unique confirmed intended guide download, 5.00% failed guide delivery rate against the 8% limit. The amount is bounded by the placement spend cap. Not funded: ad_24 in United States is not fundable (scope spend cap is zero). Left unfunded because the money ran out: ad_24 in United States."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "case_id": "case_212",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope": {
+     "scope_id": "scope_772"
+    },
+    "allocation_usd": 77.0
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_773"
+    },
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_budget_usd": 43.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_124",
+    "scope_772",
+    "placement cap reached"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_212",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_772\"},\"allocation_usd\":77.0},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_773\"},\"allocation_usd\":35.0}]",
+  "unallocated_budget_usd": "43",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_772\"},\"spend_usd\":1233.76,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6158.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":66,\"denominator\":1056}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_773\"},\"spend_usd\":1310.87,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"value\":1923.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":33,\"denominator\":726}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_772\"},\"spend_usd\":1233.76,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":3386.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":756}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_212\",\"detail\":\"Maximize net value from retained eligible Coastal Collection order. The budget is $155 and the evidence cutoff is Jun 18.\"},{\"source_id\":\"scope_772\",\"detail\":\"Eligible placement in New York. Spend cap $77.\"},{\"source_id\":\"outcome-report_3147\",\"detail\":\"New York qualifying outcome report for ad_124: 110 confirmed.\"},{\"source_id\":\"secondary-report_1565\",\"detail\":\"Coastal collection return rate was 42 of 756 over 7 days.\"},{\"source_id\":\"ad-limit_216\",\"detail\":\"Ad limit for ad_124 in New York (in force at the cutoff): $77. Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3149\",\"detail\":\"New York qualifying outcome report for ad_123: 176 confirmed.\"},{\"source_id\":\"secondary-report_1566\",\"detail\":\"Coastal collection return rate was 66 of 1,056 over 7 days.\"},{\"source_id\":\"ad-limit_217\",\"detail\":\"Ad limit for ad_123 in New York (in force at the cutoff): $77. Placement approval for this variant and segment.\"},{\"source_id\":\"scope_773\",\"detail\":\"Eligible placement in Massachusetts. Spend cap $35.\"},{\"source_id\":\"outcome-report_3151\",\"detail\":\"Massachusetts qualifying outcome report for ad_124: 77 confirmed.\"},{\"source_id\":\"secondary-report_1567\",\"detail\":\"Coastal collection return rate was 33 of 726 over 7 days.\"},{\"source_id\":\"delivery_1496\",\"detail\":\"ad_124 ran in New York on Jun 3. $1,233.76 spent, 102,856 impressions, 2,714 clicks.\"},{\"source_id\":\"ad_124\",\"detail\":\"Bose ad ad_124. Copy: “QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection” CTA: “Check availability”. Linked video: coastal-quietcomfort-headphones-4530401040552792.mp4.\"},{\"source_id\":\"delivery_1497\",\"detail\":\"ad_123 ran in New York on Jun 3. $1,233.76 spent, 85,315 impressions, 3,800 clicks.\"},{\"source_id\":\"ad_123\",\"detail\":\"Bose ad ad_123. Copy: “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.” CTA: “Shop Now”. Linked image: coastal-sport-open-earbuds-2400310990780695.jpg.\"},{\"source_id\":\"delivery_1498\",\"detail\":\"ad_124 ran in Massachusetts on Jun 3. $1,310.87 spent, 96,425 impressions, 2,931 clicks.\"}]",
+  "rationale": "Fund ad_123 in New York with $77: $6,158.24 historical net value, 6.25% coastal collection return rate against the 8% limit. The amount is bounded by its signed ad limit and the placement spend cap. Fund ad_124 in Massachusetts with $35: $1,923.13 historical net value, 4.55% coastal collection return rate against the 8% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_124 in New York. $43 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

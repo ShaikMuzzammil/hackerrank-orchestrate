@@ -1,0 +1,100 @@
+{
+ "case_id": "case_106",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2014",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [
+   "ad_06",
+   "ad_07",
+   "ad_08",
+   "ad_09",
+   "ad_11",
+   "ad_145"
+  ],
+  "asks": {
+   "new_creative": true,
+   "comparison": true,
+   "test": true,
+   "benchmark": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_1118"
+    },
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_118",
+    "scope_1118",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_106",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"allocation_usd\":150.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":29,\"denominator\":348}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":252}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_117\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_117\",\"reference\":\"Current copy: “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_117 with the current creative\",\"B: ad_117 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per retained eligible Soundgear Clips order is lower and its Eligible soundgear clips return rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_106\",\"detail\":\"Lower cost per retained eligible Soundgear Clips order. The budget is $150 and the evidence cutoff is Jul 18.\"},{\"source_id\":\"scope_1118\",\"detail\":\"Eligible placement in California. Spend cap $150.\"},{\"source_id\":\"outcome-report_4225\",\"detail\":\"California qualifying outcome report for ad_117: 195 confirmed.\"},{\"source_id\":\"secondary-report_2074\",\"detail\":\"Eligible soundgear clips return rate was 29 of 348 over 7 days.\"},{\"source_id\":\"outcome-report_4227\",\"detail\":\"California qualifying outcome report for ad_118: 143 confirmed.\"},{\"source_id\":\"secondary-report_2075\",\"detail\":\"Eligible soundgear clips return rate was 18 of 252 over 7 days.\"},{\"source_id\":\"delivery_2011\",\"detail\":\"ad_117 ran in California on Jul 7. $1,003.99 spent, 82,589 impressions, 1,872 clicks.\"},{\"source_id\":\"ad_117\",\"detail\":\"JBL ad ad_117. Copy: “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” CTA: “Shop now”. Linked video: soundgear-sisters-getaway-1148597707925628.mp4.\"},{\"source_id\":\"delivery_2012\",\"detail\":\"ad_118 ran in California on Jul 7. $1,003.99 spent, 60,189 impressions, 1,252 clicks.\"},{\"source_id\":\"ad_118\",\"detail\":\"JBL ad ad_118. Copy: “Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.” CTA: “Shop now”. Linked video: soundgear-sisters-training-1022795287549995.mp4.\"},{\"source_id\":\"scope_1119\",\"detail\":\"Florida is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4229\",\"detail\":\"Florida qualifying outcome report for ad_118: 325 confirmed.\"},{\"source_id\":\"secondary-report_2076\",\"detail\":\"Eligible soundgear clips return rate was 49 of 644 over 7 days.\"},{\"source_id\":\"delivery_2013\",\"detail\":\"ad_118 ran in Florida on Jun 9. $1,182.48 spent, 96,025 impressions, 3,055 clicks.\"},{\"source_id\":\"delivery_2014\",\"detail\":\"ad_122 ran in California on Jul 7 and spent $338.36.\"}]",
+  "rationale": "Fund ad_117 in California with $150: $5.15 per retained eligible Soundgear Clips order, 8.33% eligible soundgear clips return rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_118 in California. delivery_2014 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

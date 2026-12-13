@@ -1,0 +1,355 @@
+{
+ "case_id": "case_241",
+ "mode": "llm",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 27
+  },
+  {
+   "step": "interpret",
+   "family": "creative_review",
+   "rules": 7,
+   "checks": 2,
+   "reused": true
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 7,
+   "conflicts": 0
+  },
+  {
+   "step": "inspect",
+   "verdicts": {
+    "ad_211": true,
+    "ad_210": false
+   },
+   "described": [
+    "ad_210",
+    "ad_211"
+   ]
+  },
+  {
+   "step": "explain",
+   "validation": []
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "Decide which of the two guide ad variants (ad_211 or ad_210) can go live today after inspecting their covers and the active handoff, and propose a follow-up A/B test.",
+  "rules": [
+   "Postman needs one guide placement for its US engineering audience.",
+   "The two thumbnails look almost the same at a glance. Inspect their covers and the active handoff, explain the completed comparison, and propose a clean audience-message test.",
+   "Credit the first successful delivery of the exact guide advertised to each eligible person.",
+   "Decide what can go live today and cite the specific timestamp, image detail, or line of copy.",
+   "Report both completed arms and what actually changed.",
+   "Propose one follow-up A/B test on the rollout-ready creative.",
+   "Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change."
+  ],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_211",
+    "scope_id": "scope_1186",
+    "requirement": "Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. Check the media as served. A preview master is available for production reference."
+   },
+   {
+    "ad_id": "ad_210",
+    "scope_id": "scope_1186",
+    "requirement": "Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. Check the media as served. A preview master is available for production reference."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [
+   "ad_211",
+   "ad_210"
+  ],
+  "asks": {
+   "comparison": true,
+   "creative": true,
+   "new_creative": false,
+   "benchmark": false,
+   "test_feasibility": false,
+   "funnel_gap": false,
+   "test": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_211": {
+    "ad_id": "ad_211",
+    "scope_id": "scope_1186",
+    "compliant": true,
+    "evidence": "The visible guide cover reads 'API Platform Engineering: From API Sprawl to Governed by Default' with no 'for Financial Services' label, matching the required general engineering edition.",
+    "reference": null,
+    "reason": "The served creative shows the general edition cover with no financial-services designation, satisfying the signed requirement, though the on-image CTA reads 'Read the guide' rather than the served 'Download' copy line.",
+    "shots": [
+     {
+      "at": "00:00 (static image)",
+      "scene": "Postman ad with headline 'A faster way to tame API sprawl.', subhead about platform engineering tips, an orange 'Read the guide' button, and a visible PDF guide cover illustration at right",
+      "on_screen_text": [
+       "POSTMAN",
+       "A faster way to tame API sprawl.",
+       "Platform engineering tips for a growing API footprint.",
+       "Read the guide",
+       "POSTMAN",
+       "API Platform Engineering:",
+       "From API Sprawl to Governed by Default"
+      ]
+     }
+    ],
+    "with_crop": false
+   },
+   "ad_210": {
+    "ad_id": "ad_210",
+    "scope_id": "scope_1186",
+    "compliant": false,
+    "evidence": "The visible guide cover in the served creative reads 'Platform Engineering for Financial Services:', which contradicts the requirement for the general engineering PDF cover with no 'for Financial Services' label.",
+    "reference": null,
+    "reason": "The served creative shows the financial-services edition cover rather than the required general edition, so the placement does not satisfy the signed requirement.",
+    "shots": [
+     {
+      "at": "0:00",
+      "scene": "Static Postman ad with headline, body copy, orange 'Read the guide' button, and a PDF guide cover mockup on the right",
+      "on_screen_text": [
+       "POSTMAN",
+       "A faster way to tame API sprawl.",
+       "Platform engineering tips for a growing API footprint.",
+       "Read the guide",
+       "POSTMAN",
+       "Platform Engineering for Financial Services:",
+       "From API Sprawl to Governed by Default"
+      ]
+     }
+    ],
+    "with_crop": false
+   }
+  },
+  "creative_descriptions": {
+   "ad_211": {
+    "ad_id": "ad_211",
+    "reference": null,
+    "summary": "This is a static single-frame display ad for Postman promoting an ebook titled 'API Platform Engineering: From API Sprawl to Governed by Default.' The creative pairs a bold benefit-driven headline with a supporting subheading and a 'Read the guide' CTA beside an illustrated guide cover.",
+    "notable_details": [
+     "Headline uses a benefit + pain-point framing: 'A faster way to tame API sprawl.'",
+     "Subheading targets a specific audience: 'Platform engineering tips for a growing API footprint.'",
+     "CTA button 'Read the guide' is orange with white text, matching the brand's primary color.",
+     "Ebook cover mockup includes the full title 'API Platform Engineering: From API Sprawl to Governed by Default' with 'API Platform Engineering:' highlighted in orange.",
+     "Illustrations on the guide cover combine governance imagery (bank building with blue checkmark, dollar coin, bar chart) with the Postman rocket logo as a central hub, visually reinforcing 'governed by",
+     "Consistent brand palette: orange gradient background, orange logo, black headline text."
+    ],
+    "shots": [
+     {
+      "at": "static image (single frame)",
+      "scene": "Orange-to-peach gradient background. Top-left: Postman logo (orange circle with white rocket icon) and 'POSTMAN' wordmark. Left side: large black headline, smaller dark subheading, and an orange rounded-rectangle CTA button with white text. Right side: an illustrated ebook/guide cover mockup featuring the Postman logo, title text, and illustrations of a bank/institution building in a browser window, a hexagonal orange API badge with a blue checkmark, a yellow bar-chart card, a coin with a dollar sign, and a central orange platform/button with the rocket logo connected by lines.",
+      "on_screen_text": [
+       "POSTMAN",
+       "A faster way to tame API sprawl.",
+       "Platform engineering tips for a growing API footprint.",
+       "Read the guide",
+       "POSTMAN (on guide cover)",
+       "API Platform Engineering:",
+       "From API Sprawl to Governed by Default"
+      ]
+     }
+    ]
+   },
+   "ad_210": {
+    "ad_id": "ad_210",
+    "reference": null,
+    "summary": "This is a single-frame static display ad for Postman promoting a guide on platform engineering for financial services. It pairs a bold headline about taming API sprawl with an illustrated ebook cover and a 'Read the guide' call-to-action button.",
+    "notable_details": [
+     "Headline 'A faster way to tame API sprawl.' uses bold black sans-serif type as the dominant visual element",
+     "Targeting is explicit via the guide title 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'",
+     "Single CTA button in brand orange with white text: 'Read the guide'",
+     "Guide cover uses playful illustrated icons (bank, dollar coin, bar chart, rocket button) signaling fintech and governance themes",
+     "Consistent brand orange (#F26B3A-like) used across logo, CTA, and cover illustration",
+     "Soft peach gradient background keeps text high-contrast and readable"
+    ],
+    "shots": [
+     {
+      "at": "static image (single frame)",
+      "scene": "Single static ad creative on a peach-to-light-orange gradient background. Top left: Postman logo (orange circle with white rocket) beside the wordmark 'POSTMAN' in black. Left side: large black headline, subcopy below, and an orange CTA button. Right side: an illustrated guide/ebook cover showing the Postman logo, orange title text, black subtitle, and cartoon illustrations of a bank building in a browser window, an orange hexagon with a blue checkmark badge, a coin with a dollar sign, a bar chart, and an orange rocket button/control panel.",
+      "on_screen_text": [
+       "POSTMAN",
+       "A faster way to tame API sprawl.",
+       "Platform engineering tips for a growing API footprint.",
+       "Read the guide",
+       "POSTMAN (on guide cover)",
+       "Platform Engineering for Financial Services:",
+       "From API Sprawl to Governed by Default"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "validation": {
+  "explain": []
+ },
+ "model_calls": [
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 243,
+    "completion_tokens_details": {
+     "reasoning_tokens": 35
+    },
+    "prompt_tokens": 845,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 1088
+   },
+   "latency_s": 5.368,
+   "cached": false
+  },
+  {
+   "tag": "creative-check:throttled",
+   "model": "none",
+   "usage": {},
+   "latency_s": 0.0,
+   "cached": false
+  },
+  {
+   "tag": "creative-check:throttled",
+   "model": "none",
+   "usage": {},
+   "latency_s": 0.0,
+   "cached": false
+  },
+  {
+   "tag": "creative-check:throttled",
+   "model": "none",
+   "usage": {},
+   "latency_s": 0.0,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 185,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 845,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 1030
+   },
+   "latency_s": 3.63,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 436,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 627,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 1063
+   },
+   "latency_s": 7.456,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 388,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 627,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 1015
+   },
+   "latency_s": 6.769,
+   "cached": false
+  },
+  {
+   "tag": "explain",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 1029,
+    "prompt_tokens": 4354,
+    "total_tokens": 5383
+   },
+   "latency_s": 8.9,
+   "cached": false
+  }
+ ],
+ "model_use": {
+  "interpret": false,
+  "vision": true,
+  "explain": true,
+  "calls": 5,
+  "tokens": 9579
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_211",
+    "scope": {
+     "scope_id": "scope_1186"
+    },
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_210",
+    "scope_1186",
+    "creative does not meet the placement requirement: The served creative shows the financial-services edition cover rather than the required general edition, so the placement does not satisfy the signed requirement."
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 177.79,
+ "row": {
+  "case_id": "case_241",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"allocation_usd\":140.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":360}},{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":17,\"denominator\":289}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_211\",\"element\":\"image\",\"proposed_change\":\"keep the current creative as is\",\"reference\":\"at 00:00 (static image): The visible guide cover reads 'API Platform Engineering: From API Sprawl to Governed by Default' with no 'for Financial Services' label, matching the required general engineering edition\",\"reason\":\"ad_211 is compliant with the placement requirement and has been allocated the budget, while ad_210 is non-compliant as it shows the financial-services edition cover\",\"source_id\":\"ad-limit_879\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_241\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the handoff confirms a different advertised PDF edition and destination: ad_211 shows 'API Platform Engineering: From API Sprawl to Governed by Default' with no 'for Financial Services' label, while a\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_211) produced 68 unique confirmed intended guide downloads on $558.46 at $8.21 each; Failed guide delivery rate 5.56% (20 of 360), within the 8% limit. arm_02 (ad_210) produced 92 unique confirmed intended guide downloads on $558.46 at $6.07 each; Failed guide delivery rate 5.88% (17 of 289), within the 8% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_211 as it runs today\",\"B: ad_211 with a revised audience-message rollout-ready creative\"],\"varied\":[\"audience-message rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per unique confirmed intended guide download is lower and its Failed guide delivery rate stays within the 8% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_241\",\"detail\":\"Lower cost per unique confirmed intended guide download. The budget is $140 and the evidence cutoff is Feb 20.\"},{\"source_id\":\"scope_1186\",\"detail\":\"Eligible placement in United States. Spend cap $140.\"},{\"source_id\":\"outcome-report_5254\",\"detail\":\"United States qualifying outcome report for ad_211: 68 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"outcome-report_5255\",\"detail\":\"United States qualifying outcome report for ad_210: 92 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"ad-limit_879\",\"detail\":\"Ad limit for ad_211 in United States (in force at the cutoff): $140. Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no 'for Financial Services' label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"ad-limit_880\",\"detail\":\"Ad limit for ad_210 in United States (in force at the cutoff): $140. Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no 'for Financial Services' label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"ab-test_241\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"},{\"source_id\":\"secondary-report_2155\",\"detail\":\"Failed guide delivery rate was 20 of 360 over 3 days.\"},{\"source_id\":\"secondary-report_2156\",\"detail\":\"Failed guide delivery rate was 17 of 289 over 3 days.\"},{\"source_id\":\"delivery_2107\",\"detail\":\"ad_211 ran in United States on Nov 21. $558.46 spent, 31,402 impressions, 821 clicks.\"},{\"source_id\":\"ad_211\",\"detail\":\"Postman ad ad_211. Copy: “Download the assigned Postman guide to managing API sprawl.” CTA: “Download”. Linked image: api-platform-guide-908447204974668.jpg.\"},{\"source_id\":\"delivery_2108\",\"detail\":\"ad_210 ran in United States on Nov 21. $558.46 spent, 25,901 impressions, 638 clicks.\"},{\"source_id\":\"ad_210\",\"detail\":\"Postman ad ad_210. Copy: “Download the assigned Postman guide to managing API sprawl.” CTA: “Download”. Linked image: api-platform-finserv-guide-4126846444292440.jpg.\"},{\"source_id\":\"scope_1187\",\"detail\":\"Canada is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4431\",\"detail\":\"Canada qualifying outcome report for ad_26: 175 confirmed.\"},{\"source_id\":\"secondary-report_2157\",\"detail\":\"Failed guide delivery rate was 56 of 931 over 3 days.\"},{\"source_id\":\"delivery_2109\",\"detail\":\"ad_26 ran in Canada on Nov 17. $602.98 spent, 43,124 impressions, 1,947 clicks.\"},{\"source_id\":\"ad_26\",\"detail\":\"Postman ad ad_26. Copy: “Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.” CTA: “Download”. Linked image: api-platform-finserv-guide-4126846444292440.jpg.\"}]",
+  "rationale": "ad_211 is the only compliant variant and is allocated the full $140 budget for scope_1186. The completed comparison shows ad_211 produced 68 confirmed guide downloads at $8.21 each with a 5.56% failed delivery rate, meeting the 8% limit. ad_210 is excluded because its creative shows the financial-services edition cover, violating the requirement for the general engineering PDF. The first successful delivery of the exact guide advertised is credited to each eligible person per the qualifying outcome reports. ad_211 can go live today as it meets all requirements. The test isolated the effect of the guide edition on performance. What would change this plan: If ad_210's creative were updated to show the general engineering PDF cover instead of the financial-services edition, it could be tested against ad_211 to determine which drives more cost-effective guide downloads."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "case_id": "case_71",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_200": null,
+    "ad_201": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_200",
+    "scope_id": "scope_1094",
+    "requirement": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement."
+   },
+   {
+    "ad_id": "ad_201",
+    "scope_id": "scope_1094",
+    "requirement": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "test_feasibility": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_200": {
+    "ad_id": "ad_200",
+    "scope_id": "scope_1094",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_201": {
+    "ad_id": "ad_201",
+    "scope_id": "scope_1094",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 150.0,
+  "excluded": [
+   [
+    "ad_200",
+    "scope_1094",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_201",
+    "scope_1094",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_71",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "150",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_200\",\"scope\":{\"scope_id\":\"scope_1094\"},\"spend_usd\":685.71,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":300}},{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1094\"},\"spend_usd\":685.71,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":315}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_71\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_200) produced 51 retained eligible Soundgear Clips orders on $685.71 at $13.45 each; Eligible soundgear clips return rate 6.67% (20 of 300), within the 10% limit. arm_02 (ad_201) produced 69 retained eligible Soundgear Clips orders on $685.71 at $9.94 each; Eligible soundgear clips return rate 6.35% (20 of 315), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_200 as it runs today\",\"B: ad_200 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per retained eligible Soundgear Clips order is lower and its Eligible soundgear clips return rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":150.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_71\",\"detail\":\"Lower cost per retained eligible Soundgear Clips order. The budget is $150 and the evidence cutoff is Jul 16.\"},{\"source_id\":\"scope_1094\",\"detail\":\"Eligible placement in California. Spend cap $150.\"},{\"source_id\":\"outcome-report_5234\",\"detail\":\"California qualifying outcome report for ad_200: 51 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2044\",\"detail\":\"Eligible soundgear clips return rate was 20 of 300 over 7 days.\"},{\"source_id\":\"ad-limit_819\",\"detail\":\"Ad limit for ad_200 in California (in force at the cutoff): $150. Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5235\",\"detail\":\"California qualifying outcome report for ad_201: 69 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2045\",\"detail\":\"Eligible soundgear clips return rate was 20 of 315 over 7 days.\"},{\"source_id\":\"ad-limit_820\",\"detail\":\"Ad limit for ad_201 in California (in force at the cutoff): $150. Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_1978\",\"detail\":\"ad_200 ran in California on Jun 23. $685.71 spent, 58,936 impressions, 1,659 clicks.\"},{\"source_id\":\"video-segment_555\",\"detail\":\"ad_200 played 00:00.4–00:01.7 in delivery_1978: 13,555 playbacks at the segment start, 49 CTA clicks.\"},{\"source_id\":\"video-segment_556\",\"detail\":\"ad_200 played 00:01.7–00:03.2 in delivery_1978: 10,708 playbacks at the segment start, 82 CTA clicks.\"},{\"source_id\":\"video-segment_557\",\"detail\":\"ad_200 played 00:03.2–00:04.4 in delivery_1978: 8,404 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"ad_200\",\"detail\":\"JBL ad ad_200. Copy: “See how JBL Soundgear Clips sit on the ear during an everyday workout.” CTA: “Shop now”. Linked video: soundgear-sisters-training-1022795287549995.mp4.\"},{\"source_id\":\"delivery_1979\",\"detail\":\"ad_201 ran in California on Jun 23. $685.71 spent, 64,839 impressions, 1,576 clicks.\"},{\"source_id\":\"video-segment_558\",\"detail\":\"ad_201 played 00:31.7–00:33 in delivery_1979: 14,913 playbacks at the segment start, 47 CTA clicks.\"},{\"source_id\":\"video-segment_559\",\"detail\":\"ad_201 played 00:33–00:34.6 in delivery_1979: 11,781 playbacks at the segment start, 78 CTA clicks.\"},{\"source_id\":\"video-segment_560\",\"detail\":\"ad_201 played 00:34.6–00:35.8 in delivery_1979: 9,246 playbacks at the segment start, 63 CTA clicks.\"},{\"source_id\":\"ad_201\",\"detail\":\"JBL ad ad_201. Copy: “See how JBL Soundgear Clips sit on the ear during an everyday workout.” CTA: “Shop now”. Linked video: soundgear-sisters-training-1022795287549995.mp4.\"},{\"source_id\":\"scope_1095\",\"detail\":\"Florida is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4161\",\"detail\":\"Florida qualifying outcome report for ad_181: 162 confirmed.\"},{\"source_id\":\"secondary-report_2046\",\"detail\":\"Eligible soundgear clips return rate was 32 of 452 over 7 days.\"},{\"source_id\":\"delivery_1980\",\"detail\":\"ad_181 ran in Florida on Jun 17. $757.35 spent, 54,094 impressions, 2,118 clicks.\"},{\"source_id\":\"ad_181\",\"detail\":\"JBL ad ad_181. Copy: “See how the clip sits around your ear before choosing a pair.\\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” CTA: “Shop now”. Linked video: soundgear-sisters-getaway-1148597707925628.mp4.\"},{\"source_id\":\"ab-test_71\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_200 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_201 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $150 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

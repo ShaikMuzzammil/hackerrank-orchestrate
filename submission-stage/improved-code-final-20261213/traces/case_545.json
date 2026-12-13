@@ -1,0 +1,84 @@
+{
+ "case_id": "case_545",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 13
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": 9,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_608"
+    },
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_budget_usd": 65.0,
+  "excluded": [
+   [
+    "ad_97",
+    "scope_608",
+    "qualifying outcome is pending"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_545",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"allocation_usd\":65.0}]",
+  "unallocated_budget_usd": "65",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":7,\"denominator\":88}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":5,\"denominator\":69}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_545\",\"detail\":\"Lower cost per fulfilled first app order from new install. The budget is $130 and the evidence cutoff is Oct 14.\"},{\"source_id\":\"scope_608\",\"detail\":\"Eligible placement in Colorado. Spend cap $130.\"},{\"source_id\":\"outcome-report_2601\",\"detail\":\"Colorado qualifying outcome for ad_97 is pending. Expected Oct 19.\"},{\"source_id\":\"secondary-report_1309\",\"detail\":\"Seven day uninstall rate was 5 of 69 over 7 days.\"},{\"source_id\":\"outcome-report_2600\",\"detail\":\"Colorado qualifying outcome report for ad_98: 11 confirmed.\"},{\"source_id\":\"secondary-report_1310\",\"detail\":\"Seven day uninstall rate was 7 of 88 over 7 days.\"},{\"source_id\":\"ad-limit_119\",\"detail\":\"Ad limit for ad_98 in Colorado (in force at the cutoff): $65. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_1240\",\"detail\":\"ad_97 ran in Colorado on Oct 3. $118.68 spent, 9,848 impressions, 207 clicks.\"},{\"source_id\":\"ad_97\",\"detail\":\"PUMA ad ad_97. Copy: “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” CTA: “Install Now”. Linked image: app-early-access-1829335934289583.jpg.\"},{\"source_id\":\"delivery_1241\",\"detail\":\"ad_98 ran in Colorado on Oct 3. $118.68 spent, 12,172 impressions, 419 clicks.\"},{\"source_id\":\"ad_98\",\"detail\":\"PUMA ad ad_98. Copy: “Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.” CTA: “Install Now”. Linked image: app-exclusive-drops-1080446293931056.jpg.\"}]",
+  "rationale": "Fund ad_98 in Colorado with $65: $10.79 per fulfilled first app order from new install, 7.95% seven day uninstall rate against the 10% limit. The amount is bounded by its signed ad limit. Not funded: ad_97 in Colorado has a qualifying outcome that is still pending (expected Oct 19). $65 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

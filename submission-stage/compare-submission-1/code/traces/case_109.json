@@ -1,0 +1,83 @@
+{
+ "case_id": "case_109",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_58",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "allocation_usd": 67.0
+   }
+  ],
+  "unallocated_budget_usd": 68.0,
+  "excluded": [
+   [
+    "ad_58",
+    "scope_366",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_109",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"allocation_usd\":67.0}]",
+  "unallocated_budget_usd": "68",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":356}},{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":271.52,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":378}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_58\",\"reference\":\"Current copy: “Schedule a test post\\nOpen on the calendar”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_58 as it runs today\",\"B: ad_58 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first confirmed two channel cross post is lower and its Two channel publication failure rate stays within the 12% limit; otherwise keep A.\",\"available_for_test_usd\":68.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_109\",\"detail\":\"Lower cost per first confirmed two channel cross post. The budget is $135 and the evidence cutoff is Apr 7.\"},{\"source_id\":\"scope_366\",\"detail\":\"Eligible placement in US Eastern. no scope spend cap.\"},{\"source_id\":\"outcome-report_1762\",\"detail\":\"US Eastern qualifying outcome report for ad_58: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_940\",\"detail\":\"Two channel publication failure rate was 39 of 378 over 3 days.\"},{\"source_id\":\"outcome-report_1760\",\"detail\":\"US Eastern qualifying outcome report for ad_61: 44 confirmed.\"},{\"source_id\":\"secondary-report_941\",\"detail\":\"Two channel publication failure rate was 36 of 356 over 3 days.\"},{\"source_id\":\"ad-limit_79\",\"detail\":\"Ad limit for ad_61 in US Eastern (in force at the cutoff): $67. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_871\",\"detail\":\"ad_58 ran in US Eastern on Mar 24. $271.52 spent, 30,946 impressions, 634 clicks.\"},{\"source_id\":\"ad_58\",\"detail\":\"Fanout ad ad_58. Copy: “Schedule a test post\\nOpen on the calendar” CTA: “Schedule a test post”. Linked image: .\"},{\"source_id\":\"delivery_872\",\"detail\":\"ad_61 ran in US Eastern on Mar 24. $322.44 spent, 38,868 impressions, 1,274 clicks.\"},{\"source_id\":\"ad_61\",\"detail\":\"Fanout ad ad_61. Copy: “Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist” CTA: “Schedule a test post”. Linked image: .\"},{\"source_id\":\"scope_367\",\"detail\":\"US Pacific is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1764\",\"detail\":\"US Pacific qualifying outcome report for ad_58: 8 confirmed.\"},{\"source_id\":\"secondary-report_942\",\"detail\":\"Two channel publication failure rate was 20 of 228 over 3 days.\"},{\"source_id\":\"delivery_873\",\"detail\":\"ad_58 ran in US Pacific on Mar 15. $135.76 spent, 24,959 impressions, 872 clicks.\"}]",
+  "rationale": "Fund ad_61 in US Eastern with $67: $7.33 per first confirmed two channel cross post, 10.11% two channel publication failure rate against the 12% limit. The amount is bounded by its signed ad limit. Not funded: ad_58 in US Eastern has no confirmed qualifying outcome. $68 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_58 has a settled count of zero, so a follow-up creative test is recommended."
+ }
+}

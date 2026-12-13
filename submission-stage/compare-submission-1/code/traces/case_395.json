@@ -1,0 +1,76 @@
+{
+ "case_id": "case_395",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_530"
+    },
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_85",
+    "scope_530",
+    "secondary metric misses the limit"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_395",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_530\"},\"allocation_usd\":120.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_530\"},\"spend_usd\":826.54,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":104,\"denominator\":1300}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_530\"},\"spend_usd\":826.54,\"qualifying_outcomes\":221,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":11.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":143,\"denominator\":1300}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_395\",\"detail\":\"Lower cost per first paid delivered eligible app order. The budget is $120 and the evidence cutoff is Nov 21.\"},{\"source_id\":\"scope_530\",\"detail\":\"Eligible placement in Hyderabad. Spend cap $120.\"},{\"source_id\":\"outcome-report_2336\",\"detail\":\"Hyderabad qualifying outcome report for ad_85: 221 confirmed.\"},{\"source_id\":\"secondary-report_1190\",\"detail\":\"First order delivery failure rate was 143 of 1,300 over 3 days.\"},{\"source_id\":\"outcome-report_2338\",\"detail\":\"Hyderabad qualifying outcome report for ad_86: 156 confirmed.\"},{\"source_id\":\"secondary-report_1191\",\"detail\":\"First order delivery failure rate was 104 of 1,300 over 3 days.\"},{\"source_id\":\"delivery_1121\",\"detail\":\"ad_85 ran in Hyderabad on Sep 29. $826.54 spent, 149,621 impressions, 4,062 clicks.\"},{\"source_id\":\"ad_85\",\"detail\":\"Flipkart ad ad_85. Copy: “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.” CTA: “Shop Now”. Linked image: apparel-first-order-2747340085716616.jpg.\"},{\"source_id\":\"delivery_1122\",\"detail\":\"ad_86 ran in Hyderabad on Sep 29. $826.54 spent, 231,499 impressions, 7,386 clicks.\"},{\"source_id\":\"ad_86\",\"detail\":\"Flipkart ad ad_86. Copy: “Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.” CTA: “Shop Now”. Linked image: pet-accessory-first-order-4829636330599991.jpg.\"},{\"source_id\":\"scope_531\",\"detail\":\"Pune is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2340\",\"detail\":\"Pune qualifying outcome report for ad_85: 299 confirmed.\"},{\"source_id\":\"secondary-report_1192\",\"detail\":\"First order delivery failure rate was 117 of 1,300 over 3 days.\"},{\"source_id\":\"delivery_1123\",\"detail\":\"ad_85 ran in Pune on Sep 17. $1,033.24 spent, 191,994 impressions, 4,715 clicks.\"}]",
+  "rationale": "Fund ad_86 in Hyderabad with $120: $5.30 per first paid delivered eligible app order, 8.00% first order delivery failure rate against the 10% limit. The amount is bounded by the placement spend cap. Not funded: ad_85 in Hyderabad missed the 10% first order delivery failure rate limit at 11.00%."
+ }
+}

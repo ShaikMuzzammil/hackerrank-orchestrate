@@ -1,0 +1,83 @@
+{
+ "case_id": "case_281",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_135",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_469"
+    },
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_budget_usd": 63.0,
+  "excluded": [
+   [
+    "ad_135",
+    "scope_469",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_281",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"allocation_usd\":62.0}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"spend_usd\":522.84,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":344}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_469\"},\"spend_usd\":440.28,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":52,\"denominator\":512}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_135\",\"reference\":\"Current copy: “Run one prompt across multiple models”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_135 as it runs today\",\"B: ad_135 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first submitted review of passing agent change is lower and its First exercise test failure rate stays within the 12% limit; otherwise keep A.\",\"available_for_test_usd\":63.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_281\",\"detail\":\"Lower cost per first submitted review of passing agent change. The budget is $125 and the evidence cutoff is Oct 6.\"},{\"source_id\":\"scope_469\",\"detail\":\"Eligible placement in Northeast. no scope spend cap.\"},{\"source_id\":\"outcome-report_2125\",\"detail\":\"Northeast qualifying outcome report for ad_135: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_1097\",\"detail\":\"First exercise test failure rate was 52 of 512 over 3 days.\"},{\"source_id\":\"outcome-report_2123\",\"detail\":\"Northeast qualifying outcome report for ad_136: 44 confirmed.\"},{\"source_id\":\"secondary-report_1098\",\"detail\":\"First exercise test failure rate was 36 of 344 over 3 days.\"},{\"source_id\":\"ad-limit_100\",\"detail\":\"Ad limit for ad_136 in Northeast (in force at the cutoff): $62. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_1028\",\"detail\":\"ad_135 ran in Northeast on Sep 22. $440.28 spent, 36,623 impressions, 1,080 clicks.\"},{\"source_id\":\"ad_135\",\"detail\":\"Cursor ad ad_135. Copy: “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.” CTA: “Open the starter exercise”. Linked video: review-agent-work-faster-1594766782215046.mp4.\"},{\"source_id\":\"delivery_1029\",\"detail\":\"ad_136 ran in Northeast on Sep 22. $522.84 spent, 30,261 impressions, 1,105 clicks.\"},{\"source_id\":\"ad_136\",\"detail\":\"Cursor ad ad_136. Copy: “Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.” CTA: “Sign Up”. Linked video: demo-first-review-1533986461599660.mp4.\"},{\"source_id\":\"scope_470\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2127\",\"detail\":\"West Coast qualifying outcome report for ad_135: 8 confirmed.\"},{\"source_id\":\"secondary-report_1099\",\"detail\":\"First exercise test failure rate was 20 of 236 over 3 days.\"},{\"source_id\":\"delivery_1030\",\"detail\":\"ad_135 ran in West Coast on Sep 13. $220.16 spent, 21,210 impressions, 570 clicks.\"}]",
+  "rationale": "Fund ad_136 in Northeast with $62: $11.88 per first submitted review of passing agent change, 10.47% first exercise test failure rate against the 12% limit. The amount is bounded by its signed ad limit. Not funded: ad_135 in Northeast has no confirmed qualifying outcome. $63 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_135 has a settled count of zero, so a follow-up creative test is recommended."
+ }
+}

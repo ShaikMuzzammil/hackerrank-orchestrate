@@ -1,0 +1,91 @@
+{
+ "case_id": "case_597",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 13
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": 10,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [
+   "ad_154",
+   "ad_155",
+   "ad_214",
+   "ad_215",
+   "ad_37",
+   "ad_38"
+  ],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_642"
+    },
+    "allocation_usd": 62.0
+   }
+  ],
+  "unallocated_budget_usd": 63.0,
+  "excluded": [
+   [
+    "ad_09",
+    "scope_642",
+    "qualifying outcome is pending"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_597",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"allocation_usd\":62.0}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"spend_usd\":87.76,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":113}},{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_642\"},\"spend_usd\":87.76,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":null,\"unit\":\"count\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":135}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_597\",\"detail\":\"Maximize confirmed results for net fulfilled featured Apple unit. The budget is $125 and the evidence cutoff is Dec 16.\"},{\"source_id\":\"scope_642\",\"detail\":\"Eligible placement in Twin Cities. Spend cap $125.\"},{\"source_id\":\"outcome-report_2720\",\"detail\":\"Twin Cities qualifying outcome for ad_09 is pending. Expected Dec 20.\"},{\"source_id\":\"secondary-report_1362\",\"detail\":\"Late gift fulfillment rate was 4 of 135 over 3 days.\"},{\"source_id\":\"outcome-report_2719\",\"detail\":\"Twin Cities qualifying outcome report for ad_11: 12 confirmed.\"},{\"source_id\":\"secondary-report_1363\",\"detail\":\"Late gift fulfillment rate was 4 of 113 over 3 days.\"},{\"source_id\":\"ad-limit_125\",\"detail\":\"Ad limit for ad_11 in Twin Cities (in force at the cutoff): $62. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_1293\",\"detail\":\"ad_09 ran in Twin Cities on Dec 5. $87.76 spent, 8,019 impressions, 314 clicks.\"},{\"source_id\":\"ad_09\",\"detail\":\"Target ad ad_09. Copy: “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: apple-watch-series-12-1413050974101019.jpg.\"},{\"source_id\":\"delivery_1294\",\"detail\":\"ad_11 ran in Twin Cities on Dec 5. $87.76 spent, 7,336 impressions, 304 clicks.\"},{\"source_id\":\"ad_11\",\"detail\":\"Target ad ad_11. Copy: “Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: airpods-max-sound-waves-3648227128660176.jpg.\"}]",
+  "rationale": "Fund ad_11 in Twin Cities with $62: 12 confirmed net fulfilled featured Apple units, 3.54% late gift fulfillment rate against the 6% limit. The amount is bounded by its signed ad limit. Not funded: ad_09 in Twin Cities has a qualifying outcome that is still pending (expected Dec 20). $63 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

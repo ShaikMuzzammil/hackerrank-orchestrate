@@ -1,0 +1,91 @@
+{
+ "case_id": "case_119",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_54",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_377"
+    },
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_budget_usd": 65.0,
+  "excluded": [
+   [
+    "ad_54",
+    "scope_377",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_119",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_377\"},\"allocation_usd\":65.0}]",
+  "unallocated_budget_usd": "65",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_377\"},\"spend_usd\":318.78,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":216}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_377\"},\"spend_usd\":268.44,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":153}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_54\",\"reference\":\"Current copy: “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind ”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_54 as it runs today\",\"B: ad_54 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per attended qualified token spend demo is lower and its Qualified demo no show rate stays within the 20% limit; otherwise keep A.\",\"available_for_test_usd\":65.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_119\",\"detail\":\"Lower cost per attended qualified token spend demo. The budget is $130 and the evidence cutoff is Jan 13.\"},{\"source_id\":\"scope_377\",\"detail\":\"Eligible placement in Northeast. no scope spend cap.\"},{\"source_id\":\"outcome-report_1799\",\"detail\":\"Northeast qualifying outcome report for ad_54: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_956\",\"detail\":\"Qualified demo no show rate was 27 of 153 over 3 days.\"},{\"source_id\":\"outcome-report_1797\",\"detail\":\"Northeast qualifying outcome report for ad_55: 30 confirmed.\"},{\"source_id\":\"secondary-report_957\",\"detail\":\"Qualified demo no show rate was 39 of 216 over 3 days.\"},{\"source_id\":\"ad-limit_82\",\"detail\":\"Ad limit for ad_55 in Northeast (in force at the cutoff): $65. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_887\",\"detail\":\"ad_54 ran in Northeast on Dec 29. $268.44 spent, 24,566 impressions, 586 clicks.\"},{\"source_id\":\"ad_54\",\"detail\":\"Ramp ad ad_54. Copy: “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.” CTA: “Learn More”. Linked image: ai-cost-ownership-2699190287187759.jpg.\"},{\"source_id\":\"delivery_888\",\"detail\":\"ad_55 ran in Northeast on Dec 29. $318.78 spent, 23,631 impressions, 812 clicks.\"},{\"source_id\":\"ad_55\",\"detail\":\"Ramp ad ad_55. Copy: “Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.” CTA: “Request a demo”. Linked image: ai-spend-visibility-29895819873336825.jpg.\"},{\"source_id\":\"scope_378\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1801\",\"detail\":\"West Coast qualifying outcome report for ad_54: 6 confirmed.\"},{\"source_id\":\"secondary-report_958\",\"detail\":\"Qualified demo no show rate was 18 of 106 over 3 days.\"},{\"source_id\":\"delivery_889\",\"detail\":\"ad_54 ran in West Coast on Dec 20. $134.22 spent, 10,951 impressions, 334 clicks.\"}]",
+  "rationale": "Fund ad_55 in Northeast with $65: $10.63 per attended qualified token spend demo, 18.06% qualified demo no show rate against the 20% limit. The amount is bounded by its signed ad limit. Not funded: ad_54 in Northeast has no confirmed qualifying outcome. $65 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_54 has a settled count of zero, so a follow-up creative test is recommended."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

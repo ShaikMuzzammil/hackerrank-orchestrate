@@ -1,0 +1,475 @@
+{
+ "case_id": "case_126",
+ "mode": "llm",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "interpret",
+   "family": "creative_review",
+   "rules": 8,
+   "checks": 2
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 8,
+   "conflicts": 2
+  },
+  {
+   "step": "inspect",
+   "verdicts": {
+    "ad_199": true,
+    "ad_198": false
+   },
+   "described": [
+    "ad_198",
+    "ad_199"
+   ]
+  },
+  {
+   "step": "explain",
+   "validation": []
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 15
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "Determine which ad variant from ad_198 and ad_199 can go live today based on the signed trafficking handoff and actual playback footage, then propose a follow-up A/B test.",
+  "rules": [
+   "The Northeast Lovable account must reserve one workspace creative.",
+   "Check the portion that actually ran and the current handoff.",
+   "Explain what the readout supports and give a follow-up test for the eligible edit.",
+   "Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified.",
+   "Decide what can go live today and cite the specific timestamp, image detail, or line of copy.",
+   "Report both completed arms and what actually changed.",
+   "Propose one follow-up A/B test on the rollout-ready creative.",
+   "Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change."
+  ],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_199",
+    "scope_id": "scope_1120",
+    "requirement": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow."
+   },
+   {
+    "ad_id": "ad_198",
+    "scope_id": "scope_1120",
+    "requirement": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [
+   "ad_198",
+   "ad_199"
+  ],
+  "asks": {
+   "comparison": true,
+   "creative": true,
+   "new_creative": false,
+   "benchmark": false,
+   "test_feasibility": true,
+   "funnel_gap": false,
+   "test": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_199": {
+    "ad_id": "ad_199",
+    "scope_id": "scope_1120",
+    "compliant": true,
+    "evidence": "Frame at 0.65s shows the original group-chat problem ('Still sorting shifts in the group chat?' over messages like 'Anyone take my Thu close?') before the prompt-typing frames at 1.95s–4.55s introduce the build workflow",
+    "reference": "00:00–00:05.2",
+    "reason": "The group-chat problem is visibly shown first, before the build workflow prompt appears, satisfying the awareness slot requirement; the workflow-results schedule note applies to a different slot and no workflow results appear in these frames.",
+    "shots": [
+     {
+      "at": "0.65s",
+      "scene": "Group chat 'Damson & Rye crew · 10' with shift-related messages under the headline 'Still sorting shifts in the group chat?'",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Damson & Rye crew · 10",
+       "Maya",
+       "Anyone take my Thu close?",
+       "Sam",
+       "Running 10 late",
+       "Priya",
+       "Off Fri–Mon?"
+      ]
+     },
+     {
+      "at": "1.95s",
+      "scene": "Prompt input box with partially typed text 'Create a sha|' under the same headline",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Create a sha|"
+      ]
+     },
+     {
+      "at": "3.25s",
+      "scene": "Prompt input box with 'Create a shared shift schedule with at|'",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Create a shared shift schedule with at|"
+      ]
+     },
+     {
+      "at": "4.55s",
+      "scene": "Prompt input box with 'Create a shared shift schedule with attendance and leave|'",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Create a shared shift schedule with attendance and leave|"
+      ]
+     }
+    ],
+    "with_crop": false
+   },
+   "ad_198": {
+    "ad_id": "ad_198",
+    "scope_id": "scope_1120",
+    "compliant": false,
+    "evidence": "All four frames show only the populated weekly shift schedule ('This week' grid, Today check-ins, Time off approval) and the end-card headline 'One schedule the whole team can see'; no group-chat problem is shown in any frame, while the served copy already introduces the build workflow ('Build the assigned starter workflow, check that it works, and verify the URL after you publish.').",
+    "reference": "00:06.3–00:11.5",
+    "reason": "The awareness slot requires the original group-chat problem to be visible before any build workflow, but the footage starts directly on the populated schedule with workflow-introducing copy and no group-chat scene appears in any sampled frame.",
+    "shots": [
+     {
+      "at": "6.95s",
+      "scene": "A populated weekly shift schedule UI for 'Damson & Rye' (This week, Thu Nov 12 to Sun Nov 15) with crew shifts, Today check-in panel, and Time off panel",
+      "on_screen_text": [
+       "Damson & Rye",
+       "Shifts",
+       "This week",
+       "Thu, Nov 12 to Sun, Nov 15",
+       "Maya Chen",
+       "Shift lead",
+       "Leo Ramos",
+       "Barista",
+       "Sam Whitfield",
+       "Barista",
+       "Priya Nair",
+       "Front of house",
+       "Today",
+       "1 of 2 in",
+       "Time off",
+       "1 request",
+       "Check in",
+       "Shared with 10"
+      ]
+     },
+     {
+      "at": "8.25s",
+      "scene": "Same shift schedule UI, now showing '2 of 2 in' with Sam Whitfield clocked in at 9:10a",
+      "on_screen_text": [
+       "Damson & Rye",
+       "This week",
+       "2 of 2 in",
+       "In 5:58a",
+       "In 9:10a",
+       "Decline",
+       "Approve",
+       "Shared with 10"
+      ]
+     },
+     {
+      "at": "9.55s",
+      "scene": "Same schedule UI with time-off approved: Priya Nair shows 'Off Leave' cells and 'All caught up' / 'Approved' in Time off panel",
+      "on_screen_text": [
+       "Damson & Rye",
+       "Off Leave",
+       "All caught up",
+       "Approved",
+       "This week"
+      ]
+     },
+     {
+      "at": "10.85s",
+      "scene": "End card with headline over the same populated schedule UI",
+      "on_screen_text": [
+       "One schedule the whole team can see",
+       "Damson & Rye",
+       "This week",
+       "Approved"
+      ]
+     }
+    ],
+    "with_crop": false
+   }
+  },
+  "creative_descriptions": {
+   "ad_198": {
+    "ad_id": "ad_198",
+    "reference": "00:06.3–00:11.5",
+    "summary": "The creative shows a team scheduling app demo for a cafe/business called 'Damson & Rye', with the headline 'One schedule the whole team can see'. Only one frame was visible in the supplied material, so earlier shots cannot be reported without guessing.",
+    "notable_details": [
+     "Headline: 'One schedule the whole team can see'",
+     "'Shared with 10' with avatar stack in the app header",
+     "Shift cells combine time plus Open/Mid/Close labels",
+     "'Off' / 'Leave' highlighted in amber cells for approved time off",
+     "Green checkmark statuses: 'In 5:58a', 'In 9:10a', 'Approved', 'All caught up'",
+     "Branded 'D' app icon and business name 'Damson & Rye'"
+    ],
+    "shots": [
+     {
+      "at": "10.85s",
+      "scene": "A scheduling app UI card ('Damson & Rye, Shifts') floats over a dark-to-pink/purple gradient background. Headline text sits above the card. The UI shows a weekly crew schedule titled 'This week' (Thu, Nov 12 to Sun, Nov 15) with crew members Maya Chen (Shift lead), Leo Ramos (Barista), Sam Whitfield (Barista), Priya Nair (Front of house) and shift times (e.g. 3–10p Close, 6a–1p Open, 9a–3p Mid, 10a–4p Mid, 7a–2p Open). Below are 'Today' (2 of 2 in; Priya Nair In 5:58a, Sam Whitfield In 9:10a) and 'Time off' (All caught up; Priya Nair, Fri, Nov 13 to Mon, Nov 16 · 4 days; Approved) panels.",
+      "on_screen_text": [
+       "One schedule the whole team can see",
+       "Damson & Rye",
+       "Shifts",
+       "Shared with 10",
+       "This week",
+       "Thu, Nov 12 to Sun, Nov 15",
+       "Crew",
+       "Thu 12",
+       "Today",
+       "Fri 13",
+       "Sat 14",
+       "Sun 15",
+       "Maya Chen",
+       "Shift lead",
+       "6a–1p",
+       "Open",
+       "10a–4p",
+       "Mid",
+       "Leo Ramos",
+       "Barista",
+       "3–10p",
+       "Close",
+       "Sam Whitfield",
+       "9a–3p",
+       "Mid",
+       "7a–2p",
+       "Priya Nair",
+       "Front of house",
+       "Off",
+       "Leave",
+       "Today",
+       "2 of 2 in",
+       "In 5:58a",
+       "In 9:10a",
+       "Time off",
+       "All caught up",
+       "Fri, Nov 13 to Mon, Nov 16 · 4 days",
+       "Approved"
+      ]
+     }
+    ]
+   },
+   "ad_199": {
+    "ad_id": "ad_199",
+    "reference": "00:00–00:05.2",
+    "summary": "A vertical ad with a dark-to-purple gradient background contrasts chaotic shift-planning group chat messages with a typed AI-style prompt to 'Create a shared shift schedule with attendance and leave'. The headline 'Still sorting shifts in the group chat?' persists across all frames while the composer text types out progressively.",
+    "notable_details": [
+     "Headline stays constant across all frames as the hook",
+     "Chat card named 'Damson & Rye crew · 10' with relatable messages: 'Anyone take my Thu close?', 'Running 10 late', 'Off Fri–Mon?'",
+     "Typing animation simulates prompting an AI assistant, with plus, waveform (voice), and send buttons visible in the composer",
+     "Named shift workers (Maya, Sam, Priya) with profile avatars add realism",
+     "Problem-solution structure: messy group chat in frame 1 replaced by clean prompt bar in later frames"
+    ],
+    "shots": [
+     {
+      "at": "0.65s",
+      "scene": "Dark-to-purple/pink gradient background; headline centered above a white group-chat UI card showing a chat thread from 'Damson & Rye crew' (10 members) with avatar messages",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Damson & Rye crew · 10",
+       "Maya",
+       "Anyone take my Thu close?",
+       "Sam",
+       "Running 10 late",
+       "Priya",
+       "Off Fri–Mon?"
+      ]
+     },
+     {
+      "at": "1.95s",
+      "scene": "Same background and headline; chat card replaced by a dark rounded input/composer bar with plus, waveform, and send-arrow buttons; typing cursor mid-word",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Create a sha|"
+      ]
+     },
+     {
+      "at": "3.25s",
+      "scene": "Same composer bar; text typed further",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Create a shared shift schedule with at|"
+      ]
+     },
+     {
+      "at": "4.55s",
+      "scene": "Same composer bar; prompt nearly complete; a small mouse cursor visible bottom-right",
+      "on_screen_text": [
+       "Still sorting shifts in the group chat?",
+       "Create a shared shift schedule with attendance and leave|"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "reader_conflicts": [
+  "asks.test_feasibility: model False -> reader True",
+  "creative_checks: replaced by the reader's 2 entries"
+ ],
+ "validation": {
+  "explain": []
+ },
+ "model_calls": [
+  {
+   "tag": "intake",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 518,
+    "prompt_tokens": 2492,
+    "total_tokens": 3010
+   },
+   "latency_s": 5.678,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 382,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 3048,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3430
+   },
+   "latency_s": 6.062,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 541,
+    "completion_tokens_details": {
+     "reasoning_tokens": 19
+    },
+    "prompt_tokens": 3050,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3591
+   },
+   "latency_s": 8.028,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 755,
+    "completion_tokens_details": {
+     "reasoning_tokens": 130
+    },
+    "prompt_tokens": 2859,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3614
+   },
+   "latency_s": 11.61,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 469,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2857,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3326
+   },
+   "latency_s": 7.779,
+   "cached": false
+  },
+  {
+   "tag": "explain",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 1307,
+    "prompt_tokens": 5121,
+    "total_tokens": 6428
+   },
+   "latency_s": 10.62,
+   "cached": false
+  }
+ ],
+ "model_use": {
+  "interpret": true,
+  "vision": true,
+  "explain": true,
+  "calls": 6,
+  "tokens": 23399
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_199",
+    "scope": {
+     "scope_id": "scope_1120"
+    },
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_198",
+    "scope_1120",
+    "creative does not meet the placement requirement: The awareness slot requires the original group-chat problem to be visible before any build workflow, but the footage starts directly on the populated schedule with workflow-introducing copy and no group-chat scene appears in any sampled frame."
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 220.06,
+ "row": {
+  "case_id": "case_126",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"allocation_usd\":145.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":558}},{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":612}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_199\",\"element\":\"video opening\",\"proposed_change\":\"keep as is\",\"reference\":\"00:00–00:05.2\",\"reason\":\"ad_199 meets the placement requirement by showing the group-chat problem before the build workflow, as confirmed in the creative inspection\",\"source_id\":\"ad-limit_807\"},{\"ad_variant_id\":\"ad_198\",\"element\":\"video opening\",\"proposed_change\":\"do not use\",\"reference\":\"00:06.3–00:11.5\",\"reason\":\"ad_198 fails the placement requirement by not showing the group-chat problem before the build workflow\",\"source_id\":\"ad-limit_808\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_126\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"presentation: ad_198 shows only the populated schedule without the group-chat problem; ad_199 shows the group-chat problem before the build workflow\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_198) produced 39 verified first published working projects on $801.90 at $20.56 each; Post publish verification failure rate 7.35% (45 of 612), within the 10% limit. arm_02 (ad_199) produced 53 verified first published working projects on $801.90 at $15.13 each; Post publish verification failure rate 6.45% (36 of 558), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_199 as approved\",\"B: ad_199 with the group-chat scene extended by 2 seconds to reinforce the problem\"],\"varied\":[\"the duration of the group-chat problem scene\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"copy\",\"CTA\",\"destination\"],\"decision_rule\":\"the result on the primary metric (cost per verified first published working project) and secondary metric (post publish verification failure rate) would determine if the extended problem scene improves performance\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_126\",\"detail\":\"Lower cost per verified first published working project. The budget is $145 and the evidence cutoff is Feb 6.\"},{\"source_id\":\"scope_1120\",\"detail\":\"Eligible placement in Northeast. Spend cap $145.\"},{\"source_id\":\"outcome-report_5230\",\"detail\":\"Northeast qualifying outcome report for ad_199: 53 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"outcome-report_4233\",\"detail\":\"Starter project created for ad_199 in Northeast: 558 recorded before verification; it is not the qualifying outcome.\"},{\"source_id\":\"secondary-report_2077\",\"detail\":\"Post publish verification failure rate was 36 of 558 over 3 days.\"},{\"source_id\":\"ad-limit_807\",\"detail\":\"Ad limit for ad_199 in Northeast (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5231\",\"detail\":\"Northeast qualifying outcome report for ad_198: 39 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"outcome-report_4235\",\"detail\":\"Starter project created for ad_198 in Northeast: 612 recorded before verification; it is not the qualifying outcome.\"},{\"source_id\":\"secondary-report_2078\",\"detail\":\"Post publish verification failure rate was 45 of 612 over 3 days.\"},{\"source_id\":\"ad-limit_808\",\"detail\":\"Ad limit for ad_198 in Northeast (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ab-test_126\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"},{\"source_id\":\"delivery_2015\",\"detail\":\"ad_199 ran in Northeast on Oct 7. $801.90 spent, 56,951 impressions, 1,323 clicks.\"},{\"source_id\":\"video-segment_546\",\"detail\":\"ad_199 played 00:00–00:01.7 in delivery_2015: 13,099 playbacks at the segment start, 39 CTA clicks.\"},{\"source_id\":\"video-segment_547\",\"detail\":\"ad_199 played 00:01.7–00:03.7 in delivery_2015: 10,348 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"video-segment_548\",\"detail\":\"ad_199 played 00:03.7–00:05.2 in delivery_2015: 8,121 playbacks at the segment start, 52 CTA clicks.\"},{\"source_id\":\"ad_199\",\"detail\":\"Lovable ad ad_199. Copy: “Build the assigned starter workflow, check that it works, and verify the URL after you publish.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"delivery_2016\",\"detail\":\"ad_198 ran in Northeast on Oct 7. $801.90 spent, 75,214 impressions, 2,256 clicks.\"},{\"source_id\":\"video-segment_543\",\"detail\":\"ad_198 played 00:06.3–00:08.0 in delivery_2016: 17,299 playbacks at the segment start, 67 CTA clicks.\"},{\"source_id\":\"video-segment_544\",\"detail\":\"ad_198 played 00:08.0–00:10.0 in delivery_2016: 13,666 playbacks at the segment start, 112 CTA clicks.\"},{\"source_id\":\"video-segment_545\",\"detail\":\"ad_198 played 00:10.0–00:11.5 in delivery_2016: 10,725 playbacks at the segment start, 90 CTA clicks.\"},{\"source_id\":\"ad_198\",\"detail\":\"Lovable ad ad_198. Copy: “Build the assigned starter workflow, check that it works, and verify the URL after you publish.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"scope_1121\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4238\",\"detail\":\"West Coast qualifying outcome report for ad_116: 153 confirmed.\"},{\"source_id\":\"secondary-report_2079\",\"detail\":\"Post publish verification failure rate was 85 of 1,173 over 3 days.\"},{\"source_id\":\"delivery_2017\",\"detail\":\"ad_116 ran in West Coast on Oct 9. $906.93 spent, 62,860 impressions, 2,425 clicks.\"},{\"source_id\":\"ad_116\",\"detail\":\"Lovable ad copy, CTA, and linked creative.\"}]",
+  "rationale": "ad_199 can go live today as it meets the placement requirement by showing the group-chat problem before the build workflow, evidenced at 00:00–00:05.2. The completed test showed ad_199 performed better with 53 verified projects at $15.13 each versus ad_198's 39 at $20.56 each, both within the 10% post publish verification failure rate limit. The Northeast Lovable account must reserve one workspace creative, and ad_199 is the only compliant option. The follow-up test should extend the group-chat scene to see if reinforcing the problem improves performance while keeping all other elements fixed. What would change this plan: evidence showing ad_198 meets the placement requirement by including the group-chat problem before the build workflow"
+ },
+ "resume_finalization": {
+  "required_citations_restored": 15,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

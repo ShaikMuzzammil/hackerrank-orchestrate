@@ -1,0 +1,86 @@
+{
+ "case_id": "case_184",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "credit_claim": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_169",
+    "scope": {
+     "scope_id": "scope_196"
+    },
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_75",
+    "scope_196",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_184",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"allocation_usd\":155.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"spend_usd\":734.34,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.36,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":105,\"denominator\":605}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_196\"},\"spend_usd\":734.34,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":80,\"denominator\":480}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_184\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"an opening line added to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_75) produced 72 attended eligible Kangoo E-Tech test drives on $734.34 at $10.20 each; Dealer no show rate 16.67% (80 of 480), within the 18% limit. arm_02 (ad_169) produced 156 attended eligible Kangoo E-Tech test drives on $734.34 at $4.71 each; Dealer no show rate 17.36% (105 of 605), within the 18% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_184\",\"detail\":\"Lower cost per attended eligible Kangoo E-Tech test drive. The budget is $155 and the evidence cutoff is Apr 25.\"},{\"source_id\":\"scope_196\",\"detail\":\"Eligible placement in Greater London. Spend cap $155.\"},{\"source_id\":\"outcome-report_1312\",\"detail\":\"Greater London qualifying outcome report for ad_75: 72 confirmed.\"},{\"source_id\":\"secondary-report_721\",\"detail\":\"Dealer no show rate was 80 of 480 over 3 days.\"},{\"source_id\":\"outcome-report_1314\",\"detail\":\"Greater London qualifying outcome report for ad_169: 156 confirmed.\"},{\"source_id\":\"secondary-report_722\",\"detail\":\"Dealer no show rate was 105 of 605 over 3 days.\"},{\"source_id\":\"delivery_628\",\"detail\":\"ad_75 ran in Greater London on Jul 19. $734.34 spent, 52,137 impressions, 1,988 clicks.\"},{\"source_id\":\"ad_75\",\"detail\":\"Renault ad ad_75. Copy: “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.” CTA: “Learn More”. Linked image: discover-kangoo-28046608111677272.jpg.\"},{\"source_id\":\"delivery_629\",\"detail\":\"ad_169 ran in Greater London on Jul 19. $734.34 spent, 52,137 impressions, 1,935 clicks.\"},{\"source_id\":\"ad_169\",\"detail\":\"Renault ad ad_169. Copy: “Ask a participating dealer to book a Kangoo E-Tech electric test drive.\\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.” CTA: “See Details”. Linked image: discover-kangoo-28046608111677272.jpg.\"},{\"source_id\":\"scope_197\",\"detail\":\"West Midlands is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1316\",\"detail\":\"West Midlands qualifying outcome report for ad_76: 186 confirmed.\"},{\"source_id\":\"secondary-report_723\",\"detail\":\"Dealer no show rate was 121 of 704 over 3 days.\"},{\"source_id\":\"delivery_630\",\"detail\":\"ad_76 ran in West Midlands on Jul 19. $624.24 spent, 49,443 impressions, 2,014 clicks.\"},{\"source_id\":\"ad_76\",\"detail\":\"Renault ad ad_76. Copy: “Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.” CTA: “Book Now”. Linked image: kangoo-electric-test-drive-958576530566999.jpg.\"},{\"source_id\":\"ab-test_184\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "Fund ad_169 in Greater London with $155: $4.71 per attended eligible Kangoo E-Tech test drive, 17.36% dealer no show rate against the 18% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_75 in Greater London. ab-test_184 varied only an opening line added to the existing ad copy and held the rest fixed, so the difference between its arms can be credited to that edit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

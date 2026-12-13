@@ -1,0 +1,76 @@
+{
+ "case_id": "case_70",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 14
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": 8,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_93",
+    "scope_351",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_70",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_351\"},\"allocation_usd\":125.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_351\"},\"spend_usd\":79.45,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":38}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_351\"},\"spend_usd\":79.45,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":39}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_70\",\"detail\":\"Lower cost per retained eligible Air Monarch IV order. The budget is $125 and the evidence cutoff is Sep 23.\"},{\"source_id\":\"scope_351\",\"detail\":\"Eligible placement in California. no scope spend cap.\"},{\"source_id\":\"outcome-report_1703\",\"detail\":\"California qualifying outcome report for ad_92: 19 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_915\",\"detail\":\"Eligible air monarch iv return rate was 3 of 38 over 7 days.\"},{\"source_id\":\"outcome-report_1701\",\"detail\":\"California qualifying outcome report for ad_93: 10 confirmed.\"},{\"source_id\":\"secondary-report_916\",\"detail\":\"Eligible air monarch iv return rate was 3 of 39 over 7 days.\"},{\"source_id\":\"ad-limit_73\",\"detail\":\"Ad limit for ad_93 in California (in force at the cutoff): $62. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_846\",\"detail\":\"ad_92 ran in California on Sep 12. $79.45 spent, 5,725 impressions, 184 clicks.\"},{\"source_id\":\"ad_92\",\"detail\":\"Nike ad ad_92. Copy: “A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.” CTA: “Shop Now”. Linked image: air-monarch-on-and-off-field-1362780035846833.jpg.\"},{\"source_id\":\"delivery_847\",\"detail\":\"ad_93 ran in California on Sep 12. $79.45 spent, 7,705 impressions, 216 clicks.\"},{\"source_id\":\"ad_93\",\"detail\":\"Nike ad ad_93. Copy: “Get the gear not afraid to put in the work. Nike Air Monarch IV” CTA: “See available sizes”. Linked image: air-monarch-work-3422506447952881.jpg.\"}]",
+  "rationale": "Fund ad_92 in California with $125: $4.18 per retained eligible Air Monarch IV order, 7.89% eligible air monarch iv return rate against the 10% limit. Left unfunded because the money ran out: ad_93 in California."
+ }
+}

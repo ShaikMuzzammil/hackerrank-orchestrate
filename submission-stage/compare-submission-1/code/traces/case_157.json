@@ -1,0 +1,111 @@
+{
+ "case_id": "case_157",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_97": null,
+    "ad_98": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1141",
+    "requirement": "The shipped creative must use first app order browsing wording and visual."
+   },
+   {
+    "ad_id": "ad_98",
+    "scope_id": "scope_1141",
+    "requirement": "The shipped creative must use first app order browsing wording and visual."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_97": {
+    "ad_id": "ad_97",
+    "scope_id": "scope_1141",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_98": {
+    "ad_id": "ad_98",
+    "scope_id": "scope_1141",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 130.0,
+  "excluded": [
+   [
+    "ad_97",
+    "scope_1141",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_98",
+    "scope_1141",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_157",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "130",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":324}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":342}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_97 as it runs today\",\"B: ad_97 with a revised first-order cue\"],\"varied\":[\"first-order cue\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if it reduce the low-intent installs and its cost per fulfilled first app order from new install does not rise and its Seven day uninstall rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":130.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_157\",\"detail\":\"Lower cost per fulfilled first app order from new install. The budget is $130 and the evidence cutoff is Oct 16.\"},{\"source_id\":\"scope_1141\",\"detail\":\"Eligible placement in Colorado. Spend cap $130.\"},{\"source_id\":\"outcome-report_4295\",\"detail\":\"Colorado qualifying outcome report for ad_97: 114 confirmed.\"},{\"source_id\":\"secondary-report_2101\",\"detail\":\"Seven day uninstall rate was 24 of 324 over 7 days.\"},{\"source_id\":\"outcome-report_4297\",\"detail\":\"Colorado qualifying outcome report for ad_98: 114 confirmed.\"},{\"source_id\":\"secondary-report_2102\",\"detail\":\"Seven day uninstall rate was 24 of 342 over 7 days.\"},{\"source_id\":\"delivery_2044\",\"detail\":\"ad_97 ran in Colorado on Oct 3. $513.18 spent, 38,582 impressions, 963 clicks.\"},{\"source_id\":\"ad_97\",\"detail\":\"PUMA ad ad_97. Copy: “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” CTA: “Install Now”. Linked image: app-early-access-1829335934289583.jpg.\"},{\"source_id\":\"delivery_2045\",\"detail\":\"ad_98 ran in Colorado on Oct 3. $513.18 spent, 28,736 impressions, 822 clicks.\"},{\"source_id\":\"ad_98\",\"detail\":\"PUMA ad ad_98. Copy: “Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.” CTA: “Install Now”. Linked image: app-exclusive-drops-1080446293931056.jpg.\"},{\"source_id\":\"scope_1142\",\"detail\":\"Texas is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4299\",\"detail\":\"Texas qualifying outcome report for ad_99: 150 confirmed.\"},{\"source_id\":\"secondary-report_2103\",\"detail\":\"Seven day uninstall rate was 55 of 759 over 7 days.\"},{\"source_id\":\"delivery_2046\",\"detail\":\"ad_99 ran in Texas on Sep 19. $625.02 spent, 40,921 impressions, 1,634 clicks.\"},{\"source_id\":\"ad_99\",\"detail\":\"PUMA ad ad_99. Copy: “Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App” CTA: “Install Now”. Linked image: app-exclusive-drops-1080446293931056.jpg.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_97 in Colorado cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_98 in Colorado cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $130 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

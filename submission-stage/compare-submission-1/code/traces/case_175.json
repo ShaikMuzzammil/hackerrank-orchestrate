@@ -1,0 +1,76 @@
+{
+ "case_id": "case_175",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 6,
+   "catalog": 30
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_742"
+    },
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_139",
+    "scope_742",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_175",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_742\"},\"allocation_usd\":130.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_742\"},\"spend_usd\":604.1,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":56,\"denominator\":560}},{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_742\"},\"spend_usd\":604.1,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":52,\"denominator\":516}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_175\",\"detail\":\"Lower cost per first verified assigned workflow after install. The budget is $130 and the evidence cutoff is Nov 14.\"},{\"source_id\":\"scope_742\",\"detail\":\"Eligible placement in Northeast. Spend cap $130.\"},{\"source_id\":\"outcome-report_3047\",\"detail\":\"Northeast qualifying outcome report for ad_139: 91 confirmed.\"},{\"source_id\":\"secondary-report_1517\",\"detail\":\"Workflow verification failure rate was 52 of 516 over 3 days.\"},{\"source_id\":\"outcome-report_3049\",\"detail\":\"Northeast qualifying outcome report for ad_140: 182 confirmed.\"},{\"source_id\":\"secondary-report_1518\",\"detail\":\"Workflow verification failure rate was 56 of 560 over 3 days.\"},{\"source_id\":\"delivery_1448\",\"detail\":\"ad_139 ran in Northeast on Oct 28. $604.10 spent, 47,411 impressions, 1,421 clicks.\"},{\"source_id\":\"ad_139\",\"detail\":\"GitHub ad ad_139. Copy: “Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.” CTA: “Download”. Linked video: automate-release-notes-1123269653856922.mp4.\"},{\"source_id\":\"delivery_1449\",\"detail\":\"ad_140 ran in Northeast on Oct 28. $604.10 spent, 54,395 impressions, 2,225 clicks.\"},{\"source_id\":\"ad_140\",\"detail\":\"GitHub ad ad_140. Copy: “Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.” CTA: “Download”. Linked video: one-patch-every-repo-1029248403561261.mp4.\"},{\"source_id\":\"scope_741\",\"detail\":\"Northeast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3043\",\"detail\":\"Northeast qualifying outcome report for ad_139: 154 confirmed.\"},{\"source_id\":\"secondary-report_1515\",\"detail\":\"Workflow verification failure rate was 98 of 959 over 3 days.\"},{\"source_id\":\"outcome-report_3045\",\"detail\":\"Northeast qualifying outcome report for ad_140: 98 confirmed.\"},{\"source_id\":\"secondary-report_1516\",\"detail\":\"Workflow verification failure rate was 91 of 938 over 3 days.\"},{\"source_id\":\"scope_743\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3051\",\"detail\":\"West Coast qualifying outcome report for ad_139: 175 confirmed.\"},{\"source_id\":\"secondary-report_1519\",\"detail\":\"Workflow verification failure rate was 91 of 959 over 3 days.\"},{\"source_id\":\"outcome-report_3053\",\"detail\":\"West Coast qualifying outcome report for ad_140: 238 confirmed.\"},{\"source_id\":\"secondary-report_1520\",\"detail\":\"Workflow verification failure rate was 100 of 1,075 over 3 days.\"},{\"source_id\":\"delivery_1446\",\"detail\":\"ad_139 ran in Northeast on Oct 28. $604.10 spent, 70,685 impressions, 3,531 clicks.\"},{\"source_id\":\"delivery_1447\",\"detail\":\"ad_140 ran in Northeast on Oct 28. $604.10 spent, 60,974 impressions, 2,499 clicks.\"},{\"source_id\":\"delivery_1450\",\"detail\":\"ad_139 ran in West Coast on Oct 28. $1,610.91 spent, 89,073 impressions, 3,188 clicks.\"},{\"source_id\":\"delivery_1451\",\"detail\":\"ad_140 ran in West Coast on Oct 28. $1,141.07 spent, 60,414 impressions, 2,720 clicks.\"}]",
+  "rationale": "Fund ad_140 in Northeast with $130: $3.32 per first verified assigned workflow after install, 10.00% workflow verification failure rate against the 12% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_139 in Northeast."
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "case_id": "case_215",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 6,
+   "catalog": 30
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope": {
+     "scope_id": "scope_781"
+    },
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_81",
+    "scope_781",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_215",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_781\"},\"allocation_usd\":160.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_781\"},\"spend_usd\":479.75,\"qualifying_outcomes\":115,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":265}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_781\"},\"spend_usd\":479.75,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":205}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_215\",\"detail\":\"Lower cost per fulfilled eligible first grocery order. The budget is $160 and the evidence cutoff is Jul 4.\"},{\"source_id\":\"scope_781\",\"detail\":\"Eligible placement in Atlanta. Spend cap $160.\"},{\"source_id\":\"outcome-report_3182\",\"detail\":\"Atlanta qualifying outcome report for ad_81: 50 confirmed.\"},{\"source_id\":\"secondary-report_1582\",\"detail\":\"Substitution rate was 15 of 205 over 3 days.\"},{\"source_id\":\"outcome-report_3184\",\"detail\":\"Atlanta qualifying outcome report for ad_82: 115 confirmed.\"},{\"source_id\":\"secondary-report_1583\",\"detail\":\"Substitution rate was 20 of 265 over 3 days.\"},{\"source_id\":\"delivery_1513\",\"detail\":\"ad_81 ran in Atlanta on Jun 18. $479.75 spent, 31,869 impressions, 1,090 clicks.\"},{\"source_id\":\"ad_81\",\"detail\":\"Amazon ad ad_81. Copy: “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.” CTA: “Shop Now”. Linked video: grocery-feeding-a-household-1075967455322605.mp4.\"},{\"source_id\":\"delivery_1514\",\"detail\":\"ad_82 ran in Atlanta on Jun 18. $479.75 spent, 41,321 impressions, 1,170 clicks.\"},{\"source_id\":\"ad_82\",\"detail\":\"Amazon ad ad_82. Copy: “Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.” CTA: “Shop Now”. Linked video: grocery-fiber-staples-1651592216504856.mp4.\"},{\"source_id\":\"scope_780\",\"detail\":\"Atlanta is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3178\",\"detail\":\"Atlanta qualifying outcome report for ad_81: 95 confirmed.\"},{\"source_id\":\"secondary-report_1580\",\"detail\":\"Substitution rate was 40 of 550 over 3 days.\"},{\"source_id\":\"outcome-report_3180\",\"detail\":\"Atlanta qualifying outcome report for ad_82: 55 confirmed.\"},{\"source_id\":\"secondary-report_1581\",\"detail\":\"Substitution rate was 45 of 567 over 3 days.\"},{\"source_id\":\"scope_782\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3186\",\"detail\":\"Chicago qualifying outcome report for ad_81: 110 confirmed.\"},{\"source_id\":\"secondary-report_1584\",\"detail\":\"Substitution rate was 60 of 775 over 3 days.\"},{\"source_id\":\"outcome-report_3188\",\"detail\":\"Chicago qualifying outcome report for ad_82: 155 confirmed.\"},{\"source_id\":\"secondary-report_1585\",\"detail\":\"Substitution rate was 55 of 710 over 3 days.\"},{\"source_id\":\"delivery_1511\",\"detail\":\"ad_81 ran in Atlanta on Jun 18. $479.75 spent, 32,574 impressions, 1,305 clicks.\"},{\"source_id\":\"delivery_1512\",\"detail\":\"ad_82 ran in Atlanta on Jun 18. $479.75 spent, 42,671 impressions, 1,290 clicks.\"},{\"source_id\":\"delivery_1515\",\"detail\":\"ad_81 ran in Chicago on Jun 18. $1,279.40 spent, 87,383 impressions, 2,265 clicks.\"},{\"source_id\":\"delivery_1516\",\"detail\":\"ad_82 ran in Chicago on Jun 18. $906.20 spent, 60,244 impressions, 2,750 clicks.\"}]",
+  "rationale": "Fund ad_82 in Atlanta with $160: $4.17 per fulfilled eligible first grocery order, 7.55% substitution rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_81 in Atlanta."
+ }
+}

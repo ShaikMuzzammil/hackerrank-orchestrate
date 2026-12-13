@@ -1,0 +1,111 @@
+{
+ "case_id": "case_455",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 27
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_216": null,
+    "ad_217": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_216",
+    "scope_id": "scope_1301",
+    "requirement": "The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. Check the media as served. A preview master is available for production reference."
+   },
+   {
+    "ad_id": "ad_217",
+    "scope_id": "scope_1301",
+    "requirement": "The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. Check the media as served. A preview master is available for production reference."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_216": {
+    "ad_id": "ad_216",
+    "scope_id": "scope_1301",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_217": {
+    "ad_id": "ad_217",
+    "scope_id": "scope_1301",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 120.0,
+  "excluded": [
+   [
+    "ad_216",
+    "scope_1301",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_217",
+    "scope_1301",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_455",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "120",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":469}},{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":448}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_455\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the two captions are written in different languages\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_216) produced 93 first paid delivered eligible app orders on $509.04 at $5.47 each; First order delivery failure rate 7.46% (35 of 469), within the 10% limit. arm_02 (ad_217) produced 69 first paid delivered eligible app orders on $509.04 at $7.38 each; First order delivery failure rate 7.81% (35 of 448), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_216 as it runs today\",\"B: ad_216 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first paid delivered eligible app order is lower and its First order delivery failure rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":120.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_455\",\"detail\":\"Lower cost per first paid delivered eligible app order. The budget is $120 and the evidence cutoff is Nov 19.\"},{\"source_id\":\"scope_1301\",\"detail\":\"Eligible placement in Hyderabad. Spend cap $120.\"},{\"source_id\":\"outcome-report_5268\",\"detail\":\"Hyderabad qualifying outcome report for ad_216: 93 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2290\",\"detail\":\"First order delivery failure rate was 35 of 469 over 3 days.\"},{\"source_id\":\"ad-limit_921\",\"detail\":\"Ad limit for ad_216 in Hyderabad (in force at the cutoff): $120. Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5269\",\"detail\":\"Hyderabad qualifying outcome report for ad_217: 69 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2291\",\"detail\":\"First order delivery failure rate was 35 of 448 over 3 days.\"},{\"source_id\":\"ad-limit_922\",\"detail\":\"Ad limit for ad_217 in Hyderabad (in force at the cutoff): $120. Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"delivery_2265\",\"detail\":\"ad_216 ran in Hyderabad on Apr 2. $509.04 spent, 83,940 impressions, 1,897 clicks.\"},{\"source_id\":\"ad_216\",\"detail\":\"Flipkart ad ad_216. Copy: “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.” CTA: “Shop Now”. Linked image: apparel-first-order-2747340085716616.jpg.\"},{\"source_id\":\"delivery_2266\",\"detail\":\"ad_217 ran in Hyderabad on Apr 2. $509.04 spent, 65,278 impressions, 2,090 clicks.\"},{\"source_id\":\"ad_217\",\"detail\":\"Flipkart ad ad_217. Copy: “ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.” CTA: “Shop Now”. Linked image: apparel-first-order-2747340085716616.jpg.\"},{\"source_id\":\"scope_1302\",\"detail\":\"Pune is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4763\",\"detail\":\"Pune qualifying outcome report for ad_90: 132 confirmed.\"},{\"source_id\":\"secondary-report_2292\",\"detail\":\"First order delivery failure rate was 42 of 570 over 3 days.\"},{\"source_id\":\"delivery_2267\",\"detail\":\"ad_90 ran in Pune on Mar 19. $446.16 spent, 70,435 impressions, 4,156 clicks.\"},{\"source_id\":\"ad_90\",\"detail\":\"Flipkart ad ad_90. Copy: “Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first” CTA: “Shop Now”. Linked image: pet-accessory-first-order-4829636330599991.jpg.\"},{\"source_id\":\"ab-test_455\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_216 in Hyderabad cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_217 in Hyderabad cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $120 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

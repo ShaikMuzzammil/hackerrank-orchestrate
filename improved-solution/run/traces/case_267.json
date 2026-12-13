@@ -1,0 +1,117 @@
+{
+ "case_id": "case_267",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_46": null,
+    "ad_47": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1194",
+    "requirement": "The shipped creative must use cost and capacity sizing guide message."
+   },
+   {
+    "ad_id": "ad_47",
+    "scope_id": "scope_1194",
+    "requirement": "The shipped creative must use cost and capacity sizing guide message."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_46": {
+    "ad_id": "ad_46",
+    "scope_id": "scope_1194",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_47": {
+    "ad_id": "ad_47",
+    "scope_id": "scope_1194",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 120.0,
+  "excluded": [
+   [
+    "ad_46",
+    "scope_1194",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_47",
+    "scope_1194",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_267",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "120",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":180}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":147}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_267\",\"detail\":\"Lower cost per unique confirmed AI factory guide download. The budget is $120 and the evidence cutoff is Aug 21.\"},{\"source_id\":\"scope_1194\",\"detail\":\"Eligible placement in Northeast. Spend cap $120.\"},{\"source_id\":\"outcome-report_4451\",\"detail\":\"Northeast qualifying outcome report for ad_46: 45 confirmed.\"},{\"source_id\":\"secondary-report_2167\",\"detail\":\"Failed guide delivery rate was 9 of 180 over 3 days.\"},{\"source_id\":\"outcome-report_4453\",\"detail\":\"Northeast qualifying outcome report for ad_47: 45 confirmed.\"},{\"source_id\":\"secondary-report_2168\",\"detail\":\"Failed guide delivery rate was 9 of 147 over 3 days.\"},{\"source_id\":\"delivery_2119\",\"detail\":\"ad_46 ran in Northeast on Mar 25. $174.39 spent, 15,851 impressions, 487 clicks.\"},{\"source_id\":\"ad_46\",\"detail\":\"NVIDIA ad ad_46. Copy: “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.” CTA: “Learn more”. Linked image: ai-factory-build-1713723466935127.jpg.\"},{\"source_id\":\"delivery_2120\",\"detail\":\"ad_47 ran in Northeast on Mar 25. $174.39 spent, 14,369 impressions, 356 clicks.\"},{\"source_id\":\"ad_47\",\"detail\":\"NVIDIA ad ad_47. Copy: “Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.” CTA: “Download”. Linked image: ai-factory-roi-1124811817134233.jpg.\"},{\"source_id\":\"scope_1195\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4455\",\"detail\":\"West Coast qualifying outcome report for ad_49: 63 confirmed.\"},{\"source_id\":\"secondary-report_2169\",\"detail\":\"Failed guide delivery rate was 13 of 221 over 3 days.\"},{\"source_id\":\"delivery_2121\",\"detail\":\"ad_49 ran in West Coast on Mar 11. $197.22 spent, 14,775 impressions, 589 clicks.\"},{\"source_id\":\"ad_49\",\"detail\":\"NVIDIA ad ad_49. Copy: “Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.” CTA: “Learn more”. Linked image: ai-factory-build-1713723466935127.jpg.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_46 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_47 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $120 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

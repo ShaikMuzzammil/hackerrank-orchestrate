@@ -1,0 +1,93 @@
+{
+ "case_id": "case_444",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_925"
+    },
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_926"
+    },
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_budget_usd": 25.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_86",
+    "scope_925",
+    "placement cap reached"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_444",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"allocation_usd\":60.0},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"allocation_usd\":35.0}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":91,\"denominator\":1190}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"spend_usd\":597.94,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":567}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":54,\"denominator\":756}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_444\",\"detail\":\"Lower cost per first paid delivered eligible app order. The budget is $120 and the evidence cutoff is Nov 18.\"},{\"source_id\":\"scope_925\",\"detail\":\"Eligible placement in Hyderabad. Spend cap $60.\"},{\"source_id\":\"outcome-report_3630\",\"detail\":\"Hyderabad qualifying outcome report for ad_86: 105 confirmed.\"},{\"source_id\":\"secondary-report_1796\",\"detail\":\"First order delivery failure rate was 54 of 756 over 3 days.\"},{\"source_id\":\"ad-limit_350\",\"detail\":\"Ad limit for ad_86 in Hyderabad (in force at the cutoff): $60. Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3632\",\"detail\":\"Hyderabad qualifying outcome report for ad_85: 147 confirmed.\"},{\"source_id\":\"secondary-report_1797\",\"detail\":\"First order delivery failure rate was 91 of 1,190 over 3 days.\"},{\"source_id\":\"ad-limit_351\",\"detail\":\"Ad limit for ad_85 in Hyderabad (in force at the cutoff): $60. Placement approval for this variant and segment.\"},{\"source_id\":\"scope_926\",\"detail\":\"Eligible placement in Pune. Spend cap $35.\"},{\"source_id\":\"outcome-report_3634\",\"detail\":\"Pune qualifying outcome report for ad_86: 84 confirmed.\"},{\"source_id\":\"secondary-report_1798\",\"detail\":\"First order delivery failure rate was 42 of 567 over 3 days.\"},{\"source_id\":\"delivery_1727\",\"detail\":\"ad_86 ran in Hyderabad on Feb 6. $562.73 spent, 87,493 impressions, 2,167 clicks.\"},{\"source_id\":\"ad_86\",\"detail\":\"Flipkart ad ad_86. Copy: “Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.” CTA: “Shop Now”. Linked image: pet-accessory-first-order-4829636330599991.jpg.\"},{\"source_id\":\"delivery_1728\",\"detail\":\"ad_85 ran in Hyderabad on Feb 6. $562.73 spent, 136,308 impressions, 4,408 clicks.\"},{\"source_id\":\"ad_85\",\"detail\":\"Flipkart ad ad_85. Copy: “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.” CTA: “Shop Now”. Linked image: apparel-first-order-2747340085716616.jpg.\"},{\"source_id\":\"delivery_1729\",\"detail\":\"ad_86 ran in Pune on Feb 6. $597.94 spent, 139,144 impressions, 4,192 clicks.\"}]",
+  "rationale": "Fund ad_85 in Hyderabad with $60: $3.83 per first paid delivered eligible app order, 7.65% first order delivery failure rate against the 10% limit. The amount is bounded by its signed ad limit and the placement spend cap. Fund ad_86 in Pune with $35: $7.12 per first paid delivered eligible app order, 7.41% first order delivery failure rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_86 in Hyderabad. $25 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

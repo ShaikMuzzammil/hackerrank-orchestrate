@@ -1,0 +1,76 @@
+{
+ "case_id": "case_360",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_511"
+    },
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_67",
+    "scope_511",
+    "secondary metric misses the limit"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_360",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_511\"},\"allocation_usd\":145.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_511\"},\"spend_usd\":786.76,\"qualifying_outcomes\":247,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":650}},{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_511\"},\"spend_usd\":786.76,\"qualifying_outcomes\":312,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false,\"numerator\":72,\"denominator\":800}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_360\",\"detail\":\"Lower cost per fulfilled featured multipack order. The budget is $145 and the evidence cutoff is Dec 20.\"},{\"source_id\":\"scope_511\",\"detail\":\"Eligible placement in Greater London. no scope spend cap.\"},{\"source_id\":\"outcome-report_2270\",\"detail\":\"Greater London qualifying outcome report for ad_67: 312 confirmed.\"},{\"source_id\":\"secondary-report_1161\",\"detail\":\"Stock related cancellation rate was 72 of 800 over 3 days.\"},{\"source_id\":\"outcome-report_2272\",\"detail\":\"Greater London qualifying outcome report for ad_68: 247 confirmed.\"},{\"source_id\":\"secondary-report_1162\",\"detail\":\"Stock related cancellation rate was 39 of 650 over 3 days.\"},{\"source_id\":\"delivery_1092\",\"detail\":\"ad_67 ran in Greater London on Dec 2. $786.76 spent, 75,279 impressions, 3,019 clicks.\"},{\"source_id\":\"ad_67\",\"detail\":\"Red Bull ad ad_67. Copy: “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” CTA: “Learn more”. Linked video: festive-plans-1-1141689365129194.mp4.\"},{\"source_id\":\"delivery_1093\",\"detail\":\"ad_68 ran in Greater London on Dec 2. $786.76 spent, 59,545 impressions, 2,346 clicks.\"},{\"source_id\":\"ad_68\",\"detail\":\"Red Bull ad ad_68. Copy: “Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.” CTA: “Learn more”. Linked video: festive-plans-2-4732549503647523.mp4.\"},{\"source_id\":\"scope_512\",\"detail\":\"West Midlands is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2274\",\"detail\":\"West Midlands qualifying outcome report for ad_67: 390 confirmed.\"},{\"source_id\":\"secondary-report_1163\",\"detail\":\"Stock related cancellation rate was 35 of 500 over 3 days.\"},{\"source_id\":\"delivery_1094\",\"detail\":\"ad_67 ran in West Midlands on Nov 20. $983.45 spent, 60,134 impressions, 1,768 clicks.\"}]",
+  "rationale": "Fund ad_68 in Greater London with $145: $3.19 per fulfilled featured multipack order, 6.00% stock related cancellation rate against the 8% limit. Not funded: ad_67 in Greater London missed the 8% stock related cancellation rate limit at 9.00%."
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "case_id": "case_378",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "credit_claim": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_175",
+    "scope": {
+     "scope_id": "scope_215"
+    },
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_102",
+    "scope_215",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_378",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"allocation_usd\":135.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"spend_usd\":637.14,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":540}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_215\"},\"spend_usd\":637.14,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":530}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_378\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"an opening line added to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_102) produced 78 fulfilled paid featured tiramisu drink orders on $637.14 at $8.17 each; Paid pickup cancellation rate 6.60% (35 of 530), within the 8% limit. arm_02 (ad_175) produced 162 fulfilled paid featured tiramisu drink orders on $637.14 at $3.93 each; Paid pickup cancellation rate 7.41% (40 of 540), within the 8% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_378\",\"detail\":\"Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135 and the evidence cutoff is Jul 25.\"},{\"source_id\":\"scope_215\",\"detail\":\"Eligible placement in Los Angeles. Spend cap $135.\"},{\"source_id\":\"outcome-report_1370\",\"detail\":\"Los Angeles qualifying outcome report for ad_102: 78 confirmed.\"},{\"source_id\":\"secondary-report_752\",\"detail\":\"Paid pickup cancellation rate was 35 of 530 over 3 days.\"},{\"source_id\":\"outcome-report_1372\",\"detail\":\"Los Angeles qualifying outcome report for ad_175: 162 confirmed.\"},{\"source_id\":\"secondary-report_753\",\"detail\":\"Paid pickup cancellation rate was 40 of 540 over 3 days.\"},{\"source_id\":\"delivery_657\",\"detail\":\"ad_102 ran in Los Angeles on Jul 12. $637.14 spent, 32,753 impressions, 1,532 clicks.\"},{\"source_id\":\"ad_102\",\"detail\":\"CHAGEE ad ad_102. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-01.jpg.\"},{\"source_id\":\"delivery_658\",\"detail\":\"ad_175 ran in Los Angeles on Jul 12. $637.14 spent, 32,753 impressions, 1,654 clicks.\"},{\"source_id\":\"ad_175\",\"detail\":\"CHAGEE ad ad_175. Copy: “Picking up one tiramisu tea? Check which drinks your shop has available.\\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-01.jpg.\"},{\"source_id\":\"scope_216\",\"detail\":\"Orange County is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1374\",\"detail\":\"Orange County qualifying outcome report for ad_101: 192 confirmed.\"},{\"source_id\":\"secondary-report_754\",\"detail\":\"Paid pickup cancellation rate was 42 of 606 over 3 days.\"},{\"source_id\":\"delivery_659\",\"detail\":\"ad_101 ran in Orange County on Jul 12. $541.56 spent, 43,792 impressions, 2,502 clicks.\"},{\"source_id\":\"ad_101\",\"detail\":\"CHAGEE ad ad_101. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-02.jpg.\"},{\"source_id\":\"ab-test_378\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "Fund ad_175 in Los Angeles with $135: $3.93 per fulfilled paid featured tiramisu drink order, 7.41% paid pickup cancellation rate against the 8% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_102 in Los Angeles. ab-test_378 varied only an opening line added to the existing ad copy and held the rest fixed, so the difference between its arms can be credited to that edit."
+ }
+}

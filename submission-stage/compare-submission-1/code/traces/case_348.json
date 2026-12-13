@@ -1,0 +1,76 @@
+{
+ "case_id": "case_348",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 14
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": 11,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_506"
+    },
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_34",
+    "scope_506",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_348",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_506\"},\"allocation_usd\":150.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_506\"},\"spend_usd\":135.61,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":108}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_506\"},\"spend_usd\":135.61,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":100}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_348\",\"detail\":\"Lower cost per retained eligible Stack Case order. The budget is $150 and the evidence cutoff is May 13.\"},{\"source_id\":\"scope_506\",\"detail\":\"Eligible placement in Mumbai. no scope spend cap.\"},{\"source_id\":\"outcome-report_2254\",\"detail\":\"Mumbai qualifying outcome report for ad_33: 22 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_1153\",\"detail\":\"Eligible case return rate was 8 of 108 over 7 days.\"},{\"source_id\":\"outcome-report_2252\",\"detail\":\"Mumbai qualifying outcome report for ad_34: 13 confirmed.\"},{\"source_id\":\"secondary-report_1154\",\"detail\":\"Eligible case return rate was 8 of 100 over 7 days.\"},{\"source_id\":\"ad-limit_105\",\"detail\":\"Ad limit for ad_34 in Mumbai (in force at the cutoff): $75. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_1084\",\"detail\":\"ad_33 ran in Mumbai on May 2. $135.61 spent, 25,413 impressions, 727 clicks.\"},{\"source_id\":\"ad_33\",\"detail\":\"DailyObjects ad ad_33. Copy: “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” CTA: “”. Linked image: stack-leatherette-fit-and-finish-2566306807184176-08.jpg.\"},{\"source_id\":\"delivery_1085\",\"detail\":\"ad_34 ran in Mumbai on May 2. $135.61 spent, 20,854 impressions, 460 clicks.\"},{\"source_id\":\"ad_34\",\"detail\":\"DailyObjects ad ad_34. Copy: “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” CTA: “”. Linked image: stack-leatherette-fit-and-finish-2566306807184176-03.jpg.\"}]",
+  "rationale": "Fund ad_33 in Mumbai with $150: $6.16 per retained eligible Stack Case order, 7.41% eligible case return rate against the 10% limit. Left unfunded because the money ran out: ad_34 in Mumbai."
+ }
+}

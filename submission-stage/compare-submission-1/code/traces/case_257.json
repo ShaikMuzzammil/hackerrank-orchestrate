@@ -1,0 +1,109 @@
+{
+ "case_id": "case_257",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_63": null,
+    "ad_64": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1192",
+    "requirement": "The shipped creative must use Battle Royale first-session explainer."
+   },
+   {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1192",
+    "requirement": "The shipped creative must use Battle Royale first-session explainer."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_63": {
+    "ad_id": "ad_63",
+    "scope_id": "scope_1192",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_64": {
+    "ad_id": "ad_64",
+    "scope_id": "scope_1192",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 140.0,
+  "excluded": [
+   [
+    "ad_63",
+    "scope_1192",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_64",
+    "scope_1192",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_257",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "140",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"spend_usd\":604.38,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":360}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1192\"},\"spend_usd\":604.38,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":264}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_257\",\"detail\":\"Lower cost per eligible attributed first app open. The budget is $140 and the evidence cutoff is Sep 17.\"},{\"source_id\":\"scope_1192\",\"detail\":\"Eligible placement in designated area A. Spend cap $140.\"},{\"source_id\":\"outcome-report_4445\",\"detail\":\"designated area A qualifying outcome report for ad_63: 78 confirmed.\"},{\"source_id\":\"secondary-report_2164\",\"detail\":\"Install eligibility rejection rate was 6 of 360 over 3 days.\"},{\"source_id\":\"outcome-report_4447\",\"detail\":\"designated area A qualifying outcome report for ad_64: 78 confirmed.\"},{\"source_id\":\"secondary-report_2165\",\"detail\":\"Install eligibility rejection rate was 6 of 264 over 3 days.\"},{\"source_id\":\"delivery_2116\",\"detail\":\"ad_63 ran in designated area A on Aug 11. $604.38 spent, 42,432 impressions, 1,067 clicks.\"},{\"source_id\":\"ad_63\",\"detail\":\"DraftKings ad ad_63. Copy: “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” CTA: “Install Now”. Linked image: battle-royale-app-1697032385453118.jpg.\"},{\"source_id\":\"delivery_2117\",\"detail\":\"ad_64 ran in designated area A on Aug 11. $604.38 spent, 28,358 impressions, 703 clicks.\"},{\"source_id\":\"ad_64\",\"detail\":\"DraftKings ad ad_64. Copy: “New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.” CTA: “Install Now”. Linked image: football-season-app-1321092556798997.jpg.\"},{\"source_id\":\"scope_1193\",\"detail\":\"designated area B is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4449\",\"detail\":\"designated area B qualifying outcome report for ad_164: 114 confirmed.\"},{\"source_id\":\"secondary-report_2166\",\"detail\":\"Install eligibility rejection rate was 18 of 804 over 3 days.\"},{\"source_id\":\"delivery_2118\",\"detail\":\"ad_164 ran in designated area B on Jul 28. $736.08 spent, 43,907 impressions, 2,025 clicks.\"},{\"source_id\":\"ad_164\",\"detail\":\"DraftKings ad ad_164. Copy: “Eligible adults can open the fantasy app to see the Battle Royale format.\\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” CTA: “Install Now”. Linked image: battle-royale-app-1697032385453118.jpg.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_63 in designated area A cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_64 in designated area A cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $140 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

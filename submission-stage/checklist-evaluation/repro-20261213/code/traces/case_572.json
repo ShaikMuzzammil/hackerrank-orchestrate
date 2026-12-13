@@ -1,0 +1,117 @@
+{
+ "case_id": "case_572",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_131": null,
+    "ad_132": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1337",
+    "requirement": "The shipped creative must use first sandbox publish walkthrough copy."
+   },
+   {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1337",
+    "requirement": "The shipped creative must use first sandbox publish walkthrough copy."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_131": {
+    "ad_id": "ad_131",
+    "scope_id": "scope_1337",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_132": {
+    "ad_id": "ad_132",
+    "scope_id": "scope_1337",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 120.0,
+  "excluded": [
+   [
+    "ad_131",
+    "scope_1337",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_132",
+    "scope_1337",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_572",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "120",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":306}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":378}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_572\",\"detail\":\"Lower cost per verified first sandbox campaign published. The budget is $120 and the evidence cutoff is Aug 27.\"},{\"source_id\":\"scope_1337\",\"detail\":\"Eligible placement in Texas. Spend cap $120.\"},{\"source_id\":\"outcome-report_4863\",\"detail\":\"Texas qualifying outcome report for ad_131: 54 confirmed.\"},{\"source_id\":\"secondary-report_2332\",\"detail\":\"First sandbox publish failure rate was 24 of 306 over 3 days.\"},{\"source_id\":\"outcome-report_4865\",\"detail\":\"Texas qualifying outcome report for ad_132: 54 confirmed.\"},{\"source_id\":\"secondary-report_2333\",\"detail\":\"First sandbox publish failure rate was 24 of 378 over 3 days.\"},{\"source_id\":\"delivery_2315\",\"detail\":\"ad_131 ran in Texas on Oct 29. $457.80 spent, 35,707 impressions, 1,206 clicks.\"},{\"source_id\":\"ad_131\",\"detail\":\"LinkedIn ad ad_131. Copy: “New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.” CTA: “Learn More”. Linked image: designed-to-work-1117316390974202.jpg.\"},{\"source_id\":\"delivery_2316\",\"detail\":\"ad_132 ran in Texas on Oct 29. $457.80 spent, 31,059 impressions, 1,218 clicks.\"},{\"source_id\":\"ad_132\",\"detail\":\"LinkedIn ad ad_132. Copy: “3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads” CTA: “Try the campaign exercise”. Linked image: views-without-conversions-1132163459198338.jpg.\"},{\"source_id\":\"scope_1338\",\"detail\":\"New York is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4867\",\"detail\":\"New York qualifying outcome report for ad_134: 90 confirmed.\"},{\"source_id\":\"secondary-report_2334\",\"detail\":\"First sandbox publish failure rate was 66 of 852 over 3 days.\"},{\"source_id\":\"delivery_2317\",\"detail\":\"ad_134 ran in New York on Oct 15. $557.58 spent, 37,372 impressions, 2,346 clicks.\"},{\"source_id\":\"ad_134\",\"detail\":\"LinkedIn ad ad_134. Copy: “3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads” CTA: “Learn More”. Linked image: views-without-conversions-1132163459198338.jpg.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_131 in Texas cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_132 in Texas cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $120 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "case_id": "case_470",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 21
+  },
+  {
+   "step": "read",
+   "family": "blocks",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "blocks",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {
+   "ad_102": 7.1,
+   "ad_101": 5.85
+  },
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 135.0,
+  "excluded": [],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_470",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "135",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"net_value\",\"value\":-44.0,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":595},\"reservation_usd\":135.0,\"projected_outcomes\":14,\"net_value_usd\":-44.0},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"net_value\",\"value\":-35.25,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":54,\"denominator\":873},\"reservation_usd\":135.0,\"projected_outcomes\":19,\"net_value_usd\":-35.25}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_470\",\"detail\":\"Maximize net value from fulfilled paid featured tiramisu drink order. The budget is $135 and the evidence cutoff is Jul 24.\"},{\"source_id\":\"scope_564\",\"detail\":\"Eligible placement in Los Angeles. Spend cap $135.\"},{\"source_id\":\"outcome-report_2452\",\"detail\":\"Los Angeles qualifying outcome report for ad_102: 108 confirmed. Signed review replacing the cumulative snapshot. Exclusions include duplicate order, canceled pickup, or featured drink swapped out.\"},{\"source_id\":\"secondary-report_1241\",\"detail\":\"Paid pickup cancellation rate was 35 of 595 over 3 days.\"},{\"source_id\":\"ad-limit_742\",\"detail\":\"Ad limit for ad_102 in Los Angeles (in force at the cutoff): $135. Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\"},{\"source_id\":\"outcome-report_2451\",\"detail\":\"Los Angeles qualifying outcome report for ad_101: 144 confirmed.\"},{\"source_id\":\"secondary-report_1242\",\"detail\":\"Paid pickup cancellation rate was 54 of 873 over 3 days.\"},{\"source_id\":\"ad-limit_740\",\"detail\":\"Ad limit for ad_101 in Los Angeles (in force at the cutoff): $135. Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\"},{\"source_id\":\"delivery_1172\",\"detail\":\"ad_102 ran in Los Angeles on Jul 8. $988.47 spent, 78,006 impressions, 1,455 clicks.\"},{\"source_id\":\"ad_102\",\"detail\":\"CHAGEE ad ad_102. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-01.jpg.\"},{\"source_id\":\"delivery_1173\",\"detail\":\"ad_101 ran in Los Angeles on Jul 8. $988.47 spent, 84,538 impressions, 3,138 clicks.\"},{\"source_id\":\"ad_101\",\"detail\":\"CHAGEE ad ad_101. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-02.jpg.\"},{\"source_id\":\"scope_565\",\"detail\":\"Ho Chi Minh City is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2454\",\"detail\":\"Ho Chi Minh City qualifying outcome report for ad_102: 243 confirmed.\"},{\"source_id\":\"secondary-report_1243\",\"detail\":\"Paid pickup cancellation rate was 45 of 837 over 3 days.\"},{\"source_id\":\"delivery_1174\",\"detail\":\"ad_102 ran in Ho Chi Minh City on Jul 8. $988.47 spent, 131,684 impressions, 4,454 clicks.\"}]",
+  "rationale": "Projected whole outcomes for each reservation: ad_102 projects 14 outcomes and $-44 net value at its $135 block price; ad_101 projects 19 outcomes and $-35.25 net value at its $135 block price. Book none of them: no reservation qualifies inside the 8% paid pickup cancellation rate limit with a positive result, so the budget stays unallocated. $135 stays unallocated because the request allows no partial booking."
+ }
+}

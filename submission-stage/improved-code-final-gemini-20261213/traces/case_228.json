@@ -1,0 +1,120 @@
+{
+ "case_id": "case_228",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_199": null,
+    "ad_198": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_199",
+    "scope_id": "scope_1174",
+    "requirement": "For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient."
+   },
+   {
+    "ad_id": "ad_198",
+    "scope_id": "scope_1174",
+    "requirement": "For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "test_feasibility": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_199": {
+    "ad_id": "ad_199",
+    "scope_id": "scope_1174",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_198": {
+    "ad_id": "ad_198",
+    "scope_id": "scope_1174",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 145.0,
+  "excluded": [
+   [
+    "ad_199",
+    "scope_1174",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_198",
+    "scope_1174",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_228",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "145",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1174\"},\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":558}},{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1174\"},\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":612}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_228\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_198) produced 39 verified first published working projects on $801.90 at $20.56 each; Post publish verification failure rate 7.35% (45 of 612), within the 10% limit. arm_02 (ad_199) produced 53 verified first published working projects on $801.90 at $15.13 each; Post publish verification failure rate 6.45% (36 of 558), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_199 as it runs today\",\"B: ad_199 with a revised eligible edit\"],\"varied\":[\"eligible edit\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per verified first published working project is lower and its Post publish verification failure rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":145.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_228\",\"detail\":\"Lower cost per verified first published working project. The budget is $145 and the evidence cutoff is Feb 6.\"},{\"source_id\":\"scope_1174\",\"detail\":\"Eligible placement in Northeast. Spend cap $145.\"},{\"source_id\":\"outcome-report_5232\",\"detail\":\"Northeast qualifying outcome report for ad_199: 53 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2140\",\"detail\":\"Post publish verification failure rate was 36 of 558 over 3 days.\"},{\"source_id\":\"ad-limit_813\",\"detail\":\"Ad limit for ad_199 in Northeast (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5233\",\"detail\":\"Northeast qualifying outcome report for ad_198: 39 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2141\",\"detail\":\"Post publish verification failure rate was 45 of 612 over 3 days.\"},{\"source_id\":\"ad-limit_814\",\"detail\":\"Ad limit for ad_198 in Northeast (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_2090\",\"detail\":\"ad_199 ran in Northeast on Oct 7. $801.90 spent, 56,951 impressions, 1,323 clicks.\"},{\"source_id\":\"video-segment_552\",\"detail\":\"ad_199 played 00:00–00:01.7 in delivery_2090: 13,099 playbacks at the segment start, 39 CTA clicks.\"},{\"source_id\":\"video-segment_553\",\"detail\":\"ad_199 played 00:01.7–00:03.7 in delivery_2090: 10,348 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"video-segment_554\",\"detail\":\"ad_199 played 00:03.7–00:05.2 in delivery_2090: 8,121 playbacks at the segment start, 52 CTA clicks.\"},{\"source_id\":\"ad_199\",\"detail\":\"Lovable ad ad_199. Copy: “Build the assigned starter workflow, check that it works, and verify the URL after you publish.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"delivery_2091\",\"detail\":\"ad_198 ran in Northeast on Oct 7. $801.90 spent, 75,214 impressions, 2,256 clicks.\"},{\"source_id\":\"video-segment_549\",\"detail\":\"ad_198 played 00:06.3–00:08.0 in delivery_2091: 17,299 playbacks at the segment start, 67 CTA clicks.\"},{\"source_id\":\"video-segment_550\",\"detail\":\"ad_198 played 00:08.0–00:10.0 in delivery_2091: 13,666 playbacks at the segment start, 112 CTA clicks.\"},{\"source_id\":\"video-segment_551\",\"detail\":\"ad_198 played 00:10.0–00:11.5 in delivery_2091: 10,725 playbacks at the segment start, 90 CTA clicks.\"},{\"source_id\":\"ad_198\",\"detail\":\"Lovable ad ad_198. Copy: “Build the assigned starter workflow, check that it works, and verify the URL after you publish.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"scope_1175\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4395\",\"detail\":\"West Coast qualifying outcome report for ad_116: 85 confirmed.\"},{\"source_id\":\"secondary-report_2142\",\"detail\":\"Post publish verification failure rate was 50 of 690 over 3 days.\"},{\"source_id\":\"delivery_2092\",\"detail\":\"ad_116 ran in West Coast on Sep 23. $541.75 spent, 41,417 impressions, 2,207 clicks.\"},{\"source_id\":\"ad_116\",\"detail\":\"Lovable ad copy, CTA, and linked creative.\"},{\"source_id\":\"ab-test_228\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_199 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_198 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $145 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "case_id": "case_124",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_113",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_114",
+    "scope": {
+     "scope_id": "scope_381"
+    },
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_budget_usd": 73.0,
+  "excluded": [
+   [
+    "ad_113",
+    "scope_381",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_124",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72.0}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":454.85,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.48,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":535}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":648}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_113\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_113\",\"reference\":\"Current copy: “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_113 as it runs today\",\"B: ad_113 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per verified first published working project is lower and its Post publish verification failure rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":73.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_124\",\"detail\":\"Lower cost per verified first published working project. The budget is $145 and the evidence cutoff is Feb 4.\"},{\"source_id\":\"scope_381\",\"detail\":\"Eligible placement in Northeast. Spend cap $145.\"},{\"source_id\":\"outcome-report_1813\",\"detail\":\"Northeast qualifying outcome report for ad_113: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_962\",\"detail\":\"Post publish verification failure rate was 48 of 648 over 3 days.\"},{\"source_id\":\"outcome-report_1811\",\"detail\":\"Northeast qualifying outcome report for ad_114: 50 confirmed.\"},{\"source_id\":\"secondary-report_963\",\"detail\":\"Post publish verification failure rate was 40 of 535 over 3 days.\"},{\"source_id\":\"ad-limit_83\",\"detail\":\"Ad limit for ad_114 in Northeast (in force at the cutoff): $72. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_893\",\"detail\":\"ad_113 ran in Northeast on Jan 20. $383.05 spent, 31,440 impressions, 1,075 clicks.\"},{\"source_id\":\"ad_113\",\"detail\":\"Lovable ad ad_113. Copy: “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"delivery_894\",\"detail\":\"ad_114 ran in Northeast on Jan 20. $454.85 spent, 28,955 impressions, 914 clicks.\"},{\"source_id\":\"ad_114\",\"detail\":\"Lovable ad ad_114. Copy: “Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"scope_382\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1815\",\"detail\":\"West Coast qualifying outcome report for ad_113: 10 confirmed.\"},{\"source_id\":\"secondary-report_964\",\"detail\":\"Post publish verification failure rate was 16 of 220 over 3 days.\"},{\"source_id\":\"delivery_895\",\"detail\":\"ad_113 ran in West Coast on Jan 11. $191.55 spent, 17,571 impressions, 431 clicks.\"}]",
+  "rationale": "Fund ad_114 in Northeast with $72: $9.10 per verified first published working project, 7.48% post publish verification failure rate against the 10% limit. The amount is bounded by its signed ad limit. Not funded: ad_113 in Northeast has no confirmed qualifying outcome. $73 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_113 has a settled count of zero, so a follow-up creative test is recommended."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

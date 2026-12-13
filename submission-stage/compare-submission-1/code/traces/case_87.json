@@ -1,0 +1,76 @@
+{
+ "case_id": "case_87",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 13
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": 11,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "allocation_usd": 65.0
+   }
+  ],
+  "unallocated_budget_usd": 65.0,
+  "excluded": [
+   [
+    "ad_13",
+    "scope_360",
+    "qualifying outcome is pending"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_87",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65.0}]",
+  "unallocated_budget_usd": "65",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":102}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":122}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_87\",\"detail\":\"Lower cost per first fulfilled attributed app order. The budget is $130 and the evidence cutoff is Jun 2.\"},{\"source_id\":\"scope_360\",\"detail\":\"Eligible placement in Seattle. Spend cap $130.\"},{\"source_id\":\"outcome-report_1738\",\"detail\":\"Seattle qualifying outcome for ad_13 is pending. Expected Jun 5.\"},{\"source_id\":\"secondary-report_930\",\"detail\":\"Seven day uninstall rate was 9 of 122 over 7 days.\"},{\"source_id\":\"outcome-report_1737\",\"detail\":\"Seattle qualifying outcome report for ad_12: 13 confirmed.\"},{\"source_id\":\"secondary-report_931\",\"detail\":\"Seven day uninstall rate was 8 of 102 over 7 days.\"},{\"source_id\":\"ad-limit_77\",\"detail\":\"Ad limit for ad_12 in Seattle (in force at the cutoff): $65. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_861\",\"detail\":\"ad_13 ran in Seattle on May 22. $77.87 spent, 5,365 impressions, 260 clicks.\"},{\"source_id\":\"ad_13\",\"detail\":\"Starbucks ad ad_13. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked video: scheduled-pickup-1094349916323568.mp4.\"},{\"source_id\":\"delivery_862\",\"detail\":\"ad_12 ran in Seattle on May 22. $77.87 spent, 6,585 impressions, 300 clicks.\"},{\"source_id\":\"ad_12\",\"detail\":\"Starbucks ad ad_12. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked image: .\"}]",
+  "rationale": "Fund ad_12 in Seattle with $65: $5.99 per first fulfilled attributed app order, 7.84% seven day uninstall rate against the 10% limit. The amount is bounded by its signed ad limit. Not funded: ad_13 in Seattle has a qualifying outcome that is still pending (expected Jun 5). $65 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

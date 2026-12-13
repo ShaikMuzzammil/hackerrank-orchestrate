@@ -1,0 +1,83 @@
+{
+ "case_id": "case_55",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_46",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope": {
+     "scope_id": "scope_338"
+    },
+    "allocation_usd": 60.0
+   }
+  ],
+  "unallocated_budget_usd": 60.0,
+  "excluded": [
+   [
+    "ad_46",
+    "scope_338",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_55",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"allocation_usd\":60.0}]",
+  "unallocated_budget_usd": "60",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":316.95,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":565}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":266.9,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":725}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_46\",\"reference\":\"Current copy: “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_46 as it runs today\",\"B: ad_46 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per unique confirmed AI factory guide download is lower and its Failed guide delivery rate stays within the 8% limit; otherwise keep A.\",\"available_for_test_usd\":60.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_55\",\"detail\":\"Lower cost per unique confirmed AI factory guide download. The budget is $120 and the evidence cutoff is Aug 19.\"},{\"source_id\":\"scope_338\",\"detail\":\"Eligible placement in Northeast. Spend cap $120.\"},{\"source_id\":\"outcome-report_1661\",\"detail\":\"Northeast qualifying outcome report for ad_46: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_897\",\"detail\":\"Failed guide delivery rate was 40 of 725 over 3 days.\"},{\"source_id\":\"outcome-report_1659\",\"detail\":\"Northeast qualifying outcome report for ad_47: 60 confirmed.\"},{\"source_id\":\"secondary-report_898\",\"detail\":\"Failed guide delivery rate was 30 of 565 over 3 days.\"},{\"source_id\":\"ad-limit_72\",\"detail\":\"Ad limit for ad_47 in Northeast (in force at the cutoff): $60. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_828\",\"detail\":\"ad_46 ran in Northeast on Aug 6. $266.90 spent, 36,034 impressions, 1,558 clicks.\"},{\"source_id\":\"ad_46\",\"detail\":\"NVIDIA ad ad_46. Copy: “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.” CTA: “Learn more”. Linked image: ai-factory-build-1713723466935127.jpg.\"},{\"source_id\":\"delivery_829\",\"detail\":\"ad_47 ran in Northeast on Aug 6. $316.95 spent, 29,469 impressions, 1,058 clicks.\"},{\"source_id\":\"ad_47\",\"detail\":\"NVIDIA ad ad_47. Copy: “Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.” CTA: “Download”. Linked image: ai-factory-roi-1124811817134233.jpg.\"},{\"source_id\":\"scope_339\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1663\",\"detail\":\"West Coast qualifying outcome report for ad_46: 10 confirmed.\"},{\"source_id\":\"secondary-report_899\",\"detail\":\"Failed guide delivery rate was 15 of 290 over 3 days.\"},{\"source_id\":\"delivery_830\",\"detail\":\"ad_46 ran in West Coast on Jul 28. $133.45 spent, 15,453 impressions, 1,250 clicks.\"}]",
+  "rationale": "Fund ad_47 in Northeast with $60: $5.28 per unique confirmed AI factory guide download, 5.31% failed guide delivery rate against the 8% limit. The amount is bounded by its signed ad limit. Not funded: ad_46 in Northeast has no confirmed qualifying outcome. $60 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_46 has a settled count of zero, so a follow-up creative test is recommended."
+ }
+}

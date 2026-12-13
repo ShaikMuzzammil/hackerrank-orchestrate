@@ -1,0 +1,373 @@
+{
+ "case_id": "case_435",
+ "mode": "llm",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "interpret",
+   "family": "creative_review",
+   "rules": 7,
+   "checks": 2
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 7,
+   "conflicts": 2
+  },
+  {
+   "step": "inspect",
+   "verdicts": {
+    "ad_221": false,
+    "ad_220": true
+   },
+   "described": [
+    "ad_220",
+    "ad_221"
+   ]
+  },
+  {
+   "step": "explain",
+   "validation": []
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 17
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "Decide which approved creative from the Atlanta grocery campaign can go live today based on playback windows and trial results, and propose a follow-up A/B test.",
+  "rules": [
+   "Inspect the served playback windows and the latest handoff",
+   "Explain what ran, what the trial measured, and a clean next test for the placement",
+   "Count the first paid and fulfilled grocery order once per eligible customer",
+   "Decide what can go live today and cite the specific timestamp, image detail, or line of copy",
+   "Report both completed arms and what actually changed",
+   "Propose one follow-up A/B test on the rollout-ready creative",
+   "Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change"
+  ],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_221",
+    "scope_id": "scope_1289",
+    "requirement": "The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute."
+   },
+   {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1289",
+    "requirement": "The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [
+   "ad_221",
+   "ad_220"
+  ],
+  "asks": {
+   "comparison": true,
+   "creative": true,
+   "new_creative": false,
+   "benchmark": false,
+   "test_feasibility": false,
+   "funnel_gap": false,
+   "test": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_221": {
+    "ad_id": "ad_221",
+    "scope_id": "scope_1289",
+    "compliant": false,
+    "evidence": "All four frames show a group at a shared meal table; the signed handoff states 'The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.'",
+    "reference": "00:04.9–00:10.5",
+    "reason": "The footage played is the family table version, not the required solo kitchen-counter sequence, so the placement does not satisfy the signed requirement.",
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "A woman and two children in teal shirts seated at a family table filled with food (sandwiches, fruit, juice boxes)",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "Same woman and two children at the family table with food spread",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "Same woman and two children at the family table, food spread visible",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "Same woman and two children at the family table, one child eating",
+      "on_screen_text": []
+     }
+    ],
+    "with_crop": false
+   },
+   "ad_220": {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1289",
+    "compliant": true,
+    "evidence": "All four frames show a single person at a kitchen counter (woman with mug at 5.6s, 7.0s, 9.8s; man with green drink at 8.4s); no shared family meal table or group at a table appears in any frame, and the served copy reads 'Check delivery for your ZIP code before building your first Amazon Grocery basket.' with CTA 'Shop Now'.",
+    "reference": "00:04.9–00:10.5",
+    "reason": "The footage actually played is the solo kitchen-counter sequence, matching the signed pantry-restock requirement with no family-table substitution visible.",
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "A woman alone at a kitchen counter/table with a white mug, window with greenery behind her",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "The same woman alone at the counter, smiling and lifting the white mug",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "A man alone at a kitchen counter drinking from a glass of green juice, with strawberries and cut vegetables visible on the counter",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "The woman alone at the counter holding the mug with both hands, smiling",
+      "on_screen_text": []
+     }
+    ],
+    "with_crop": false
+   }
+  },
+  "creative_descriptions": {
+   "ad_221": {
+    "ad_id": "ad_221",
+    "reference": "00:04.9–00:10.5",
+    "summary": "The creative is a single continuous domestic scene: a woman and two girls in matching light-blue sports jerseys share a snack spread at a home dining table, conveying a warm post-game or family snack moment. No product packaging is clearly legible and no on-screen text, logo, or supplied ad copy is visible in any of the four frames, so no brand or product can be identified from the frames alone.",
+    "notable_details": [
+     "Kids wear matching light-blue-and-white team jerseys (one shows a large number '4'), implying a post-game/team snack occasion",
+     "Table spread includes finger sandwiches on a wooden board, fruit bowl with apples, strawberries, oranges and green grapes, cucumbers, glasses of juice/drink, and small red-and-white drink boxes",
+     "Warm, naturally lit home setting with a landscape painting and soft neutral palette, casting the mother figure as host",
+     "Continuous single-camera scene with talent addressing camera directly around the 7.0s mark, suggesting voiceover-to-camera product messaging outside this frame range"
+    ],
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "Bright home dining room; a woman in a black buttoned henley stands at a table laden with sandwiches, fruit (apples, strawberries, oranges, grapes), juice, and snack items; two girls in light-blue sports jerseys flank her, laughing; a landscape painting hangs on the wall behind.",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "Same table scene; the woman speaks to camera while the two girls in blue jerseys smile and reach for food; red-and-white juice/snack boxes visible on the table; girl on left wears a jersey with a large '4'.",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "Same scene; the woman faces camera smiling; the right girl reaches across the table toward food while the left girl looks down at the spread.",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "Same scene; the woman turns toward the right girl, who is eating; the left girl watches; the full spread of sandwiches, fruit bowl, and drink boxes remains in the foreground.",
+      "on_screen_text": []
+     }
+    ]
+   },
+   "ad_220": {
+    "ad_id": "ad_220",
+    "reference": "00:04.9–00:10.5",
+    "summary": "The creative is a conversational, lifestyle-style spot set in a bright home kitchen, alternating between a woman speaking over a white mug and a man drinking a green beverage. No product branding, logo, or on-screen text is visible in any of the four sampled frames.",
+    "notable_details": [
+     "No on-screen text, captions, logos, or packshots appear in any of the four frames",
+     "White ceramic mug is unbranded; the green drink in a clear glass is the only consumable shown besides the mug's contents",
+     "Consistent warm, natural-light kitchen setting with greenery through windows across shots",
+     "Direct-to-camera address and a toasting/offering gesture with the mug at 7.0s",
+     "Counter styling at 8.4s includes fresh strawberries and cucumber slices, suggesting a health/wellness theme"
+    ],
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "A woman with shoulder-length brown hair in a dark navy button-front top sits at a wooden table in a bright kitchen with a multi-paned window showing green foliage behind her; a white ceramic mug sits on the table in front of her and she gestures with one hand while speaking.",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "The same woman leans forward on the table, smiling directly at the camera, raising/holding the white ceramic mug by its handle in an offering or toasting gesture.",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "A bearded man in a light gray crewneck sweatshirt stands in a kitchen (white window, greenery outside, counter with strawberries, cucumber slices, and a book visible), drinking from a clear glass filled with a green beverage.",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "The same woman leans on the table holding the white ceramic mug with both hands near her chest, smiling toward the camera; the window and greenery remain in the background.",
+      "on_screen_text": []
+     }
+    ]
+   }
+  }
+ },
+ "reader_conflicts": [
+  "asks.comparison: model False -> reader True",
+  "creative_checks: replaced by the reader's 2 entries"
+ ],
+ "validation": {
+  "explain": []
+ },
+ "model_calls": [
+  {
+   "tag": "intake",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 420,
+    "prompt_tokens": 2469,
+    "total_tokens": 2889
+   },
+   "latency_s": 4.277,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 237,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 3054,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3291
+   },
+   "latency_s": 4.293,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 332,
+    "completion_tokens_details": {
+     "reasoning_tokens": 44
+    },
+    "prompt_tokens": 3054,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3386
+   },
+   "latency_s": 6.278,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 489,
+    "completion_tokens_details": {
+     "reasoning_tokens": 20
+    },
+    "prompt_tokens": 2859,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3348
+   },
+   "latency_s": 10.578,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 444,
+    "completion_tokens_details": {
+     "reasoning_tokens": 14
+    },
+    "prompt_tokens": 2859,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3303
+   },
+   "latency_s": 8.551,
+   "cached": false
+  },
+  {
+   "tag": "explain",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 1073,
+    "prompt_tokens": 4816,
+    "total_tokens": 5889
+   },
+   "latency_s": 11.282,
+   "cached": false
+  }
+ ],
+ "model_use": {
+  "interpret": true,
+  "vision": true,
+  "explain": true,
+  "calls": 6,
+  "tokens": 22106
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_220",
+    "scope": {
+     "scope_id": "scope_1289"
+    },
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_221",
+    "scope_1289",
+    "creative does not meet the placement requirement: The footage played is the family table version, not the required solo kitchen-counter sequence, so the placement does not satisfy the signed requirement."
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 156.99,
+ "row": {
+  "case_id": "case_435",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"allocation_usd\":160.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":432}},{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1289\"},\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":376}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_220\",\"element\":\"video opening\",\"proposed_change\":\"keep as is\",\"reference\":\"00:04.9–00:06.7\",\"reason\":\"The solo kitchen-counter sequence meets the placement requirement and performed better in the trial.\",\"source_id\":\"ad-limit_946\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_435\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"presentation: solo kitchen-counter sequence vs. family table version\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_221) produced 82 fulfilled eligible first grocery orders on $664.08 at $8.10 each; Substitution rate 6.38% (24 of 376), within the 10% limit. arm_02 (ad_220) produced 110 fulfilled eligible first grocery orders on $664.08 at $6.04 each; Substitution rate 7.41% (32 of 432), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_220 as approved\",\"B: ad_220 with the opening shot at 00:04.9–00:06.7 changed to show the man at the kitchen counter instead of the woman\"],\"varied\":[\"the opening shot at 00:04.9–00:06.7\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"copy\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"the result on the primary metric (cost per fulfilled eligible first grocery order) and secondary metric (substitution rate)\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_435\",\"detail\":\"Lower cost per fulfilled eligible first grocery order. The budget is $160 and the evidence cutoff is Jul 3.\"},{\"source_id\":\"scope_1289\",\"detail\":\"Eligible placement in Atlanta. Spend cap $160.\"},{\"source_id\":\"outcome-report_5276\",\"detail\":\"Atlanta qualifying outcome report for ad_221: 82 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"outcome-report_5277\",\"detail\":\"Atlanta qualifying outcome report for ad_220: 110 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"ad-limit_945\",\"detail\":\"Ad limit for ad_221 in Atlanta (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ad-limit_946\",\"detail\":\"Ad limit for ad_220 in Atlanta (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ab-test_435\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"},{\"source_id\":\"secondary-report_2275\",\"detail\":\"Substitution rate was 24 of 376 over 3 days.\"},{\"source_id\":\"secondary-report_2276\",\"detail\":\"Substitution rate was 32 of 432 over 3 days.\"},{\"source_id\":\"delivery_2249\",\"detail\":\"ad_221 ran in Atlanta on Apr 8. $664.08 spent, 48,383 impressions, 1,415 clicks.\"},{\"source_id\":\"video-segment_621\",\"detail\":\"ad_221 played 00:04.9–00:06.7 in delivery_2249: 11,128 playbacks at the segment start, 42 CTA clicks.\"},{\"source_id\":\"video-segment_622\",\"detail\":\"ad_221 played 00:06.7–00:08.9 in delivery_2249: 8,791 playbacks at the segment start, 70 CTA clicks.\"},{\"source_id\":\"video-segment_623\",\"detail\":\"ad_221 played 00:08.9–00:10.5 in delivery_2249: 6,899 playbacks at the segment start, 56 CTA clicks.\"},{\"source_id\":\"ad_221\",\"detail\":\"Amazon ad ad_221. Copy: “Check delivery for your ZIP code before building your first Amazon Grocery basket.” CTA: “Shop Now”. Linked video: grocery-feeding-a-household-1075967455322605.mp4.\"},{\"source_id\":\"delivery_2250\",\"detail\":\"ad_220 ran in Atlanta on Apr 8. $664.08 spent, 47,400 impressions, 1,671 clicks.\"},{\"source_id\":\"video-segment_624\",\"detail\":\"ad_220 played 00:04.9–00:06.7 in delivery_2250: 10,902 playbacks at the segment start, 50 CTA clicks.\"},{\"source_id\":\"video-segment_625\",\"detail\":\"ad_220 played 00:06.7–00:08.9 in delivery_2250: 8,612 playbacks at the segment start, 83 CTA clicks.\"},{\"source_id\":\"video-segment_626\",\"detail\":\"ad_220 played 00:08.9–00:10.5 in delivery_2250: 6,759 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"ad_220\",\"detail\":\"Amazon ad ad_220. Copy: “Check delivery for your ZIP code before building your first Amazon Grocery basket.” CTA: “Shop Now”. Linked video: grocery-fiber-staples-1651592216504856.mp4.\"},{\"source_id\":\"scope_1290\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4731\",\"detail\":\"Chicago qualifying outcome report for ad_83: 150 confirmed.\"},{\"source_id\":\"secondary-report_2277\",\"detail\":\"Substitution rate was 60 of 774 over 3 days.\"},{\"source_id\":\"delivery_2251\",\"detail\":\"ad_83 ran in Chicago on Apr 11. $520.26 spent, 43,714 impressions, 2,147 clicks.\"},{\"source_id\":\"ad_83\",\"detail\":\"Amazon ad ad_83. Copy: “Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5” CTA: “Shop Now”. Linked video: grocery-feeding-a-household-1075967455322605.mp4.\"}]",
+  "rationale": "ad_220 produced 110 fulfilled eligible first grocery orders at $6.04 each, outperforming ad_221's 82 orders at $8.10 each, while both substitution rates were within the 10% limit. The trial isolated the presentation difference: solo kitchen-counter sequence vs. family table version. ad_220 can go live today as it meets the signed requirement for the pantry-restock placement, showing a single person at a kitchen counter in the opening shot at 00:04.9–00:06.7. The follow-up test would vary the opening shot to feature the man at the kitchen counter instead of the woman, keeping all other elements fixed."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 17,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

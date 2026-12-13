@@ -1,0 +1,100 @@
+{
+ "case_id": "case_131",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2024",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [
+   "ad_154",
+   "ad_155",
+   "ad_214",
+   "ad_215",
+   "ad_37",
+   "ad_38"
+  ],
+  "asks": {
+   "new_creative": true,
+   "comparison": true,
+   "test": true,
+   "benchmark": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_1125"
+    },
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_11",
+    "scope_1125",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_131",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":200,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":10,\"denominator\":370}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":160,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":500}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_09\",\"reference\":\"Current copy: “Apple Watch Series 12”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_09 with the current creative\",\"B: ad_09 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if it produces more confirmed net fulfilled featured Apple unit for the same media spend and its Late gift fulfillment rate stays within the 6% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_131\",\"detail\":\"Maximize confirmed results for net fulfilled featured Apple unit. The budget is $125 and the evidence cutoff is Dec 20.\"},{\"source_id\":\"scope_1125\",\"detail\":\"Eligible placement in Twin Cities. Spend cap $125.\"},{\"source_id\":\"outcome-report_4246\",\"detail\":\"Twin Cities qualifying outcome report for ad_09: 200 confirmed.\"},{\"source_id\":\"secondary-report_2083\",\"detail\":\"Late gift fulfillment rate was 10 of 370 over 3 days.\"},{\"source_id\":\"outcome-report_4248\",\"detail\":\"Twin Cities qualifying outcome report for ad_11: 160 confirmed.\"},{\"source_id\":\"secondary-report_2084\",\"detail\":\"Late gift fulfillment rate was 20 of 500 over 3 days.\"},{\"source_id\":\"delivery_2021\",\"detail\":\"ad_09 ran in Twin Cities on Dec 9. $815.20 spent, 63,340 impressions, 1,870 clicks.\"},{\"source_id\":\"ad_09\",\"detail\":\"Target ad ad_09. Copy: “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: apple-watch-series-12-1413050974101019.jpg.\"},{\"source_id\":\"delivery_2022\",\"detail\":\"ad_11 ran in Twin Cities on Dec 9. $815.20 spent, 63,107 impressions, 1,926 clicks.\"},{\"source_id\":\"ad_11\",\"detail\":\"Target ad ad_11. Copy: “Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: airpods-max-sound-waves-3648227128660176.jpg.\"},{\"source_id\":\"scope_1126\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4250\",\"detail\":\"Chicago qualifying outcome report for ad_11: 300 confirmed.\"},{\"source_id\":\"secondary-report_2085\",\"detail\":\"Late gift fulfillment rate was 30 of 900 over 3 days.\"},{\"source_id\":\"delivery_2023\",\"detail\":\"ad_11 ran in Chicago on Nov 11. $960.20 spent, 97,030 impressions, 3,472 clicks.\"},{\"source_id\":\"delivery_2024\",\"detail\":\"ad_10 ran in Twin Cities on Dec 9 and spent $618.31.\"}]",
+  "rationale": "Fund ad_09 in Twin Cities with $125: 200 confirmed net fulfilled featured Apple units, 2.70% late gift fulfillment rate against the 6% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_11 in Twin Cities. delivery_2024 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

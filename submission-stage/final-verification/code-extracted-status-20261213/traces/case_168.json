@@ -1,0 +1,91 @@
+{
+ "case_id": "case_168",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": {
+   "ad_id": "ad_28",
+   "condition": "the current cohort has a settled count of zero"
+  },
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "allocation_usd": 72.0
+   }
+  ],
+  "unallocated_budget_usd": 73.0,
+  "excluded": [
+   [
+    "ad_28",
+    "scope_404",
+    "no confirmed qualifying outcome"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_168",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_404\"},\"allocation_usd\":72.0}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_404\"},\"spend_usd\":558.95,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":318}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_404\"},\"spend_usd\":470.7,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":254}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_28\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_28\",\"reference\":\"Current copy: “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_28 as it runs today\",\"B: ad_28 with a revised creative\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per four distinct lines active and ports complete is lower and its Number transfer failure rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":73.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_168\",\"detail\":\"Lower cost per four distinct lines active and ports complete. The budget is $145 and the evidence cutoff is Mar 11.\"},{\"source_id\":\"scope_404\",\"detail\":\"Eligible placement in Dallas–Fort Worth. no scope spend cap.\"},{\"source_id\":\"outcome-report_1895\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_28: 0 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_998\",\"detail\":\"Number transfer failure rate was 20 of 254 over 3 days.\"},{\"source_id\":\"outcome-report_1893\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_29: 60 confirmed.\"},{\"source_id\":\"secondary-report_999\",\"detail\":\"Number transfer failure rate was 24 of 318 over 3 days.\"},{\"source_id\":\"ad-limit_87\",\"detail\":\"Ad limit for ad_29 in Dallas–Fort Worth (in force at the cutoff): $72. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_929\",\"detail\":\"ad_28 ran in Dallas–Fort Worth on Feb 25. $470.70 spent, 30,023 impressions, 1,047 clicks.\"},{\"source_id\":\"ad_28\",\"detail\":\"AT&T ad ad_28. Copy: “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.” CTA: “Shop Now”. Linked image: bring-your-phone-still-1448495016928983.jpg.\"},{\"source_id\":\"delivery_930\",\"detail\":\"ad_29 ran in Dallas–Fort Worth on Feb 25. $558.95 spent, 38,631 impressions, 1,601 clicks.\"},{\"source_id\":\"ad_29\",\"detail\":\"AT&T ad ad_29. Copy: “Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.” CTA: “Learn More”. Linked video: bring-your-phone-video-1001434886017838.mp4.\"},{\"source_id\":\"scope_405\",\"detail\":\"Houston is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1897\",\"detail\":\"Houston qualifying outcome report for ad_28: 10 confirmed.\"},{\"source_id\":\"secondary-report_1000\",\"detail\":\"Number transfer failure rate was 12 of 146 over 3 days.\"},{\"source_id\":\"delivery_931\",\"detail\":\"ad_28 ran in Houston on Feb 16. $235.35 spent, 17,652 impressions, 622 clicks.\"}]",
+  "rationale": "Fund ad_29 in Dallas–Fort Worth with $72: $9.32 per four distinct lines active and ports complete, 7.55% number transfer failure rate against the 10% limit. The amount is bounded by its signed ad limit. Not funded: ad_28 in Dallas–Fort Worth has no confirmed qualifying outcome. $73 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The condition is met: ad_28 has a settled count of zero, so a follow-up creative test is recommended."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

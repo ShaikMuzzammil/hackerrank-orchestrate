@@ -1,0 +1,117 @@
+{
+ "case_id": "case_451",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_50": null,
+    "ad_51": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1294",
+    "requirement": "The shipped creative must use Cozy Cottage unboxing or gift-focused copy."
+   },
+   {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1294",
+    "requirement": "The shipped creative must use Cozy Cottage unboxing or gift-focused copy."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_50": {
+    "ad_id": "ad_50",
+    "scope_id": "scope_1294",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_51": {
+    "ad_id": "ad_51",
+    "scope_id": "scope_1294",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 125.0,
+  "excluded": [
+   [
+    "ad_50",
+    "scope_1294",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_51",
+    "scope_1294",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_451",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "125",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":416}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":488}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_451\",\"detail\":\"Maximize net value from retained eligible playset order. The budget is $125 and the evidence cutoff is Dec 18.\"},{\"source_id\":\"scope_1294\",\"detail\":\"Eligible placement in Northeast. Spend cap $125.\"},{\"source_id\":\"outcome-report_4741\",\"detail\":\"Northeast qualifying outcome report for ad_50: 88 confirmed.\"},{\"source_id\":\"secondary-report_2281\",\"detail\":\"Late gift delivery rate was 24 of 416 over 3 days.\"},{\"source_id\":\"outcome-report_4743\",\"detail\":\"Northeast qualifying outcome report for ad_51: 88 confirmed.\"},{\"source_id\":\"secondary-report_2282\",\"detail\":\"Late gift delivery rate was 24 of 488 over 3 days.\"},{\"source_id\":\"delivery_2256\",\"detail\":\"ad_50 ran in Northeast on Dec 1. $719.12 spent, 49,197 impressions, 1,398 clicks.\"},{\"source_id\":\"ad_50\",\"detail\":\"Barnes & Noble ad ad_50. Copy: “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.” CTA: “Shop now”. Linked video: calico-critters-cozy-cottage-1540755104503237.mp4.\"},{\"source_id\":\"delivery_2257\",\"detail\":\"ad_51 ran in Northeast on Dec 1. $719.12 spent, 63,851 impressions, 1,647 clicks.\"},{\"source_id\":\"ad_51\",\"detail\":\"Barnes & Noble ad ad_51. Copy: “Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.” CTA: “Shop Now”. Linked video: calico-critters-country-home-1589523562945412.mp4.\"},{\"source_id\":\"scope_1295\",\"detail\":\"Midwest is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4745\",\"detail\":\"Midwest qualifying outcome report for ad_53: 136 confirmed.\"},{\"source_id\":\"secondary-report_2283\",\"detail\":\"Late gift delivery rate was 49 of 805 over 3 days.\"},{\"source_id\":\"delivery_2258\",\"detail\":\"ad_53 ran in Midwest on Nov 17. $794.32 spent, 62,086 impressions, 3,206 clicks.\"},{\"source_id\":\"ad_53\",\"detail\":\"Barnes & Noble ad ad_53. Copy: “Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.” CTA: “Shop Now”. Linked video: calico-critters-country-home-1589523562945412.mp4.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_50 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_51 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $125 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

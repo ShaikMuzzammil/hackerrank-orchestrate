@@ -1,0 +1,81 @@
+{
+ "case_id": "case_273",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 22
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2128",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [],
+  "asks": {
+   "benchmark": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_1199"
+    },
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_51",
+    "scope_1199",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_273",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"allocation_usd\":125.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"net_value\",\"value\":5450.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.44,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":720}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"value\":3786.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":736}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_273\",\"detail\":\"Maximize net value from retained eligible playset order. The budget is $125 and the evidence cutoff is Dec 20.\"},{\"source_id\":\"scope_1199\",\"detail\":\"Eligible placement in Northeast. Spend cap $125.\"},{\"source_id\":\"outcome-report_4463\",\"detail\":\"Northeast qualifying outcome report for ad_50: 288 confirmed.\"},{\"source_id\":\"secondary-report_2173\",\"detail\":\"Late gift delivery rate was 32 of 720 over 3 days.\"},{\"source_id\":\"outcome-report_4465\",\"detail\":\"Northeast qualifying outcome report for ad_51: 224 confirmed.\"},{\"source_id\":\"secondary-report_2174\",\"detail\":\"Late gift delivery rate was 48 of 736 over 3 days.\"},{\"source_id\":\"delivery_2125\",\"detail\":\"ad_50 ran in Northeast on Dec 9. $2,037.12 spent, 119,840 impressions, 2,080 clicks.\"},{\"source_id\":\"ad_50\",\"detail\":\"Barnes & Noble ad ad_50. Copy: “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.” CTA: “Shop now”. Linked video: calico-critters-cozy-cottage-1540755104503237.mp4.\"},{\"source_id\":\"delivery_2126\",\"detail\":\"ad_51 ran in Northeast on Dec 9. $2,037.12 spent, 149,672 impressions, 3,019 clicks.\"},{\"source_id\":\"ad_51\",\"detail\":\"Barnes & Noble ad ad_51. Copy: “Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.” CTA: “Shop Now”. Linked video: calico-critters-country-home-1589523562945412.mp4.\"},{\"source_id\":\"scope_1198\",\"detail\":\"Northeast is not an eligible placement for this request.\"},{\"source_id\":\"scope_1200\",\"detail\":\"Midwest is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4467\",\"detail\":\"Midwest qualifying outcome report for ad_51: 448 confirmed.\"},{\"source_id\":\"secondary-report_2175\",\"detail\":\"Late gift delivery rate was 112 of 2,032 over 3 days.\"},{\"source_id\":\"delivery_2128\",\"detail\":\"ad_50 ran in Northeast on Nov 18. $1,924 spent, 122,272 impressions, 3,200 clicks.\"},{\"source_id\":\"delivery_2127\",\"detail\":\"ad_51 ran in Midwest on Nov 11. $2,399.20 spent, 126,677 impressions, 6,163 clicks.\"}]",
+  "rationale": "Fund ad_50 in Northeast with $125: $5,450.88 historical net value, 4.44% late gift delivery rate against the 8% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_51 in Northeast. delivery_2128 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ }
+}

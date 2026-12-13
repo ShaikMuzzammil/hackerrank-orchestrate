@@ -1,0 +1,86 @@
+{
+ "case_id": "case_486",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "credit_claim": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_165",
+    "scope": {
+     "scope_id": "scope_183"
+    },
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_63",
+    "scope_183",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_486",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"allocation_usd\":140.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":552}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":410}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_486\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"an opening line added to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_63) produced 91 eligible attributed first app opens on $614.18 at $6.75 each; Install eligibility rejection rate 3.66% (15 of 410), within the 5% limit. arm_02 (ad_165) produced 189 eligible attributed first app opens on $614.18 at $3.25 each; Install eligibility rejection rate 4.35% (24 of 552), within the 5% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_486\",\"detail\":\"Lower cost per eligible attributed first app open. The budget is $140 and the evidence cutoff is Sep 18.\"},{\"source_id\":\"scope_183\",\"detail\":\"Eligible placement in designated area A. Spend cap $140.\"},{\"source_id\":\"outcome-report_1272\",\"detail\":\"designated area A qualifying outcome report for ad_63: 91 confirmed.\"},{\"source_id\":\"secondary-report_700\",\"detail\":\"Install eligibility rejection rate was 15 of 410 over 3 days.\"},{\"source_id\":\"outcome-report_1274\",\"detail\":\"designated area A qualifying outcome report for ad_165: 189 confirmed.\"},{\"source_id\":\"secondary-report_701\",\"detail\":\"Install eligibility rejection rate was 24 of 552 over 3 days.\"},{\"source_id\":\"delivery_608\",\"detail\":\"ad_63 ran in designated area A on Sep 4. $614.18 spent, 48,215 impressions, 1,782 clicks.\"},{\"source_id\":\"ad_63\",\"detail\":\"DraftKings ad ad_63. Copy: “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” CTA: “Install Now”. Linked image: battle-royale-app-1697032385453118.jpg.\"},{\"source_id\":\"delivery_609\",\"detail\":\"ad_165 ran in designated area A on Sep 4. $614.18 spent, 48,215 impressions, 1,918 clicks.\"},{\"source_id\":\"ad_165\",\"detail\":\"DraftKings ad ad_165. Copy: “Eligible adults can open the fantasy app to see the Battle Royale format.\\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” CTA: “Learn More”. Linked image: battle-royale-app-1697032385453118.jpg.\"},{\"source_id\":\"scope_184\",\"detail\":\"designated area B is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1276\",\"detail\":\"designated area B qualifying outcome report for ad_64: 224 confirmed.\"},{\"source_id\":\"secondary-report_702\",\"detail\":\"Install eligibility rejection rate was 21 of 609 over 3 days.\"},{\"source_id\":\"delivery_610\",\"detail\":\"ad_64 ran in designated area B on Sep 4. $522.06 spent, 45,109 impressions, 2,386 clicks.\"},{\"source_id\":\"ad_64\",\"detail\":\"DraftKings ad ad_64. Copy: “New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.” CTA: “Install Now”. Linked image: football-season-app-1321092556798997.jpg.\"},{\"source_id\":\"ab-test_486\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "Fund ad_165 in designated area A with $140: $3.25 per eligible attributed first app open, 4.35% install eligibility rejection rate against the 5% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_63 in designated area A. ab-test_486 varied only an opening line added to the existing ad copy and held the rest fixed, so the difference between its arms can be credited to that edit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

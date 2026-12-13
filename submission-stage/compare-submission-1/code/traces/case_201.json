@@ -1,0 +1,85 @@
+{
+ "case_id": "case_201",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_760"
+    },
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_761"
+    },
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_budget_usd": 45.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_42",
+    "scope_760",
+    "placement cap reached"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_201",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_760\"},\"allocation_usd\":80.0},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_761\"},\"allocation_usd\":35.0}]",
+  "unallocated_budget_usd": "45",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_760\"},\"spend_usd\":1242.56,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":84,\"denominator\":1190}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_761\"},\"spend_usd\":1320.16,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":16.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":75,\"denominator\":1035}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_760\"},\"spend_usd\":1242.56,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":64,\"denominator\":1024}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_201\",\"detail\":\"Lower cost per retained eligible Fold8 switcher order. The budget is $160 and the evidence cutoff is Mar 25.\"},{\"source_id\":\"scope_760\",\"detail\":\"Eligible placement in California. Spend cap $80.\"},{\"source_id\":\"outcome-report_3105\",\"detail\":\"California qualifying outcome report for ad_41: 224 confirmed.\"},{\"source_id\":\"secondary-report_1545\",\"detail\":\"Eligible fold8 return rate was 84 of 1,190 over 7 days.\"},{\"source_id\":\"ad-limit_208\",\"detail\":\"Ad limit for ad_41 in California (in force at the cutoff): $80. Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3107\",\"detail\":\"California qualifying outcome report for ad_42: 128 confirmed.\"},{\"source_id\":\"secondary-report_1546\",\"detail\":\"Eligible fold8 return rate was 64 of 1,024 over 7 days.\"},{\"source_id\":\"ad-limit_209\",\"detail\":\"Ad limit for ad_42 in California (in force at the cutoff): $80. Placement approval for this variant and segment.\"},{\"source_id\":\"scope_761\",\"detail\":\"Eligible placement in Texas. Spend cap $35.\"},{\"source_id\":\"outcome-report_3109\",\"detail\":\"Texas qualifying outcome report for ad_42: 80 confirmed.\"},{\"source_id\":\"secondary-report_1547\",\"detail\":\"Eligible fold8 return rate was 75 of 1,035 over 7 days.\"},{\"source_id\":\"delivery_1476\",\"detail\":\"ad_41 ran in California on Mar 11. $1,242.56 spent, 82,882 impressions, 4,467 clicks.\"},{\"source_id\":\"ad_41\",\"detail\":\"Samsung ad ad_41. Copy: “Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.” CTA: “Learn More”. Linked video: fold8-keep-group-chats-1127073049896464.mp4.\"},{\"source_id\":\"delivery_1477\",\"detail\":\"ad_42 ran in California on Mar 11. $1,242.56 spent, 102,656 impressions, 4,525 clicks.\"},{\"source_id\":\"ad_42\",\"detail\":\"Samsung ad ad_42. Copy: “Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.” CTA: “Learn More”. Linked video: fold8-quick-share-2640137879781161.mp4.\"},{\"source_id\":\"delivery_1478\",\"detail\":\"ad_42 ran in Texas on Mar 11. $1,320.16 spent, 89,092 impressions, 3,432 clicks.\"}]",
+  "rationale": "Fund ad_41 in California with $80: $5.55 per retained eligible Fold8 switcher order, 7.06% eligible fold8 return rate against the 10% limit. The amount is bounded by its signed ad limit and the placement spend cap. Fund ad_42 in Texas with $35: $16.50 per retained eligible Fold8 switcher order, 7.25% eligible fold8 return rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_42 in California. $45 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

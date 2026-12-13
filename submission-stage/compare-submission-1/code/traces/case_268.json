@@ -1,0 +1,111 @@
+{
+ "case_id": "case_268",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_202": null,
+    "ad_203": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_202",
+    "scope_id": "scope_1196",
+    "requirement": "The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it."
+   },
+   {
+    "ad_id": "ad_203",
+    "scope_id": "scope_1196",
+    "requirement": "The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_202": {
+    "ad_id": "ad_202",
+    "scope_id": "scope_1196",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_203": {
+    "ad_id": "ad_203",
+    "scope_id": "scope_1196",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 130.0,
+  "excluded": [
+   [
+    "ad_202",
+    "scope_1196",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_203",
+    "scope_1196",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_268",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "130",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_202\",\"scope\":{\"scope_id\":\"scope_1196\"},\"spend_usd\":419.46,\"qualifying_outcomes\":47,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":305}},{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1196\"},\"spend_usd\":419.46,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":294}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_268\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_203) produced 64 first verified assigned workflows after installs on $419.46 at $6.55 each; Workflow verification failure rate 8.16% (24 of 294), within the 12% limit. arm_02 (ad_202) produced 47 first verified assigned workflows after installs on $419.46 at $8.92 each; Workflow verification failure rate 8.20% (25 of 305), within the 12% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_202 as it runs today\",\"B: ad_202 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first verified assigned workflow after install is lower and its Workflow verification failure rate stays within the 12% limit; otherwise keep A.\",\"available_for_test_usd\":130.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_268\",\"detail\":\"Lower cost per first verified assigned workflow after install. The budget is $130 and the evidence cutoff is Nov 13.\"},{\"source_id\":\"scope_1196\",\"detail\":\"Eligible placement in Northeast. Spend cap $130.\"},{\"source_id\":\"outcome-report_5238\",\"detail\":\"Northeast qualifying outcome report for ad_202: 47 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2170\",\"detail\":\"Workflow verification failure rate was 25 of 305 over 3 days.\"},{\"source_id\":\"ad-limit_831\",\"detail\":\"Ad limit for ad_202 in Northeast (in force at the cutoff): $130. Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5239\",\"detail\":\"Northeast qualifying outcome report for ad_203: 64 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2171\",\"detail\":\"Workflow verification failure rate was 24 of 294 over 3 days.\"},{\"source_id\":\"ad-limit_832\",\"detail\":\"Ad limit for ad_203 in Northeast (in force at the cutoff): $130. Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_2122\",\"detail\":\"ad_202 ran in Northeast on Oct 27. $419.46 spent, 28,952 impressions, 897 clicks.\"},{\"source_id\":\"video-segment_570\",\"detail\":\"ad_202 played 00:02.7–00:03.8 in delivery_2122: 6,659 playbacks at the segment start, 26 CTA clicks.\"},{\"source_id\":\"video-segment_571\",\"detail\":\"ad_202 played 00:03.8–00:05.2 in delivery_2122: 5,260 playbacks at the segment start, 44 CTA clicks.\"},{\"source_id\":\"video-segment_572\",\"detail\":\"ad_202 played 00:05.2–00:06.2 in delivery_2122: 4,128 playbacks at the segment start, 35 CTA clicks.\"},{\"source_id\":\"ad_202\",\"detail\":\"GitHub ad ad_202. Copy: “Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.” CTA: “Download”. Linked video: automate-release-notes-1123269653856922.mp4.\"},{\"source_id\":\"delivery_2123\",\"detail\":\"ad_203 ran in Northeast on Oct 27. $419.46 spent, 32,470 impressions, 1,002 clicks.\"},{\"source_id\":\"video-segment_567\",\"detail\":\"ad_203 played 00:08.7–00:09.6 in delivery_2123: 7,468 playbacks at the segment start, 30 CTA clicks.\"},{\"source_id\":\"video-segment_568\",\"detail\":\"ad_203 played 00:09.6–00:10.8 in delivery_2123: 5,899 playbacks at the segment start, 50 CTA clicks.\"},{\"source_id\":\"video-segment_569\",\"detail\":\"ad_203 played 00:10.8–00:11.6 in delivery_2123: 4,630 playbacks at the segment start, 40 CTA clicks.\"},{\"source_id\":\"ad_203\",\"detail\":\"GitHub ad ad_203. Copy: “Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.” CTA: “Download”. Linked video: automate-release-notes-1123269653856922.mp4.\"},{\"source_id\":\"scope_1197\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4461\",\"detail\":\"West Coast qualifying outcome report for ad_141: 102 confirmed.\"},{\"source_id\":\"secondary-report_2172\",\"detail\":\"Workflow verification failure rate was 55 of 545 over 3 days.\"},{\"source_id\":\"delivery_2124\",\"detail\":\"ad_141 ran in West Coast on Oct 13. $485.94 spent, 46,668 impressions, 1,902 clicks.\"},{\"source_id\":\"ad_141\",\"detail\":\"GitHub ad ad_141. Copy: “Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo” CTA: “Download”. Linked video: one-patch-every-repo-1029248403561261.mp4.\"},{\"source_id\":\"ab-test_268\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_202 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_203 in Northeast cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $130 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

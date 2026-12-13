@@ -1,0 +1,92 @@
+{
+ "case_id": "case_193",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 21
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2078",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [
+   "ad_06",
+   "ad_07",
+   "ad_08",
+   "ad_09",
+   "ad_11",
+   "ad_145"
+  ],
+  "asks": {
+   "new_creative": true,
+   "comparison": true,
+   "test": true,
+   "benchmark": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_1164"
+    },
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_101",
+    "scope_1164",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_193",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"allocation_usd\":135.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":13,\"denominator\":299}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":432}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_102\",\"reference\":\"Current copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_102 with the current creative\",\"B: ad_102 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per fulfilled paid featured tiramisu drink order is lower and its Paid pickup cancellation rate stays within the 8% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_193\",\"detail\":\"Lower cost per fulfilled paid featured tiramisu drink order. The budget is $135 and the evidence cutoff is Jul 26.\"},{\"source_id\":\"scope_1164\",\"detail\":\"Eligible placement in Los Angeles. Spend cap $135.\"},{\"source_id\":\"outcome-report_4360\",\"detail\":\"Los Angeles qualifying outcome report for ad_102: 152 confirmed.\"},{\"source_id\":\"secondary-report_2128\",\"detail\":\"Paid pickup cancellation rate was 13 of 299 over 3 days.\"},{\"source_id\":\"outcome-report_4362\",\"detail\":\"Los Angeles qualifying outcome report for ad_101: 120 confirmed.\"},{\"source_id\":\"secondary-report_2129\",\"detail\":\"Paid pickup cancellation rate was 24 of 432 over 3 days.\"},{\"source_id\":\"delivery_2075\",\"detail\":\"ad_102 ran in Los Angeles on Jul 15. $596.32 spent, 34,952 impressions, 560 clicks.\"},{\"source_id\":\"ad_102\",\"detail\":\"CHAGEE ad ad_102. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-01.jpg.\"},{\"source_id\":\"delivery_2076\",\"detail\":\"ad_101 ran in Los Angeles on Jul 15. $596.32 spent, 48,939 impressions, 1,495 clicks.\"},{\"source_id\":\"ad_101\",\"detail\":\"CHAGEE ad ad_101. Copy: “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” CTA: “”. Linked image: tiramisu-teas-1-1714832280077078-02.jpg.\"},{\"source_id\":\"scope_1163\",\"detail\":\"Los Angeles is not an eligible placement for this request.\"},{\"source_id\":\"scope_1165\",\"detail\":\"Orange County is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4364\",\"detail\":\"Orange County qualifying outcome report for ad_101: 232 confirmed.\"},{\"source_id\":\"secondary-report_2130\",\"detail\":\"Paid pickup cancellation rate was 30 of 594 over 3 days.\"},{\"source_id\":\"delivery_2078\",\"detail\":\"ad_102 ran in Los Angeles on Jun 24. $563.20 spent, 44,880 impressions, 1,408 clicks.\"},{\"source_id\":\"delivery_2077\",\"detail\":\"ad_101 ran in Orange County on Jun 17. $702.32 spent, 53,654 impressions, 1,248 clicks.\"}]",
+  "rationale": "Fund ad_102 in Los Angeles with $135: $3.92 per fulfilled paid featured tiramisu drink order, 4.35% paid pickup cancellation rate against the 8% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_101 in Los Angeles. delivery_2078 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ }
+}

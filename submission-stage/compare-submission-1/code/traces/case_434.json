@@ -1,0 +1,76 @@
+{
+ "case_id": "case_434",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 23
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_918"
+    },
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_63",
+    "scope_916",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_434",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_918\"},\"allocation_usd\":140.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_918\"},\"spend_usd\":1107.47,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":13,\"denominator\":494}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_916\"},\"spend_usd\":1107.47,\"qualifying_outcomes\":117,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":13,\"denominator\":546}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_434\",\"detail\":\"Lower cost per eligible attributed first app open. The budget is $140 and the evidence cutoff is Sep 18.\"},{\"source_id\":\"scope_916\",\"detail\":\"Eligible placement in designated area A. Spend cap $140.\"},{\"source_id\":\"outcome-report_3609\",\"detail\":\"designated area A qualifying outcome report for ad_63: 117 confirmed.\"},{\"source_id\":\"secondary-report_1786\",\"detail\":\"Install eligibility rejection rate was 13 of 546 over 3 days.\"},{\"source_id\":\"scope_918\",\"detail\":\"Eligible placement in designated area B. Spend cap $140.\"},{\"source_id\":\"outcome-report_3613\",\"detail\":\"designated area B qualifying outcome report for ad_64: 195 confirmed.\"},{\"source_id\":\"secondary-report_1788\",\"detail\":\"Install eligibility rejection rate was 13 of 494 over 3 days.\"},{\"source_id\":\"delivery_1717\",\"detail\":\"ad_63 ran in designated area A on Sep 6. $1,107.47 spent, 80,556 impressions, 1,804 clicks.\"},{\"source_id\":\"ad_63\",\"detail\":\"DraftKings ad ad_63. Copy: “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.” CTA: “Install Now”. Linked image: battle-royale-app-1697032385453118.jpg.\"},{\"source_id\":\"delivery_1719\",\"detail\":\"ad_64 ran in designated area B on Sep 6. $1,107.47 spent, 65,972 impressions, 1,770 clicks.\"},{\"source_id\":\"ad_64\",\"detail\":\"DraftKings ad ad_64. Copy: “New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.” CTA: “Install Now”. Linked image: football-season-app-1321092556798997.jpg.\"},{\"source_id\":\"scope_915\",\"detail\":\"designated area A is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3607\",\"detail\":\"designated area A qualifying outcome report for ad_63: 221 confirmed.\"},{\"source_id\":\"secondary-report_1785\",\"detail\":\"Install eligibility rejection rate was 28 of 1,050 over 3 days.\"},{\"source_id\":\"scope_917\",\"detail\":\"designated area B is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3611\",\"detail\":\"designated area B qualifying outcome report for ad_64: 156 confirmed.\"},{\"source_id\":\"secondary-report_1787\",\"detail\":\"Install eligibility rejection rate was 25 of 815 over 3 days.\"},{\"source_id\":\"delivery_1716\",\"detail\":\"ad_63 ran in designated area A on Sep 6. $1,107.47 spent, 90,030 impressions, 3,812 clicks.\"},{\"source_id\":\"delivery_1718\",\"detail\":\"ad_64 ran in designated area B on Sep 6. $1,107.47 spent, 83,995 impressions, 2,965 clicks.\"}]",
+  "rationale": "Fund ad_64 in designated area B with $140: $5.68 per eligible attributed first app open, 2.63% install eligibility rejection rate against the 5% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_63 in designated area A."
+ }
+}

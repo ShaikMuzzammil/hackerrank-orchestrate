@@ -1,0 +1,85 @@
+{
+ "case_id": "case_575",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_1029"
+    },
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_1030"
+    },
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_budget_usd": 40.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_33",
+    "scope_1029",
+    "placement cap reached"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_575",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1029\"},\"allocation_usd\":75.0},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1030\"},\"allocation_usd\":35.0}]",
+  "unallocated_budget_usd": "40",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1029\"},\"spend_usd\":521.36,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":376}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1030\"},\"spend_usd\":553.92,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":108,\"denominator\":1392}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1029\"},\"spend_usd\":521.36,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":80,\"denominator\":1060}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_575\",\"detail\":\"Lower cost per retained eligible Stack Case order. The budget is $150 and the evidence cutoff is May 14.\"},{\"source_id\":\"scope_1029\",\"detail\":\"Eligible placement in Mumbai. Spend cap $75.\"},{\"source_id\":\"outcome-report_3946\",\"detail\":\"Mumbai qualifying outcome report for ad_34: 160 confirmed.\"},{\"source_id\":\"secondary-report_1946\",\"detail\":\"Eligible case return rate was 32 of 376 over 7 days.\"},{\"source_id\":\"ad-limit_450\",\"detail\":\"Ad limit for ad_34 in Mumbai (in force at the cutoff): $75. Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3948\",\"detail\":\"Mumbai qualifying outcome report for ad_33: 112 confirmed.\"},{\"source_id\":\"secondary-report_1947\",\"detail\":\"Eligible case return rate was 80 of 1,060 over 7 days.\"},{\"source_id\":\"ad-limit_451\",\"detail\":\"Ad limit for ad_33 in Mumbai (in force at the cutoff): $75. Placement approval for this variant and segment.\"},{\"source_id\":\"scope_1030\",\"detail\":\"Eligible placement in Delhi NCR. Spend cap $35.\"},{\"source_id\":\"outcome-report_3950\",\"detail\":\"Delhi NCR qualifying outcome report for ad_34: 88 confirmed.\"},{\"source_id\":\"secondary-report_1948\",\"detail\":\"Eligible case return rate was 108 of 1,392 over 7 days.\"},{\"source_id\":\"delivery_1877\",\"detail\":\"ad_34 ran in Mumbai on Nov 10. $521.36 spent, 98,755 impressions, 3,254 clicks.\"},{\"source_id\":\"ad_34\",\"detail\":\"DailyObjects ad ad_34. Copy: “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” CTA: “”. Linked image: stack-leatherette-fit-and-finish-2566306807184176-03.jpg.\"},{\"source_id\":\"delivery_1878\",\"detail\":\"ad_33 ran in Mumbai on Nov 10. $521.36 spent, 121,338 impressions, 4,096 clicks.\"},{\"source_id\":\"ad_33\",\"detail\":\"DailyObjects ad ad_33. Copy: “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” CTA: “”. Linked image: stack-leatherette-fit-and-finish-2566306807184176-08.jpg.\"},{\"source_id\":\"delivery_1879\",\"detail\":\"ad_34 ran in Delhi NCR on Nov 10. $553.92 spent, 152,272 impressions, 5,428 clicks.\"}]",
+  "rationale": "Fund ad_34 in Mumbai with $75: $3.26 per retained eligible Stack Case order, 8.51% eligible case return rate against the 10% limit. The amount is bounded by its signed ad limit and the placement spend cap. Fund ad_34 in Delhi NCR with $35: $6.29 per retained eligible Stack Case order, 7.76% eligible case return rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_33 in Mumbai. $40 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

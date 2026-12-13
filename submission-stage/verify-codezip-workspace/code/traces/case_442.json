@@ -1,0 +1,140 @@
+{
+ "case_id": "case_442",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 22
+  },
+  {
+   "step": "read",
+   "family": "fixed_options",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "fixed_options",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [
+   {
+    "name": "Seattle video",
+    "cost": 60.0,
+    "parts": [
+     {
+      "ad_id": "ad_13",
+      "region": "Seattle",
+      "scope_id": "scope_293",
+      "spend": 60.0,
+      "outcomes": 12,
+      "installs": 20,
+      "uninstalls": 3
+     }
+    ]
+   },
+   {
+    "name": "Boston text",
+    "cost": 60.0,
+    "parts": [
+     {
+      "ad_id": "ad_12",
+      "region": "Boston",
+      "scope_id": "scope_294",
+      "spend": 60.0,
+      "outcomes": 8,
+      "installs": 20,
+      "uninstalls": 1
+     }
+    ]
+   },
+   {
+    "name": "Two-market bundle",
+    "cost": 100.0,
+    "parts": [
+     {
+      "ad_id": "ad_13",
+      "region": "Seattle",
+      "scope_id": "scope_293",
+      "spend": 42.0,
+      "outcomes": 10,
+      "installs": 12,
+      "uninstalls": 1
+     },
+     {
+      "ad_id": "ad_12",
+      "region": "Boston",
+      "scope_id": "scope_294",
+      "spend": 58.0,
+      "outcomes": 7,
+      "installs": 18,
+      "uninstalls": 1
+     }
+    ]
+   }
+  ],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": 12.0,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_293"
+    },
+    "allocation_usd": 42.0
+   },
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_294"
+    },
+    "allocation_usd": 58.0
+   }
+  ],
+  "unallocated_budget_usd": 20.0,
+  "excluded": [],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_442",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"allocation_usd\":42.0},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"allocation_usd\":58.0}]",
+  "unallocated_budget_usd": "20",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"spend_usd\":105.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":10,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"projected\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":2,\"denominator\":30},\"reservation_usd\":42.0,\"projected_outcomes\":10},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"spend_usd\":105.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":7,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"projected\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":2,\"denominator\":30},\"reservation_usd\":58.0,\"projected_outcomes\":7}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_442\",\"detail\":\"Maximize confirmed results for first fulfilled attributed app order. The budget is $120 and the evidence cutoff is Jun 2.\"},{\"source_id\":\"scope_293\",\"detail\":\"Eligible placement in Seattle. Spend cap $80.\"},{\"source_id\":\"outcome-report_1517\",\"detail\":\"Seattle qualifying outcome report for ad_13: 23 confirmed.\"},{\"source_id\":\"secondary-report_828\",\"detail\":\"Seven day uninstall rate was 4 of 50 over 7 days.\"},{\"source_id\":\"ad-limit_19\",\"detail\":\"Ad limit for ad_13 in Seattle (in force at the cutoff): $62. Signed placement clearance for the current rollout.\"},{\"source_id\":\"outcome-report_1521\",\"detail\":\"Seattle qualifying outcome report for ad_12: 30 confirmed.\"},{\"source_id\":\"secondary-report_830\",\"detail\":\"Seven day uninstall rate was 7 of 58 over 7 days.\"},{\"source_id\":\"scope_294\",\"detail\":\"Eligible placement in Boston. Spend cap $64.\"},{\"source_id\":\"outcome-report_1519\",\"detail\":\"Boston qualifying outcome report for ad_12: 18 confirmed.\"},{\"source_id\":\"secondary-report_829\",\"detail\":\"Seven day uninstall rate was 4 of 48 over 7 days.\"},{\"source_id\":\"delivery_759\",\"detail\":\"ad_13 ran in Seattle on May 22. $105 spent, 5,795 impressions, 182 clicks.\"},{\"source_id\":\"video-segment_447\",\"detail\":\"ad_13 played 00:00–00:03 in delivery_759: 651 playbacks at the segment start, 10 CTA clicks.\"},{\"source_id\":\"video-segment_448\",\"detail\":\"ad_13 played 00:03–00:04 in delivery_759: 377 playbacks at the segment start, 20 CTA clicks.\"},{\"source_id\":\"ad_13\",\"detail\":\"Starbucks ad ad_13. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked video: scheduled-pickup-1094349916323568.mp4.\"},{\"source_id\":\"delivery_761\",\"detail\":\"ad_12 ran in Seattle on May 22. $105 spent, 6,615 impressions, 260 clicks.\"},{\"source_id\":\"ad_12\",\"detail\":\"Starbucks ad ad_12. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked image: .\"},{\"source_id\":\"delivery_760\",\"detail\":\"ad_12 ran in Boston on May 22. $105 spent, 6,205 impressions, 221 clicks.\"}]",
+  "rationale": "Book Two-market bundle for $100: together they project 17 first fulfilled attributed app orders. The combined projected seven day uninstall rate is 6.67% (2 of 30), which is within the 10% limit. That is inside the 12% cap in every funded market: Seattle at 8.33% (1 of 12), Boston at 5.56% (1 of 18). Seattle video is not booked because it overlaps the booked Two-market bundle and its combined projected seven day uninstall rate would be 15.00% (3 of 20), outside the 10% limit. Boston text is not booked because it overlaps the booked Two-market bundle. $20 stays unallocated because the remaining booking options overlap the booked one or break a rule in the request, and an option cannot be bought in part. Booking Two-market bundle costs $100 and projects 17 first fulfilled attributed app orders; together their projected seven day uninstall rate is 6.67% (2 of 30). Projected by market: Seattle at 8.33% (1 of 12), Boston at 5.56% (1 of 18), each inside the 12% cap."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

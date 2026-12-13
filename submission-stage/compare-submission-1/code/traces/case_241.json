@@ -1,0 +1,111 @@
+{
+ "case_id": "case_241",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 27
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_211": null,
+    "ad_210": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_211",
+    "scope_id": "scope_1186",
+    "requirement": "Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. Check the media as served. A preview master is available for production reference."
+   },
+   {
+    "ad_id": "ad_210",
+    "scope_id": "scope_1186",
+    "requirement": "Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. Check the media as served. A preview master is available for production reference."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_211": {
+    "ad_id": "ad_211",
+    "scope_id": "scope_1186",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_210": {
+    "ad_id": "ad_210",
+    "scope_id": "scope_1186",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 140.0,
+  "excluded": [
+   [
+    "ad_211",
+    "scope_1186",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_210",
+    "scope_1186",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_241",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "140",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":360}},{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":17,\"denominator\":289}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_241\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the handoff confirms a different advertised PDF edition and destination\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_211) produced 68 unique confirmed intended guide downloads on $558.46 at $8.21 each; Failed guide delivery rate 5.56% (20 of 360), within the 8% limit. arm_02 (ad_210) produced 92 unique confirmed intended guide downloads on $558.46 at $6.07 each; Failed guide delivery rate 5.88% (17 of 289), within the 8% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_211 as it runs today\",\"B: ad_211 with a revised audience-message rollout-ready creative\"],\"varied\":[\"audience-message rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per unique confirmed intended guide download is lower and its Failed guide delivery rate stays within the 8% limit; otherwise keep A.\",\"available_for_test_usd\":140.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_241\",\"detail\":\"Lower cost per unique confirmed intended guide download. The budget is $140 and the evidence cutoff is Feb 20.\"},{\"source_id\":\"scope_1186\",\"detail\":\"Eligible placement in United States. Spend cap $140.\"},{\"source_id\":\"outcome-report_5254\",\"detail\":\"United States qualifying outcome report for ad_211: 68 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2155\",\"detail\":\"Failed guide delivery rate was 20 of 360 over 3 days.\"},{\"source_id\":\"ad-limit_879\",\"detail\":\"Ad limit for ad_211 in United States (in force at the cutoff): $140. Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5255\",\"detail\":\"United States qualifying outcome report for ad_210: 92 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2156\",\"detail\":\"Failed guide delivery rate was 17 of 289 over 3 days.\"},{\"source_id\":\"ad-limit_880\",\"detail\":\"Ad limit for ad_210 in United States (in force at the cutoff): $140. Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"delivery_2107\",\"detail\":\"ad_211 ran in United States on Nov 21. $558.46 spent, 31,402 impressions, 821 clicks.\"},{\"source_id\":\"ad_211\",\"detail\":\"Postman ad ad_211. Copy: “Download the assigned Postman guide to managing API sprawl.” CTA: “Download”. Linked image: api-platform-guide-908447204974668.jpg.\"},{\"source_id\":\"delivery_2108\",\"detail\":\"ad_210 ran in United States on Nov 21. $558.46 spent, 25,901 impressions, 638 clicks.\"},{\"source_id\":\"ad_210\",\"detail\":\"Postman ad ad_210. Copy: “Download the assigned Postman guide to managing API sprawl.” CTA: “Download”. Linked image: api-platform-finserv-guide-4126846444292440.jpg.\"},{\"source_id\":\"scope_1187\",\"detail\":\"Canada is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4431\",\"detail\":\"Canada qualifying outcome report for ad_26: 175 confirmed.\"},{\"source_id\":\"secondary-report_2157\",\"detail\":\"Failed guide delivery rate was 56 of 931 over 3 days.\"},{\"source_id\":\"delivery_2109\",\"detail\":\"ad_26 ran in Canada on Nov 17. $602.98 spent, 43,124 impressions, 1,947 clicks.\"},{\"source_id\":\"ad_26\",\"detail\":\"Postman ad ad_26. Copy: “Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.” CTA: “Download”. Linked image: api-platform-finserv-guide-4126846444292440.jpg.\"},{\"source_id\":\"ab-test_241\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_211 in United States cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_210 in United States cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $140 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

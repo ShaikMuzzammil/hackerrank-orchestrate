@@ -1,0 +1,78 @@
+{
+ "case_id": "case_380",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_521"
+    },
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_23",
+    "scope_521",
+    "secondary metric misses the limit"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_380",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"allocation_usd\":135.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":88.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":85.0,\"meets_limit\":true,\"numerator\":106,\"denominator\":120}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":81.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":85.0,\"meets_limit\":false,\"numerator\":98,\"denominator\":120}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_380\",\"detail\":\"Lower cost per confirmed eligible gift claim. The budget is $135 and the evidence cutoff is Dec 11.\"},{\"source_id\":\"scope_521\",\"detail\":\"Eligible placement in Greater London. Spend cap $135.\"},{\"source_id\":\"outcome-report_2306\",\"detail\":\"Greater London qualifying outcome report for ad_21: 56 confirmed. Signed review replacing the cumulative snapshot. Exclusions include duplicate claim ID or a claim submitted after the local cutoff.\"},{\"source_id\":\"secondary-report_2513\",\"detail\":\"Approved poster share of qr entries was 106 of 120 over 7 days.\"},{\"source_id\":\"outcome-report_2305\",\"detail\":\"Greater London qualifying outcome report for ad_23: 84 confirmed.\"},{\"source_id\":\"secondary-report_2514\",\"detail\":\"Approved poster share of qr entries was 98 of 120 over 7 days.\"},{\"source_id\":\"delivery_1107\",\"detail\":\"ad_21 ran in Greater London on Nov 25. $538.79 spent, 52,718 impressions, 1,710 clicks.\"},{\"source_id\":\"ad_21\",\"detail\":\"Cadbury ad ad_21. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-jeff-6s-1654608049659933.mp4.\"},{\"source_id\":\"delivery_1108\",\"detail\":\"ad_23 ran in Greater London on Nov 25. $538.79 spent, 63,383 impressions, 2,027 clicks.\"},{\"source_id\":\"ad_23\",\"detail\":\"Cadbury ad ad_23. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-shushing-santa-10s-4489686971290814.mp4.\"},{\"source_id\":\"scope_522\",\"detail\":\"Dublin is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2308\",\"detail\":\"Dublin qualifying outcome report for ad_21: 161 confirmed.\"},{\"source_id\":\"delivery_1109\",\"detail\":\"ad_21 ran in Dublin on Nov 25. $538.79 spent, 75,725 impressions, 2,179 clicks.\"}]",
+  "rationale": "Fund ad_21 in Greater London with $135: $9.62 per confirmed eligible gift claim, 88.33% approved poster share of qr entries against the 85% limit. The amount is bounded by the placement spend cap. Not funded: ad_23 in Greater London missed the 85% approved poster share of qr entries limit at 81.67%."
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "case_id": "case_133",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 22
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2031",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [],
+  "asks": {
+   "benchmark": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_1130"
+    },
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_55",
+    "scope_1130",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_133",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1130\"},\"allocation_usd\":130.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1130\"},\"spend_usd\":276.24,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.42,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":21,\"denominator\":114}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1130\"},\"spend_usd\":276.24,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":15.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":102}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_133\",\"detail\":\"Lower cost per attended qualified token spend demo. The budget is $130 and the evidence cutoff is Jan 17.\"},{\"source_id\":\"scope_1130\",\"detail\":\"Eligible placement in Northeast. Spend cap $130.\"},{\"source_id\":\"outcome-report_4261\",\"detail\":\"Northeast qualifying outcome report for ad_54: 60 confirmed.\"},{\"source_id\":\"secondary-report_2089\",\"detail\":\"Qualified demo no show rate was 21 of 114 over 3 days.\"},{\"source_id\":\"outcome-report_4263\",\"detail\":\"Northeast qualifying outcome report for ad_55: 48 confirmed.\"},{\"source_id\":\"secondary-report_2090\",\"detail\":\"Qualified demo no show rate was 16 of 102 over 3 days.\"},{\"source_id\":\"delivery_2028\",\"detail\":\"ad_54 ran in Northeast on Jan 6. $276.24 spent, 20,466 impressions, 246 clicks.\"},{\"source_id\":\"ad_54\",\"detail\":\"Ramp ad ad_54. Copy: “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.” CTA: “Learn More”. Linked image: ai-cost-ownership-2699190287187759.jpg.\"},{\"source_id\":\"delivery_2029\",\"detail\":\"ad_55 ran in Northeast on Jan 6. $276.24 spent, 22,527 impressions, 578 clicks.\"},{\"source_id\":\"ad_55\",\"detail\":\"Ramp ad ad_55. Copy: “Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.” CTA: “Request a demo”. Linked image: ai-spend-visibility-29895819873336825.jpg.\"},{\"source_id\":\"scope_1129\",\"detail\":\"Northeast is not an eligible placement for this request.\"},{\"source_id\":\"scope_1131\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4265\",\"detail\":\"West Coast qualifying outcome report for ad_55: 90 confirmed.\"},{\"source_id\":\"secondary-report_2091\",\"detail\":\"Qualified demo no show rate was 34 of 190 over 3 days.\"},{\"source_id\":\"delivery_2031\",\"detail\":\"ad_54 ran in Northeast on Dec 16. $260.88 spent, 20,856 impressions, 375 clicks.\"},{\"source_id\":\"delivery_2030\",\"detail\":\"ad_55 ran in West Coast on Dec 9. $325.35 spent, 19,166 impressions, 562 clicks.\"}]",
+  "rationale": "Fund ad_54 in Northeast with $130: $4.60 per attended qualified token spend demo, 18.42% qualified demo no show rate against the 20% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_55 in Northeast. delivery_2031 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

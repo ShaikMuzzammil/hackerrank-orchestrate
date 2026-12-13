@@ -1,0 +1,78 @@
+{
+ "case_id": "case_393",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "credit_claim": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_144",
+    "scope": {
+     "scope_id": "scope_129"
+    },
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_01",
+    "scope_129",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_393",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"allocation_usd\":120.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"spend_usd\":464.45,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":505}},{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_129\"},\"spend_usd\":464.45,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":420}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_393\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"an opening line added to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_01) produced 60 confirmed eligible kit requests on $464.45 at $7.74 each; Kit eligibility rejection rate 10.71% (45 of 420), within the 12% limit. arm_02 (ad_144) produced 130 confirmed eligible kit requests on $464.45 at $3.57 each; Kit eligibility rejection rate 10.89% (55 of 505), within the 12% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_393\",\"detail\":\"Lower cost per confirmed eligible kit request. The budget is $120 and the evidence cutoff is Jan 30.\"},{\"source_id\":\"scope_129\",\"detail\":\"Eligible placement in New York City. Spend cap $120.\"},{\"source_id\":\"outcome-report_1108\",\"detail\":\"New York City qualifying outcome report for ad_01: 60 confirmed.\"},{\"source_id\":\"secondary-report_615\",\"detail\":\"Kit eligibility rejection rate was 45 of 420 over 3 days.\"},{\"source_id\":\"outcome-report_1110\",\"detail\":\"New York City qualifying outcome report for ad_144: 130 confirmed.\"},{\"source_id\":\"secondary-report_616\",\"detail\":\"Kit eligibility rejection rate was 55 of 505 over 3 days.\"},{\"source_id\":\"delivery_526\",\"detail\":\"ad_01 ran in New York City on Dec 6. $464.45 spent, 27,504 impressions, 1,090 clicks.\"},{\"source_id\":\"ad_01\",\"detail\":\"IKEA ad ad_01. Copy: “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.” CTA: “Learn More”. Linked image: free-kit-family-context-1336231831609815.jpg.\"},{\"source_id\":\"delivery_527\",\"detail\":\"ad_144 ran in New York City on Dec 6. $464.45 spent, 27,504 impressions, 1,245 clicks.\"},{\"source_id\":\"ad_144\",\"detail\":\"IKEA ad ad_144. Copy: “Check your dresser model before requesting the free anchoring kit.\\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.” CTA: “See Details”. Linked image: free-kit-family-context-1336231831609815.jpg.\"},{\"source_id\":\"scope_130\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1112\",\"detail\":\"Chicago qualifying outcome report for ad_05: 155 confirmed.\"},{\"source_id\":\"secondary-report_617\",\"detail\":\"Kit eligibility rejection rate was 65 of 600 over 3 days.\"},{\"source_id\":\"delivery_528\",\"detail\":\"ad_05 ran in Chicago on Dec 6. $394.80 spent, 22,213 impressions, 1,613 clicks.\"},{\"source_id\":\"ad_05\",\"detail\":\"IKEA ad ad_05. Copy: “Anchoring furniture keeps homes safer Make your home safer Safer homes start here” CTA: “Learn More”. Linked image: wall-anchoring-general-959169843241535-preview-1881889356124209.jpg.\"},{\"source_id\":\"ab-test_393\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "Fund ad_144 in New York City with $120: $3.57 per confirmed eligible kit request, 10.89% kit eligibility rejection rate against the 12% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_01 in New York City. ab-test_393 varied only an opening line added to the existing ad copy and held the rest fixed, so the difference between its arms can be credited to that edit."
+ }
+}

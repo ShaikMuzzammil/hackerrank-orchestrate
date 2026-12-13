@@ -1,0 +1,86 @@
+{
+ "case_id": "case_52",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 26
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_191"
+    },
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_167",
+    "scope_191",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_52",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"allocation_usd\":150.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":327}},{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_191\"},\"spend_usd\":211.32,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":180}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_52\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy wording\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_71) produced 48 verified eligible in store purchases on $352.23 at $7.34 each; Invalid campaign code rate 9.17% (30 of 327), within the 10% limit. arm_02 (ad_167) produced 81 verified eligible in store purchases on $352.23 at $4.35 each; Invalid campaign code rate 8.41% (27 of 321), within the 10% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_52\",\"detail\":\"Lower cost per verified eligible in store purchase. The budget is $150 and the evidence cutoff is May 22.\"},{\"source_id\":\"scope_191\",\"detail\":\"Eligible placement in Nashik. Spend cap $150.\"},{\"source_id\":\"outcome-report_1298\",\"detail\":\"Nashik qualifying outcome report for ad_71: 48 confirmed.\"},{\"source_id\":\"secondary-report_714\",\"detail\":\"Invalid campaign code rate was 30 of 327 over 3 days.\"},{\"source_id\":\"ad-limit_703\",\"detail\":\"Ad limit for ad_71 in Nashik (in force at the cutoff): $150. For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.\"},{\"source_id\":\"outcome-report_1300\",\"detail\":\"Nashik qualifying outcome report for ad_167: 24 confirmed.\"},{\"source_id\":\"secondary-report_715\",\"detail\":\"Invalid campaign code rate was 15 of 180 over 3 days.\"},{\"source_id\":\"ad-limit_704\",\"detail\":\"Ad limit for ad_167 in Nashik (in force at the cutoff): $150. For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.\"},{\"source_id\":\"delivery_621\",\"detail\":\"ad_71 ran in Nashik on Mar 19. $352.23 spent, 60,183 impressions, 1,992 clicks.\"},{\"source_id\":\"ad_71\",\"detail\":\"Amul ad ad_71. Copy: “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” CTA: “Learn more”. Linked image: nashik-scooping-parlour-1931441694681199.jpg.\"},{\"source_id\":\"delivery_622\",\"detail\":\"ad_167 ran in Nashik on Mar 19. $211.32 spent, 36,109 impressions, 1,428 clicks.\"},{\"source_id\":\"ad_167\",\"detail\":\"Amul ad ad_167. Copy: “Visit the Panchvati parlour in Nashik for this campaign.\\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” CTA: “Learn more”. Linked image: nashik-scooping-parlour-1931441694681199.jpg.\"},{\"source_id\":\"scope_192\",\"detail\":\"Parbhani is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1304\",\"detail\":\"Parbhani qualifying outcome report for ad_72: 96 confirmed.\"},{\"source_id\":\"secondary-report_717\",\"detail\":\"Invalid campaign code rate was 33 of 372 over 3 days.\"},{\"source_id\":\"scope_193\",\"detail\":\"Nashik is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1302\",\"detail\":\"Nashik qualifying outcome report for ad_167: 57 confirmed.\"},{\"source_id\":\"secondary-report_716\",\"detail\":\"Invalid campaign code rate was 12 of 141 over 3 days.\"},{\"source_id\":\"delivery_624\",\"detail\":\"ad_72 ran in Parbhani on Mar 19. $299.37 spent, 51,550 impressions, 2,376 clicks.\"},{\"source_id\":\"ad_72\",\"detail\":\"Amul ad ad_72. Copy: “Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.” CTA: “Learn more”. Linked image: parbhani-parlour-1705825387657865.jpg.\"},{\"source_id\":\"delivery_623\",\"detail\":\"ad_167 ran in Nashik on Mar 19. $140.91 spent, 24,074 impressions, 1,178 clicks.\"},{\"source_id\":\"ab-test_52\",\"detail\":\"Completed comparison with arms arm_01, arm_02, arm_02.\"}]",
+  "rationale": "Fund ad_71 in Nashik with $150: $7.34 per verified eligible in store purchase, 9.17% invalid campaign code rate against the 10% limit. The amount is bounded by its signed ad limit and the placement spend cap. Left unfunded because the money ran out: ad_167 in Nashik."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "case_id": "case_305",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 27
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_213": null,
+    "ad_212": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_213",
+    "scope_id": "scope_1229",
+    "requirement": "The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. Check the media as served. A preview master is available for production reference."
+   },
+   {
+    "ad_id": "ad_212",
+    "scope_id": "scope_1229",
+    "requirement": "The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. Check the media as served. A preview master is available for production reference."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_213": {
+    "ad_id": "ad_213",
+    "scope_id": "scope_1229",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_212": {
+    "ad_id": "ad_212",
+    "scope_id": "scope_1229",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 120.0,
+  "excluded": [
+   [
+    "ad_213",
+    "scope_1229",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_212",
+    "scope_1229",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_305",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "120",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":476}},{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":357}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_305\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_213) produced 49 confirmed eligible kit requests on $689.43 at $14.07 each; Kit eligibility rejection rate 8.82% (42 of 476), within the 12% limit. arm_02 (ad_212) produced 36 confirmed eligible kit requests on $689.43 at $19.15 each; Kit eligibility rejection rate 9.80% (35 of 357), within the 12% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_213 as it runs today\",\"B: ad_213 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per confirmed eligible kit request is lower and its Kit eligibility rejection rate stays within the 12% limit; otherwise keep A.\",\"available_for_test_usd\":120.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_305\",\"detail\":\"Lower cost per confirmed eligible kit request. The budget is $120 and the evidence cutoff is Jan 29.\"},{\"source_id\":\"scope_1229\",\"detail\":\"Eligible placement in New York City. Spend cap $120.\"},{\"source_id\":\"outcome-report_5258\",\"detail\":\"New York City qualifying outcome report for ad_213: 49 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2206\",\"detail\":\"Kit eligibility rejection rate was 42 of 476 over 3 days.\"},{\"source_id\":\"ad-limit_891\",\"detail\":\"Ad limit for ad_213 in New York City (in force at the cutoff): $120. Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"outcome-report_5259\",\"detail\":\"New York City qualifying outcome report for ad_212: 36 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2207\",\"detail\":\"Kit eligibility rejection rate was 35 of 357 over 3 days.\"},{\"source_id\":\"ad-limit_892\",\"detail\":\"Ad limit for ad_212 in New York City (in force at the cutoff): $120. Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"delivery_2166\",\"detail\":\"ad_213 ran in New York City on Jan 2. $689.43 spent, 61,055 impressions, 1,192 clicks.\"},{\"source_id\":\"ad_213\",\"detail\":\"IKEA ad ad_213. Copy: “Check your dresser model before you request IKEA’s free wall-anchoring kit.” CTA: “Learn More”. Linked image: free-kit-family-context-1336231831609815.jpg.\"},{\"source_id\":\"delivery_2167\",\"detail\":\"ad_212 ran in New York City on Jan 2. $689.43 spent, 57,679 impressions, 1,258 clicks.\"},{\"source_id\":\"ad_212\",\"detail\":\"IKEA ad ad_212. Copy: “Check your dresser model before you request IKEA’s free wall-anchoring kit.” CTA: “Learn More”. Linked image: wall-anchoring-general-959169843241535-preview-1881889356124209.jpg.\"},{\"source_id\":\"scope_1230\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4554\",\"detail\":\"Chicago qualifying outcome report for ad_02: 161 confirmed.\"},{\"source_id\":\"secondary-report_2208\",\"detail\":\"Kit eligibility rejection rate was 70 of 693 over 3 days.\"},{\"source_id\":\"delivery_2168\",\"detail\":\"ad_02 ran in Chicago on Dec 31. $818.65 spent, 86,888 impressions, 2,593 clicks.\"},{\"source_id\":\"ad_02\",\"detail\":\"IKEA ad ad_02. Copy: “Get your free kit Safer homes start here” CTA: “Learn More”. Linked image: free-kit-family-context-1336231831609815.jpg.\"},{\"source_id\":\"ab-test_305\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_213 in New York City cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_212 in New York City cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $120 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

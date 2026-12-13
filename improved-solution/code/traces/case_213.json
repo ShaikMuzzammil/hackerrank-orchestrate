@@ -1,0 +1,84 @@
+{
+ "case_id": "case_213",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 6,
+   "catalog": 30
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope": {
+     "scope_id": "scope_774"
+    },
+    "allocation_usd": 135.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_61",
+    "scope_774",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_213",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_774\"},\"allocation_usd\":135.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_774\"},\"spend_usd\":209.01,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":309}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_774\"},\"spend_usd\":209.01,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":171}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_213\",\"detail\":\"Lower cost per first confirmed two channel cross post. The budget is $135 and the evidence cutoff is Apr 10.\"},{\"source_id\":\"scope_774\",\"detail\":\"Eligible placement in US Eastern. Spend cap $135.\"},{\"source_id\":\"outcome-report_3154\",\"detail\":\"US Eastern qualifying outcome report for ad_58: 57 confirmed.\"},{\"source_id\":\"secondary-report_1568\",\"detail\":\"Two channel publication failure rate was 30 of 309 over 3 days.\"},{\"source_id\":\"outcome-report_3156\",\"detail\":\"US Eastern qualifying outcome report for ad_61: 33 confirmed.\"},{\"source_id\":\"secondary-report_1569\",\"detail\":\"Two channel publication failure rate was 18 of 171 over 3 days.\"},{\"source_id\":\"delivery_1499\",\"detail\":\"ad_58 ran in US Eastern on Mar 27. $209.01 spent, 21,020 impressions, 756 clicks.\"},{\"source_id\":\"ad_58\",\"detail\":\"Fanout ad ad_58. Copy: “Schedule a test post\\nOpen on the calendar” CTA: “Schedule a test post”. Linked image: .\"},{\"source_id\":\"delivery_1500\",\"detail\":\"ad_61 ran in US Eastern on Mar 27. $209.01 spent, 22,171 impressions, 816 clicks.\"},{\"source_id\":\"ad_61\",\"detail\":\"Fanout ad ad_61. Copy: “Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist” CTA: “Schedule a test post”. Linked image: .\"},{\"source_id\":\"scope_775\",\"detail\":\"US Eastern is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3158\",\"detail\":\"US Eastern qualifying outcome report for ad_58: 30 confirmed.\"},{\"source_id\":\"secondary-report_1570\",\"detail\":\"Two channel publication failure rate was 18 of 192 over 3 days.\"},{\"source_id\":\"outcome-report_3160\",\"detail\":\"US Eastern qualifying outcome report for ad_61: 69 confirmed.\"},{\"source_id\":\"secondary-report_1571\",\"detail\":\"Two channel publication failure rate was 24 of 243 over 3 days.\"},{\"source_id\":\"scope_776\",\"detail\":\"US Pacific is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3162\",\"detail\":\"US Pacific qualifying outcome report for ad_58: 66 confirmed.\"},{\"source_id\":\"secondary-report_1572\",\"detail\":\"Two channel publication failure rate was 30 of 336 over 3 days.\"},{\"source_id\":\"outcome-report_3164\",\"detail\":\"US Pacific qualifying outcome report for ad_61: 93 confirmed.\"},{\"source_id\":\"secondary-report_1573\",\"detail\":\"Two channel publication failure rate was 45 of 474 over 3 days.\"},{\"source_id\":\"delivery_1501\",\"detail\":\"ad_58 ran in US Eastern on Mar 27. $209.01 spent, 25,938 impressions, 882 clicks.\"},{\"source_id\":\"delivery_1502\",\"detail\":\"ad_61 ran in US Eastern on Mar 27. $209.01 spent, 17,231 impressions, 777 clicks.\"},{\"source_id\":\"delivery_1503\",\"detail\":\"ad_58 ran in US Pacific on Mar 27. $557.37 spent, 45,029 impressions, 1,261 clicks.\"},{\"source_id\":\"delivery_1504\",\"detail\":\"ad_61 ran in US Pacific on Mar 27. $394.80 spent, 30,601 impressions, 1,540 clicks.\"}]",
+  "rationale": "Fund ad_58 in US Eastern with $135: $3.67 per first confirmed two channel cross post, 9.71% two channel publication failure rate against the 12% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_61 in US Eastern."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

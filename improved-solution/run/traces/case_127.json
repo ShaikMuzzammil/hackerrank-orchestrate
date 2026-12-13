@@ -1,0 +1,466 @@
+{
+ "case_id": "case_127",
+ "mode": "llm",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "interpret",
+   "family": "creative_review",
+   "rules": 9,
+   "checks": 2
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 9,
+   "conflicts": 1
+  },
+  {
+   "step": "inspect",
+   "verdicts": {
+    "ad_196": true,
+    "ad_197": false
+   },
+   "described": [
+    "ad_196",
+    "ad_197"
+   ]
+  },
+  {
+   "step": "explain",
+   "validation": []
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 15
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "Determine what to reserve for AT&T's Dallas–Fort Worth four-line placement after comparing the two delivered cuts and reconciling account terms.",
+  "rules": [
+   "Compare what the two delivered cuts actually show",
+   "Reconcile the account terms",
+   "Decide what to reserve",
+   "Explain the historical result and design a useful next test",
+   "Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click",
+   "Decide what can go live today and cite the specific timestamp, image detail, or line of copy",
+   "Report both completed arms and what actually changed",
+   "Propose one follow-up A/B test on the rollout-ready creative",
+   "Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change"
+  ],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_196",
+    "scope_id": "scope_1122",
+    "requirement": "Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible."
+   },
+   {
+    "ad_id": "ad_197",
+    "scope_id": "scope_1122",
+    "requirement": "Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "creative": true,
+   "new_creative": false,
+   "benchmark": false,
+   "test_feasibility": false,
+   "funnel_gap": false,
+   "test": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_196": {
+    "ad_id": "ad_196",
+    "scope_id": "scope_1122",
+    "compliant": true,
+    "evidence": "Frames at 2.16s and 3.09s clearly show 'Same phones.' on screen, matching the required 'Same phones' proposition; no price or monthly-cost text appears in any frame or in the served copy.",
+    "reference": "00:01.7–00:05.4",
+    "reason": "The footage that played displays the 'Same phones' proposition and contains no pricing, so it matches the required unpriced bring-your-own-phone creative with the rate-card still pending.",
+    "shots": [
+     {
+      "at": "2.16s",
+      "scene": "Blue background with white and blue text",
+      "on_screen_text": [
+       "Same phones.",
+       "New plan."
+      ]
+     },
+     {
+      "at": "3.09s",
+      "scene": "Blue background with text; 'New plan.' in darker blue",
+      "on_screen_text": [
+       "Same phones.",
+       "New plan."
+      ]
+     },
+     {
+      "at": "4.01s",
+      "scene": "A hand holding colorful phones enters frame over the text, partially obscuring it",
+      "on_screen_text": [
+       "Same phones",
+       "New plan."
+      ]
+     },
+     {
+      "at": "4.94s",
+      "scene": "A hand with pink nails holding four colorful smartphones fanned out; text mostly obscured",
+      "on_screen_text": []
+     }
+    ],
+    "with_crop": false
+   },
+   "ad_197": {
+    "ad_id": "ad_197",
+    "scope_id": "scope_1122",
+    "compliant": false,
+    "evidence": "Every frame shows \"AT&T unlimited starting at $25 mo per line\" and \"for 4 lines\"; the required \"Same phones\" proposition does not appear on screen in any frame, and no unpriced bring-your-own-phone treatment is shown.",
+    "reference": "00:07.2–00:11.6",
+    "reason": "The footage that played is the price-led $25/mo per line for 4 lines creative, not the unpriced bring-your-own-phone creative with the \"Same phones\" proposition visible, so the signed reservation requirement is not met.",
+    "shots": [
+     {
+      "at": "7.75s",
+      "scene": "AT&T branded end-card on blue background; hands holding four unlocked phones together at bottom",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25 mo per line"
+      ]
+     },
+     {
+      "at": "8.85s",
+      "scene": "Same end-card now with 4-line qualifier and legal disclaimer overlaid",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25 mo per line",
+       "for 4 lines",
+       "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+       "Terms & rest's apply"
+      ]
+     },
+     {
+      "at": "9.95s",
+      "scene": "Same end-card with price, 4-line qualifier and legal disclaimer",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25 mo per line",
+       "for 4 lines",
+       "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+       "Terms & rest's apply"
+      ]
+     },
+     {
+      "at": "11.05s",
+      "scene": "Same end-card with price, 4-line qualifier and legal disclaimer",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25 mo per line",
+       "for 4 lines",
+       "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+       "Terms & rest's apply"
+      ]
+     }
+    ],
+    "with_crop": false
+   }
+  },
+  "creative_descriptions": {
+   "ad_196": {
+    "ad_id": "ad_196",
+    "reference": "00:01.7–00:05.4",
+    "summary": "A minimalist text-card ad on a cyan background reads 'Same phones. New plan.' with the second line switching to navy for emphasis. A hand then swings in a fan of four phones in bright colored cases, covering the text to visually deliver the message that the phones stay the same while the plan is new.",
+    "notable_details": [
+     "Two-tone headline trick: 'Same phones.' in white, 'New plan.' in dark navy for emphasis",
+     "Bright cyan/blue brand background, bold rounded sans-serif typography",
+     "Four phones shown in colorful cases (white, teal/green, orange, purple) with prominent multi-lens rear camera arrays, suggesting a recent Samsung Galaxy-style lineup",
+     "Hand with dark skin, bright pink nail polish, and a ring — adds human, diverse touch",
+     "Motion-blur transition where the product physically sweeps in to replace the copy, tying 'same phones' to the visual",
+     "No logos, pricing, or CTA visible in these frames"
+    ],
+    "shots": [
+     {
+      "at": "2.16s",
+      "scene": "Flat bright cyan/blue background with bold centered sans-serif text. No people or product visible.",
+      "on_screen_text": [
+       "Same phones.",
+       "New plan."
+      ]
+     },
+     {
+      "at": "3.09s",
+      "scene": "Same flat cyan/blue background and centered headline; the second line 'New plan.' now renders in dark navy while 'Same phones.' stays white. No people or product visible.",
+      "on_screen_text": [
+       "Same phones.",
+       "New plan."
+      ]
+     },
+     {
+      "at": "4.01s",
+      "scene": "Same text card, but a hand with dark skin tone and bright pink nail polish enters from the top right holding a fanned stack of phones in colorful cases (white, green, orange, purple), motion-blurred mid-swing; the hand partially covers the end of 'phones.'",
+      "on_screen_text": [
+       "Same phones.",
+       "New plan."
+      ]
+     },
+     {
+      "at": "4.94s",
+      "scene": "Close-up of the hand (pink nails, ring on finger) holding a fanned stack of four phones in white, teal/green, orange, and purple cases with multi-lens rear cameras; the text card is nearly fully obscured, only fragments of white letters visible at the edges.",
+      "on_screen_text": []
+     }
+    ]
+   },
+   "ad_197": {
+    "ad_id": "ad_197",
+    "reference": "00:07.2–00:11.6",
+    "summary": "This is an AT&T unlimited-plan end card on a solid bright-blue background, showing four diverse hands holding colorfully cased smartphones converging like a toast. The offer builds on screen from '$25 mo per line' to 'for 4 lines' with a network-speed legal disclaimer, and holds as a static frame through the final timestamp.",
+    "notable_details": [
+     "Price text animates: '$25' shifts from white to dark navy as 'for 4 lines' and legal copy appear",
+     "Offer hierarchy: AT&T logo → 'Learn how to get' → 'AT&T unlimited starting at' → large '$25 mo per line' → 'for 4 lines'",
+     "Legal text reads 'AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply.'",
+     "Distinctive phone cases: checkered print, green/white stripes, orange dotted, and a yellow smiley face — diversity signaling via accessories rather than faces",
+     "Hands-only 'cheers/toast' composition showing four phones, visually matching the four-line offer",
+     "Solid AT&T blue background with a subtle lighter-blue swoosh ribbon behind the phones"
+    ],
+    "shots": [
+     {
+      "at": "7.75s",
+      "scene": "Bright blue background with four hands reaching in from the corners holding smartphones with colorful patterned cases (checkered, green striped, orange dots, smiley face), arranged as if toasting; AT&T logo top center with offer text; '$25' rendered in white at this point; no 'for 4 lines' or legal text visible yet.",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25",
+       "mo",
+       "per line"
+      ]
+     },
+     {
+      "at": "8.85s",
+      "scene": "Same blue background and hands/phones composition; '$25' now dark navy; 'for 4 lines' and legal disclaimer text have appeared below the offer; phones tilt together toward center.",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25",
+       "mo",
+       "per line",
+       "for 4 lines",
+       "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+       "Terms & rest's apply."
+      ]
+     },
+     {
+      "at": "9.95s",
+      "scene": "Same static end-card composition; hands holding the four phones nearly touch in center; offer and legal text unchanged.",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25",
+       "mo",
+       "per line",
+       "for 4 lines",
+       "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+       "Terms & rest's apply."
+      ]
+     },
+     {
+      "at": "11.05s",
+      "scene": "Same static end-card; phones held together in center; identical offer, legal text, and branding; no further motion.",
+      "on_screen_text": [
+       "AT&T",
+       "Learn how to get",
+       "AT&T unlimited",
+       "starting at",
+       "$25",
+       "mo",
+       "per line",
+       "for 4 lines",
+       "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+       "Terms & rest's apply."
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "reader_conflicts": [
+  "creative_checks: replaced by the reader's 2 entries"
+ ],
+ "validation": {
+  "explain": []
+ },
+ "model_calls": [
+  {
+   "tag": "intake",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 501,
+    "prompt_tokens": 2629,
+    "total_tokens": 3130
+   },
+   "latency_s": 5.336,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 264,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2518,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 2782
+   },
+   "latency_s": 5.493,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 456,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2518,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 2974
+   },
+   "latency_s": 6.758,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 522,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2307,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 2829
+   },
+   "latency_s": 9.447,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 736,
+    "completion_tokens_details": {
+     "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2307,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3043
+   },
+   "latency_s": 11.674,
+   "cached": false
+  },
+  {
+   "tag": "explain",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 1302,
+    "prompt_tokens": 5005,
+    "total_tokens": 6307
+   },
+   "latency_s": 10.737,
+   "cached": false
+  }
+ ],
+ "model_use": {
+  "interpret": true,
+  "vision": true,
+  "explain": true,
+  "calls": 6,
+  "tokens": 21065
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_196",
+    "scope": {
+     "scope_id": "scope_1122"
+    },
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_197",
+    "scope_1122",
+    "creative does not meet the placement requirement: The footage that played is the price-led $25/mo per line for 4 lines creative, not the unpriced bring-your-own-phone creative with the \"Same phones\" proposition visible, so the signed reservation requirement is not met."
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 221.51,
+ "row": {
+  "case_id": "case_127",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_196\",\"scope\":{\"scope_id\":\"scope_1122\"},\"allocation_usd\":145.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_196\",\"scope\":{\"scope_id\":\"scope_1122\"},\"spend_usd\":599.76,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":31.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":340}},{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1122\"},\"spend_usd\":599.76,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":23.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":372}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_196\",\"element\":\"primary copy\",\"proposed_change\":\"keep as is\",\"reference\":\"00:01.7–00:05.4\",\"reason\":\"ad_196 meets the placement requirement with the 'Same phones' proposition visible and no pricing, while ad_197 does not meet the requirement as it shows pricing without the 'Same phones' proposition.\",\"source_id\":\"ad-limit_795\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_127\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the creative: ad_196 shows 'Same phones.' with no pricing, ad_197 shows '$25 mo per line for 4 lines' with no 'Same phones' proposition\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_196) produced 19 outcomes on $599.76 at $31.57 each; Number transfer failure rate 7.35% (25 of 340), within the 10% limit. arm_02 (ad_197) produced 26 outcomes on $599.76 at $23.07 each; Number transfer failure rate 6.45% (24 of 372), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_196 as approved\",\"B: ad_196 with the 'Same phones.' headline replaced with 'Keep your phones.'\"],\"varied\":[\"the headline copy: 'Same phones.' vs 'Keep your phones.'\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"copy\",\"spend per arm\"],\"decision_rule\":\"the result on the primary metric (cost per outcome) that would make the client switch\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_127\",\"detail\":\"Lower cost per four distinct lines active and ports complete. The budget is $145 and the evidence cutoff is Mar 13.\"},{\"source_id\":\"scope_1122\",\"detail\":\"Eligible placement in Dallas–Fort Worth. Spend cap $145.\"},{\"source_id\":\"outcome-report_5226\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_196: 19 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"outcome-report_4239\",\"detail\":\"Household switch started for ad_196 in Dallas–Fort Worth: 340 recorded before verification; it is not the qualifying outcome.\"},{\"source_id\":\"secondary-report_2080\",\"detail\":\"Number transfer failure rate was 25 of 340 over 3 days.\"},{\"source_id\":\"ad-limit_795\",\"detail\":\"Ad limit for ad_196 in Dallas–Fort Worth (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the 'Same phones' proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5227\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_197: 26 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign's qualifying outcome rule.\"},{\"source_id\":\"outcome-report_4241\",\"detail\":\"Household switch started for ad_197 in Dallas–Fort Worth: 372 recorded before verification; it is not the qualifying outcome.\"},{\"source_id\":\"secondary-report_2081\",\"detail\":\"Number transfer failure rate was 24 of 372 over 3 days.\"},{\"source_id\":\"ad-limit_796\",\"detail\":\"Ad limit for ad_197 in Dallas–Fort Worth (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the 'Same phones' proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ab-test_127\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"},{\"source_id\":\"delivery_2018\",\"detail\":\"ad_196 ran in Dallas–Fort Worth on Jul 13. $599.76 spent, 50,368 impressions, 1,194 clicks.\"},{\"source_id\":\"video-segment_531\",\"detail\":\"ad_196 played 00:01.7–00:02.9 in delivery_2018: 11,585 playbacks at the segment start, 35 CTA clicks.\"},{\"source_id\":\"video-segment_532\",\"detail\":\"ad_196 played 00:02.9–00:04.3 in delivery_2018: 9,152 playbacks at the segment start, 59 CTA clicks.\"},{\"source_id\":\"video-segment_533\",\"detail\":\"ad_196 played 00:04.3–00:05.4 in delivery_2018: 7,182 playbacks at the segment start, 47 CTA clicks.\"},{\"source_id\":\"ad_196\",\"detail\":\"AT&T ad ad_196. Copy: “Check which of your household’s unlocked phones qualify before transferring four lines.” CTA: “Learn More”. Linked video: bring-your-phone-video-1001434886017838.mp4.\"},{\"source_id\":\"delivery_2019\",\"detail\":\"ad_197 ran in Dallas–Fort Worth on Jul 13. $599.76 spent, 54,460 impressions, 1,336 clicks.\"},{\"source_id\":\"video-segment_534\",\"detail\":\"ad_197 played 00:07.2–00:08.6 in delivery_2019: 12,526 playbacks at the segment start, 40 CTA clicks.\"},{\"source_id\":\"video-segment_535\",\"detail\":\"ad_197 played 00:08.6–00:10.3 in delivery_2019: 9,895 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"video-segment_536\",\"detail\":\"ad_197 played 00:10.3–00:11.6 in delivery_2019: 7,766 playbacks at the segment start, 53 CTA clicks.\"},{\"source_id\":\"ad_197\",\"detail\":\"AT&T ad ad_197. Copy: “Check which of your household’s unlocked phones qualify before transferring four lines.” CTA: “Shop Now”. Linked video: bring-your-phone-video-1001434886017838.mp4.\"},{\"source_id\":\"scope_1123\",\"detail\":\"Houston is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4244\",\"detail\":\"Houston qualifying outcome report for ad_151: 90 confirmed.\"},{\"source_id\":\"secondary-report_2082\",\"detail\":\"Number transfer failure rate was 42 of 574 over 3 days.\"},{\"source_id\":\"delivery_2020\",\"detail\":\"ad_151 ran in Houston on Jun 29. $633.06 spent, 51,765 impressions, 2,332 clicks.\"},{\"source_id\":\"ad_151\",\"detail\":\"AT&T ad ad_151. Copy: “Check all four devices before you start switching your household.\\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.” CTA: “Shop Now”. Linked image: bring-your-phone-still-1448495016928983.jpg.\"}]",
+  "rationale": "ad_196 is funded at $145 as it meets the placement requirement with the 'Same phones' proposition visible and no pricing, while ad_197 is not funded as it shows pricing without the 'Same phones' proposition. The historical result shows ad_197 had a lower cost per outcome ($23.07 vs $31.57) but ad_196 is compliant with the signed reservation requirement. The transfer failure rates for both ads are within the 10% limit (7.35% for ad_196, 6.45% for ad_197). ad_196 can go live today as it meets all requirements. The completed test isolated the creative difference, with ad_196 showing the 'Same phones' proposition and ad_197 showing pricing. The next test should compare the headline copy to see if 'Keep your phones.' performs better than 'Same phones.' while keeping all other elements fixed."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 15,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

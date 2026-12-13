@@ -1,0 +1,119 @@
+{
+ "case_id": "case_426",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "test_feasibility",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "test_feasibility",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": {
+   "media_per_arm_usd": 23.0,
+   "setup_fee_usd": 0.0,
+   "required_per_arm": 19,
+   "available_per_arm": 24,
+   "assigned_per_arm_per_day": 21,
+   "start_date": "2026-12-11",
+   "review_days": 2,
+   "ad_id": "ad_21",
+   "region": "Greater London",
+   "result_deadline": "2026-12-13"
+  },
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "test_feasibility": true
+  },
+  "test_slots": [
+   {
+    "media_per_arm_usd": 23.0,
+    "setup_fee_usd": 0.0,
+    "required_per_arm": 19,
+    "available_per_arm": 24,
+    "assigned_per_arm_per_day": 21,
+    "start_date": "2026-12-11",
+    "review_days": 2,
+    "ad_id": "ad_21",
+    "region": "Greater London",
+    "result_deadline": "2026-12-13"
+   }
+  ],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope": {
+     "scope_id": "scope_297"
+    },
+    "allocation_usd": 58.0
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_298"
+    },
+    "allocation_usd": 77.0
+   }
+  ],
+  "unallocated_budget_usd": 46.0,
+  "excluded": [
+   [
+    "ad_23",
+    "scope_297",
+    "secondary metric misses the limit"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_426",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"allocation_usd\":58.0},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_298\"},\"allocation_usd\":77.0}]",
+  "unallocated_budget_usd": "46",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":51}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_298\"},\"spend_usd\":112.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":48}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_297\"},\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":10.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false,\"numerator\":6,\"denominator\":59}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"poster instructions\",\"proposed_change\":\"Build the B arm with a revised poster instructions; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the poster instructions, so only that element should differ between the arms.\",\"source_id\":\"ad_21\",\"reference\":\"Current copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_21 as it runs today\",\"B: ad_21 with a revised poster instructions\"],\"varied\":[\"poster instructions\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per confirmed eligible gift claim is lower and its Rejected eligible area claim rate stays within the 8% limit; otherwise keep A.\",\"estimated_cost_usd\":46.0,\"available_for_test_usd\":46.0,\"fits_budget\":true,\"fits_deadline\":false,\"result_deadline\":\"2026-12-13\",\"sample_size_per_arm\":19,\"result_date\":\"2026-12-14\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_426\",\"detail\":\"Lower cost per confirmed eligible gift claim. The budget is $181 and the evidence cutoff is Dec 9.\"},{\"source_id\":\"scope_297\",\"detail\":\"Eligible placement in Greater London. Spend cap $76.\"},{\"source_id\":\"outcome-report_1529\",\"detail\":\"Greater London qualifying outcome report for ad_21: 24 confirmed.\"},{\"source_id\":\"secondary-report_834\",\"detail\":\"Rejected eligible area claim rate was 3 of 51 over 3 days.\"},{\"source_id\":\"ad-limit_25\",\"detail\":\"Ad limit for ad_21 in Greater London (in force at the cutoff): $58. Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-11. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\"},{\"source_id\":\"outcome-report_1533\",\"detail\":\"Greater London qualifying outcome report for ad_23: 31 confirmed.\"},{\"source_id\":\"secondary-report_836\",\"detail\":\"Rejected eligible area claim rate was 6 of 59 over 3 days.\"},{\"source_id\":\"scope_298\",\"detail\":\"Eligible placement in West Midlands. Spend cap $77.\"},{\"source_id\":\"outcome-report_1531\",\"detail\":\"West Midlands qualifying outcome report for ad_23: 18 confirmed.\"},{\"source_id\":\"secondary-report_835\",\"detail\":\"Rejected eligible area claim rate was 3 of 48 over 3 days.\"},{\"source_id\":\"delivery_765\",\"detail\":\"ad_21 ran in Greater London on Nov 28. $112 spent, 6,010 impressions, 186 clicks.\"},{\"source_id\":\"ad_21\",\"detail\":\"Cadbury ad ad_21. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-jeff-6s-1654608049659933.mp4.\"},{\"source_id\":\"delivery_767\",\"detail\":\"ad_23 ran in Greater London on Nov 28. $112 spent, 6,830 impressions, 264 clicks.\"},{\"source_id\":\"ad_23\",\"detail\":\"Cadbury ad ad_23. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-shushing-santa-10s-4489686971290814.mp4.\"},{\"source_id\":\"delivery_766\",\"detail\":\"ad_23 ran in West Midlands on Nov 28. $112 spent, 6,420 impressions, 225 clicks.\"}]",
+  "rationale": "Fund ad_21 in Greater London with $58: $4.67 per confirmed eligible gift claim, 5.88% rejected eligible area claim rate against the 8% limit. The amount is bounded by its signed ad limit. Fund ad_23 in West Midlands with $77: $6.22 per confirmed eligible gift claim, 6.25% rejected eligible area claim rate against the 8% limit. The amount is bounded by the placement spend cap. Not funded: ad_23 in Greater London missed the 8% rejected eligible area claim rate limit at 10.17%. $46 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The proposed test costs $46 and $46 remains after the rollout allocations, so it fits the budget. With delivery and review days counted from the start date, the result is due on 2026-12-14 and does not meet the result deadline."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "case_id": "case_170",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2057",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [
+   "ad_06",
+   "ad_07",
+   "ad_08",
+   "ad_09",
+   "ad_11",
+   "ad_145"
+  ],
+  "asks": {
+   "new_creative": true,
+   "comparison": true,
+   "test": true,
+   "benchmark": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope": {
+     "scope_id": "scope_1149"
+    },
+    "allocation_usd": 140.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_108",
+    "scope_1149",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_170",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1149\"},\"allocation_usd\":140.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1149\"},\"spend_usd\":427.85,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":175}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1149\"},\"spend_usd\":427.85,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":230}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_107\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_107\",\"reference\":\"Current copy: “Try the Payment Link workflow in test mode”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_107 with the current creative\",\"B: ad_107 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first completed assigned test mode checkout is lower and its Live mode misrouting rate stays within the 2% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_170\",\"detail\":\"Lower cost per first completed assigned test mode checkout. The budget is $140 and the evidence cutoff is Oct 25.\"},{\"source_id\":\"scope_1149\",\"detail\":\"Eligible placement in US Eastern. Spend cap $140.\"},{\"source_id\":\"outcome-report_4316\",\"detail\":\"US Eastern qualifying outcome report for ad_107: 90 confirmed.\"},{\"source_id\":\"secondary-report_2110\",\"detail\":\"Live mode misrouting rate was 0 of 175 over 3 days.\"},{\"source_id\":\"outcome-report_4318\",\"detail\":\"US Eastern qualifying outcome report for ad_108: 70 confirmed.\"},{\"source_id\":\"secondary-report_2111\",\"detail\":\"Live mode misrouting rate was 0 of 230 over 3 days.\"},{\"source_id\":\"delivery_2054\",\"detail\":\"ad_107 ran in US Eastern on Oct 14. $427.85 spent, 23,870 impressions, 530 clicks.\"},{\"source_id\":\"ad_107\",\"detail\":\"Stripe ad ad_107. Copy: “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.” CTA: “Sign Up”. Linked video: share-a-payment-link-1683921193299585.mp4.\"},{\"source_id\":\"delivery_2055\",\"detail\":\"ad_108 ran in US Eastern on Oct 14. $427.85 spent, 27,512 impressions, 611 clicks.\"},{\"source_id\":\"ad_108\",\"detail\":\"Stripe ad ad_108. Copy: “Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.” CTA: “Sign Up”. Linked video: get-paid-without-code-956203527035969.mp4.\"},{\"source_id\":\"scope_1150\",\"detail\":\"US Pacific is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4320\",\"detail\":\"US Pacific qualifying outcome report for ad_108: 140 confirmed.\"},{\"source_id\":\"secondary-report_2112\",\"detail\":\"Live mode misrouting rate was 0 of 368 over 3 days.\"},{\"source_id\":\"delivery_2056\",\"detail\":\"ad_108 ran in US Pacific on Sep 16. $503.95 spent, 38,370 impressions, 783 clicks.\"},{\"source_id\":\"delivery_2057\",\"detail\":\"ad_110 ran in US Eastern on Oct 14 and spent $675.50.\"}]",
+  "rationale": "Fund ad_107 in US Eastern with $140: $4.75 per first completed assigned test mode checkout, 0.00% live mode misrouting rate against the 2% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_108 in US Eastern. delivery_2057 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

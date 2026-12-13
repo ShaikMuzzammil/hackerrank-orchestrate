@@ -1,0 +1,111 @@
+{
+ "case_id": "case_376",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_205": null,
+    "ad_204": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_205",
+    "scope_id": "scope_1263",
+    "requirement": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only."
+   },
+   {
+    "ad_id": "ad_204",
+    "scope_id": "scope_1263",
+    "requirement": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_205": {
+    "ad_id": "ad_205",
+    "scope_id": "scope_1263",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_204": {
+    "ad_id": "ad_204",
+    "scope_id": "scope_1263",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 140.0,
+  "excluded": [
+   [
+    "ad_205",
+    "scope_1263",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_204",
+    "scope_1263",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_376",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "140",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1263\"},\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":220}},{\"ad_variant_id\":\"ad_204\",\"scope\":{\"scope_id\":\"scope_1263\"},\"spend_usd\":362.2,\"qualifying_outcomes\":34,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":275}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_376\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the traffic handoff also reports a CTA difference\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_204) produced 34 first completed assigned test mode checkouts on $362.20 at $10.65 each; Live mode misrouting rate 0.00% (0 of 275), within the 2% limit. arm_02 (ad_205) produced 46 first completed assigned test mode checkouts on $362.20 at $7.87 each; Live mode misrouting rate 0.00% (0 of 220), within the 2% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_205 as it runs today\",\"B: ad_205 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per first completed assigned test mode checkout is lower and its Live mode misrouting rate stays within the 2% limit; otherwise keep A.\",\"available_for_test_usd\":140.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_376\",\"detail\":\"Lower cost per first completed assigned test mode checkout. The budget is $140 and the evidence cutoff is Oct 23.\"},{\"source_id\":\"scope_1263\",\"detail\":\"Eligible placement in US Eastern. Spend cap $140.\"},{\"source_id\":\"outcome-report_5242\",\"detail\":\"US Eastern qualifying outcome report for ad_205: 46 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2242\",\"detail\":\"Live mode misrouting rate was 0 of 220 over 3 days.\"},{\"source_id\":\"ad-limit_843\",\"detail\":\"Ad limit for ad_205 in US Eastern (in force at the cutoff): $140. Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5243\",\"detail\":\"US Eastern qualifying outcome report for ad_204: 34 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2243\",\"detail\":\"Live mode misrouting rate was 0 of 275 over 3 days.\"},{\"source_id\":\"ad-limit_844\",\"detail\":\"Ad limit for ad_204 in US Eastern (in force at the cutoff): $140. Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_2212\",\"detail\":\"ad_205 ran in US Eastern on Oct 9. $362.20 spent, 28,350 impressions, 525 clicks.\"},{\"source_id\":\"video-segment_582\",\"detail\":\"ad_205 played 00:21–00:22.5 in delivery_2212: 6,520 playbacks at the segment start, 15 CTA clicks.\"},{\"source_id\":\"video-segment_583\",\"detail\":\"ad_205 played 00:22.5–00:24.4 in delivery_2212: 5,150 playbacks at the segment start, 26 CTA clicks.\"},{\"source_id\":\"video-segment_584\",\"detail\":\"ad_205 played 00:24.4–00:25.8 in delivery_2212: 4,042 playbacks at the segment start, 21 CTA clicks.\"},{\"source_id\":\"ad_205\",\"detail\":\"Stripe ad ad_205. Copy: “Use the assigned Stripe Payment Link to complete a test-mode checkout.” CTA: “Sign Up”. Linked video: share-a-payment-link-1683921193299585.mp4.\"},{\"source_id\":\"delivery_2213\",\"detail\":\"ad_204 ran in US Eastern on Oct 9. $362.20 spent, 23,628 impressions, 520 clicks.\"},{\"source_id\":\"video-segment_579\",\"detail\":\"ad_204 played 00:20.7–00:21.9 in delivery_2213: 5,434 playbacks at the segment start, 15 CTA clicks.\"},{\"source_id\":\"video-segment_580\",\"detail\":\"ad_204 played 00:21.9–00:23.4 in delivery_2213: 4,292 playbacks at the segment start, 26 CTA clicks.\"},{\"source_id\":\"video-segment_581\",\"detail\":\"ad_204 played 00:23.4–00:24.5 in delivery_2213: 3,369 playbacks at the segment start, 20 CTA clicks.\"},{\"source_id\":\"ad_204\",\"detail\":\"Stripe ad ad_204. Copy: “Use the assigned Stripe Payment Link to complete a test-mode checkout.” CTA: “Learn More”. Linked video: get-paid-without-code-956203527035969.mp4.\"},{\"source_id\":\"scope_1264\",\"detail\":\"US Pacific is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4653\",\"detail\":\"US Pacific qualifying outcome report for ad_178: 90 confirmed.\"},{\"source_id\":\"secondary-report_2244\",\"detail\":\"Live mode misrouting rate was 0 of 475 over 3 days.\"},{\"source_id\":\"delivery_2214\",\"detail\":\"ad_178 ran in US Pacific on Sep 25. $419.70 spent, 21,550 impressions, 1,025 clicks.\"},{\"source_id\":\"ad_178\",\"detail\":\"Stripe ad ad_178. Copy: “Open the assigned Payment Link in test mode before starting checkout.\\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.” CTA: “Learn More”. Linked video: share-a-payment-link-1683921193299585.mp4.\"},{\"source_id\":\"ab-test_376\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_205 in US Eastern cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_204 in US Eastern cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $140 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

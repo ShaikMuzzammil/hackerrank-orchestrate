@@ -1,0 +1,74 @@
+{
+  "output_rows": 500,
+  "case_traces": 500,
+  "tests": "50 passed, 0 skipped (workspace and clean code.zip extraction; dataset configured)",
+  "worked_examples": "37/37",
+  "evaluation": {
+    "programmatic_pass": 500,
+    "pass_with_notes": 0,
+    "fail": 0,
+    "model_judge": "not run"
+  },
+  "model_usage": {
+    "recorded_successful_calls": 39,
+    "recorded_tokens": 118543,
+    "rate_limited_no_token_calls": 6,
+    "model_dependent_cases": 7,
+    "recorded_labels": [
+      "glm-4-plus",
+      "glm-5.3-flash"
+    ],
+    "glm_5_4_used": false,
+    "final_offline_replay_calls": 0,
+    "full_billed_cost": "unknown; glm-4-plus has no exact price match"
+  },
+  "archives": {
+    "code_zip_entries": 543,
+    "agent_trace_entries": 504,
+    "chat_transcript_root_entries": [
+      "log.txt",
+      "agent-trace.zip"
+    ],
+    "code_zip_contains_all_500_case_traces": true
+  },
+  "files": {
+    "output.csv": {
+      "bytes": 2104650,
+      "sha256": "ca5244b58096381a630bfd3c8b21f809428f64439258950075ea7042c098279d"
+    },
+    "code.zip": {
+      "bytes": 1140470,
+      "sha256": "3fec19a3fd3f78b9de6f6f641ab785902db4fb2cc92652a50ad8d30207fb0480"
+    },
+    "chat_transcript.zip": {
+      "bytes": 5448165,
+      "sha256": "54d4c1688adcf3dea1c9f126558f961bed6bd9ccf635819fa51c73ad29ea47a8"
+    },
+    "agent-trace.zip": {
+      "bytes": 5504932,
+      "sha256": "bb928a331e3b22d149f99ba3d8e25c304e586ac558d5929efee6d144bec892f8"
+    }
+  },
+  "gemini_api": {
+    "setup_document": "code/GEMINI_SETUP.md",
+    "mock_transport_tests": 2,
+    "live_api_calls": 0,
+    "credential_stored": false,
+    "fresh_rotated_key_required": true
+  },
+  "model_coverage": {
+    "cases_with_saved_vision_and_model_text": 7,
+    "cases_with_saved_model_text_only": 0,
+    "tools_only_cases": 493,
+    "historical_successful_model_calls": 39,
+    "historical_vision_calls": 28,
+    "historical_text_calls": 11,
+    "latest_offline_replay_new_calls": 0,
+    "gemini_live_calls": 0
+  },
+  "video_support": {
+    "dependency": "imageio-ffmpeg==0.8.2",
+    "fallback_test": "passed on 3 supplied videos",
+    "fail_closed_without_frames": true
+  }
+}

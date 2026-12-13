@@ -1,0 +1,85 @@
+{
+ "case_id": "case_334",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_850"
+    },
+    "allocation_usd": 67.0
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope": {
+     "scope_id": "scope_851"
+    },
+    "allocation_usd": 35.0
+   }
+  ],
+  "unallocated_budget_usd": 33.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_21",
+    "scope_850",
+    "placement cap reached"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_334",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"allocation_usd\":67.0},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"allocation_usd\":35.0}]",
+  "unallocated_budget_usd": "33",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"spend_usd\":1119.43,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":52,\"denominator\":988}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"spend_usd\":1189.5,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":18.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":637}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_850\"},\"spend_usd\":1119.43,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":26,\"denominator\":637}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_334\",\"detail\":\"Lower cost per confirmed eligible gift claim. The budget is $135 and the evidence cutoff is Dec 10.\"},{\"source_id\":\"scope_850\",\"detail\":\"Eligible placement in Greater London. Spend cap $67.\"},{\"source_id\":\"outcome-report_3399\",\"detail\":\"Greater London qualifying outcome report for ad_21: 104 confirmed.\"},{\"source_id\":\"secondary-report_1685\",\"detail\":\"Rejected eligible area claim rate was 26 of 637 over 3 days.\"},{\"source_id\":\"ad-limit_280\",\"detail\":\"Ad limit for ad_21 in Greater London (in force at the cutoff): $67. Placement approval for this variant and segment.\"},{\"source_id\":\"outcome-report_3401\",\"detail\":\"Greater London qualifying outcome report for ad_23: 182 confirmed.\"},{\"source_id\":\"secondary-report_1686\",\"detail\":\"Rejected eligible area claim rate was 52 of 988 over 3 days.\"},{\"source_id\":\"ad-limit_281\",\"detail\":\"Ad limit for ad_23 in Greater London (in force at the cutoff): $67. Placement approval for this variant and segment.\"},{\"source_id\":\"scope_851\",\"detail\":\"Eligible placement in West Midlands. Spend cap $35.\"},{\"source_id\":\"outcome-report_3403\",\"detail\":\"West Midlands qualifying outcome report for ad_23: 65 confirmed.\"},{\"source_id\":\"secondary-report_1687\",\"detail\":\"Rejected eligible area claim rate was 39 of 637 over 3 days.\"},{\"source_id\":\"delivery_1616\",\"detail\":\"ad_21 ran in Greater London on Nov 23. $1,119.43 spent, 81,507 impressions, 2,021 clicks.\"},{\"source_id\":\"ad_21\",\"detail\":\"Cadbury ad ad_21. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-jeff-6s-1654608049659933.mp4.\"},{\"source_id\":\"delivery_1617\",\"detail\":\"ad_23 ran in Greater London on Nov 23. $1,119.43 spent, 114,725 impressions, 2,548 clicks.\"},{\"source_id\":\"ad_23\",\"detail\":\"Cadbury ad ad_23. Copy: “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” CTA: “Learn More”. Linked video: secret-santa-shushing-santa-10s-4489686971290814.mp4.\"},{\"source_id\":\"delivery_1618\",\"detail\":\"ad_23 ran in West Midlands on Nov 23. $1,189.50 spent, 78,446 impressions, 1,993 clicks.\"}]",
+  "rationale": "Fund ad_23 in Greater London with $67: $6.15 per confirmed eligible gift claim, 5.26% rejected eligible area claim rate against the 8% limit. The amount is bounded by its signed ad limit and the placement spend cap. Fund ad_23 in West Midlands with $35: $18.30 per confirmed eligible gift claim, 6.12% rejected eligible area claim rate against the 8% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_21 in Greater London. $33 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

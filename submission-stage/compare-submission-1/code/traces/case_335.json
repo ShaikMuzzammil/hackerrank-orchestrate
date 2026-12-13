@@ -1,0 +1,76 @@
+{
+ "case_id": "case_335",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_853"
+    },
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_budget_usd": 75.0,
+  "excluded": [
+   [
+    "ad_33",
+    "scope_852",
+    "ad limit is zero"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_335",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"allocation_usd\":75.0}]",
+  "unallocated_budget_usd": "75",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"spend_usd\":530.74,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":490}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_852\"},\"spend_usd\":530.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":245}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_335\",\"detail\":\"Lower cost per retained eligible Stack Case order. The budget is $150 and the evidence cutoff is May 14.\"},{\"source_id\":\"scope_852\",\"detail\":\"Eligible placement in Mumbai. Spend cap $150.\"},{\"source_id\":\"outcome-report_3406\",\"detail\":\"Mumbai qualifying outcome report for ad_33: 119 confirmed.\"},{\"source_id\":\"secondary-report_1688\",\"detail\":\"Eligible case return rate was 14 of 245 over 7 days.\"},{\"source_id\":\"ad-limit_283\",\"detail\":\"Ad limit for ad_33 in Mumbai (in force at the cutoff): $0. Updated operations approval for compatible case models in serviceable pin codes. Availability is local and cannot be transferred.\"},{\"source_id\":\"scope_853\",\"detail\":\"Eligible placement in Delhi NCR. Spend cap $150.\"},{\"source_id\":\"outcome-report_3408\",\"detail\":\"Delhi NCR qualifying outcome report for ad_34: 77 confirmed.\"},{\"source_id\":\"secondary-report_1689\",\"detail\":\"Eligible case return rate was 35 of 490 over 7 days.\"},{\"source_id\":\"ad-limit_285\",\"detail\":\"Ad limit for ad_34 in Delhi NCR (in force at the cutoff): $75. Approved local backup capacity.\"},{\"source_id\":\"delivery_1619\",\"detail\":\"ad_33 ran in Mumbai on Feb 21. $530.74 spent, 106,000 impressions, 1,915 clicks.\"},{\"source_id\":\"ad_33\",\"detail\":\"DailyObjects ad ad_33. Copy: “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” CTA: “”. Linked image: stack-leatherette-fit-and-finish-2566306807184176-08.jpg.\"},{\"source_id\":\"delivery_1620\",\"detail\":\"ad_34 ran in Delhi NCR on Feb 21. $530.74 spent, 122,540 impressions, 3,552 clicks.\"},{\"source_id\":\"ad_34\",\"detail\":\"DailyObjects ad ad_34. Copy: “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” CTA: “”. Linked image: stack-leatherette-fit-and-finish-2566306807184176-03.jpg.\"}]",
+  "rationale": "Fund ad_34 in Delhi NCR with $75: $6.89 per retained eligible Stack Case order, 7.14% eligible case return rate against the 10% limit. The amount is bounded by its signed ad limit. Not funded: ad_33 in Mumbai is not fundable (ad limit is zero). $75 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

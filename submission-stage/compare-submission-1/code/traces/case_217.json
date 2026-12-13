@@ -1,0 +1,81 @@
+{
+ "case_id": "case_217",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 4,
+   "catalog": 21
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2089",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [],
+  "asks": {
+   "benchmark": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1172"
+    },
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_132",
+    "scope_1172",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_217",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1172\"},\"allocation_usd\":120.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1172\"},\"spend_usd\":516.88,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":192}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1172\"},\"spend_usd\":516.88,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":208}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_217\",\"detail\":\"Lower cost per verified first sandbox campaign published. The budget is $120 and the evidence cutoff is Aug 29.\"},{\"source_id\":\"scope_1172\",\"detail\":\"Eligible placement in Texas. Spend cap $120.\"},{\"source_id\":\"outcome-report_4383\",\"detail\":\"Texas qualifying outcome report for ad_131: 72 confirmed.\"},{\"source_id\":\"secondary-report_2137\",\"detail\":\"First sandbox publish failure rate was 16 of 192 over 3 days.\"},{\"source_id\":\"outcome-report_4385\",\"detail\":\"Texas qualifying outcome report for ad_132: 56 confirmed.\"},{\"source_id\":\"secondary-report_2138\",\"detail\":\"First sandbox publish failure rate was 16 of 208 over 3 days.\"},{\"source_id\":\"delivery_2086\",\"detail\":\"ad_131 ran in Texas on Aug 18. $516.88 spent, 41,460 impressions, 576 clicks.\"},{\"source_id\":\"ad_131\",\"detail\":\"LinkedIn ad ad_131. Copy: “New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.” CTA: “Learn More”. Linked image: designed-to-work-1117316390974202.jpg.\"},{\"source_id\":\"delivery_2087\",\"detail\":\"ad_132 ran in Texas on Aug 18. $516.88 spent, 31,623 impressions, 743 clicks.\"},{\"source_id\":\"ad_132\",\"detail\":\"LinkedIn ad ad_132. Copy: “3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads” CTA: “Try the campaign exercise”. Linked image: views-without-conversions-1132163459198338.jpg.\"},{\"source_id\":\"scope_1171\",\"detail\":\"Texas is not an eligible placement for this request.\"},{\"source_id\":\"scope_1173\",\"detail\":\"New York is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4387\",\"detail\":\"New York qualifying outcome report for ad_132: 112 confirmed.\"},{\"source_id\":\"secondary-report_2139\",\"detail\":\"First sandbox publish failure rate was 32 of 400 over 3 days.\"},{\"source_id\":\"delivery_2089\",\"detail\":\"ad_131 ran in Texas on Jul 28. $488.16 spent, 43,884 impressions, 1,012 clicks.\"},{\"source_id\":\"delivery_2088\",\"detail\":\"ad_132 ran in New York on Jul 21. $608.76 spent, 43,215 impressions, 998 clicks.\"}]",
+  "rationale": "Fund ad_131 in Texas with $120: $7.18 per verified first sandbox campaign published, 8.33% first sandbox publish failure rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_132 in Texas. delivery_2089 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ }
+}

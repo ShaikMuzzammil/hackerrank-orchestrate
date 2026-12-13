@@ -1,0 +1,124 @@
+{
+ "case_id": "case_132",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_09": null,
+    "ad_11": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1127",
+    "requirement": "The shipped creative must use Apple Watch close-up."
+   },
+   {
+    "ad_id": "ad_11",
+    "scope_id": "scope_1127",
+    "requirement": "The shipped creative must use Apple Watch close-up."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [
+   "ad_154",
+   "ad_155",
+   "ad_214",
+   "ad_215",
+   "ad_37",
+   "ad_38"
+  ],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_09": {
+    "ad_id": "ad_09",
+    "scope_id": "scope_1127",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_11": {
+    "ad_id": "ad_11",
+    "scope_id": "scope_1127",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 125.0,
+  "excluded": [
+   [
+    "ad_09",
+    "scope_1127",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_11",
+    "scope_1127",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_132",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "125",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1127\"},\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":480}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1127\"},\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":306}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_132\",\"detail\":\"Maximize confirmed results for net fulfilled featured Apple unit. The budget is $125 and the evidence cutoff is Dec 18.\"},{\"source_id\":\"scope_1127\",\"detail\":\"Eligible placement in Twin Cities. Spend cap $125.\"},{\"source_id\":\"outcome-report_4255\",\"detail\":\"Twin Cities qualifying outcome report for ad_09: 170 confirmed.\"},{\"source_id\":\"secondary-report_2086\",\"detail\":\"Late gift fulfillment rate was 20 of 480 over 3 days.\"},{\"source_id\":\"outcome-report_4257\",\"detail\":\"Twin Cities qualifying outcome report for ad_11: 170 confirmed.\"},{\"source_id\":\"secondary-report_2087\",\"detail\":\"Late gift fulfillment rate was 9 of 306 over 3 days.\"},{\"source_id\":\"delivery_2025\",\"detail\":\"ad_09 ran in Twin Cities on Dec 7. $790.80 spent, 87,969 impressions, 1,773 clicks.\"},{\"source_id\":\"ad_09\",\"detail\":\"Target ad ad_09. Copy: “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: apple-watch-series-12-1413050974101019.jpg.\"},{\"source_id\":\"delivery_2026\",\"detail\":\"ad_11 ran in Twin Cities on Dec 7. $790.80 spent, 59,325 impressions, 1,068 clicks.\"},{\"source_id\":\"ad_11\",\"detail\":\"Target ad ad_11. Copy: “Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: airpods-max-sound-waves-3648227128660176.jpg.\"},{\"source_id\":\"scope_1128\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4259\",\"detail\":\"Chicago qualifying outcome report for ad_145: 230 confirmed.\"},{\"source_id\":\"secondary-report_2088\",\"detail\":\"Late gift fulfillment rate was 27 of 729 over 3 days.\"},{\"source_id\":\"delivery_2027\",\"detail\":\"ad_145 ran in Chicago on Nov 23. $916.20 spent, 82,603 impressions, 2,995 clicks.\"},{\"source_id\":\"ad_145\",\"detail\":\"Target ad ad_145. Copy: “Check holiday pickup availability for this Apple Watch before you order.\\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target” CTA: “Shop Now”. Linked image: apple-watch-series-12-1413050974101019.jpg.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_09 in Twin Cities cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_11 in Twin Cities cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $125 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

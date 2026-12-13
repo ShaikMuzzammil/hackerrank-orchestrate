@@ -1,0 +1,373 @@
+{
+ "case_id": "case_391",
+ "mode": "llm",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "interpret",
+   "family": "creative_review",
+   "rules": 7,
+   "checks": 2
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 7,
+   "conflicts": 1
+  },
+  {
+   "step": "inspect",
+   "verdicts": {
+    "ad_221": true,
+    "ad_220": false
+   },
+   "described": [
+    "ad_220",
+    "ad_221"
+   ]
+  },
+  {
+   "step": "explain",
+   "validation": []
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "Decide which existing approved creative can go live today and propose a follow-up A/B test.",
+  "rules": [
+   "Inspect the served playback windows and the latest handoff",
+   "Explain what ran, what the trial measured, and a clean next test for the placement",
+   "Count the first paid and fulfilled grocery order once per eligible customer",
+   "Decide what can go live today and cite the specific timestamp, image detail, or line of copy",
+   "Report both completed arms and what actually changed",
+   "Propose one follow-up A/B test on the rollout-ready creative",
+   "Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change"
+  ],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_221",
+    "scope_id": "scope_1275",
+    "requirement": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen."
+   },
+   {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1275",
+    "requirement": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [
+   "ad_221",
+   "ad_220"
+  ],
+  "asks": {
+   "comparison": true,
+   "creative": true,
+   "new_creative": false,
+   "benchmark": false,
+   "test_feasibility": false,
+   "funnel_gap": false,
+   "test": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_221": {
+    "ad_id": "ad_221",
+    "scope_id": "scope_1275",
+    "compliant": true,
+    "evidence": "Every sampled frame in the 00:04.9–00:10.5 window shows the shared meal table with food visibly on screen; served copy line 'Check delivery for your ZIP code before building your first Amazon Grocery basket.' and CTA 'Shop Now' match the approved package per the signed handoff.",
+    "reference": "00:04.9–00:10.5",
+    "reason": "The playback window consistently shows the shared meal table, satisfying the signed clearance requirement for the meal-planning placement.",
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "A woman and two children at a shared meal table laden with food (fruit bowl, sandwiches, juice boxes, strawberries, oranges, grapes)",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "Same woman and two children seated at the shared meal table with the spread of food visible",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "Same trio at the shared meal table, reaching for food",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "Same trio at the shared meal table, one child eating",
+      "on_screen_text": []
+     }
+    ],
+    "with_crop": false
+   },
+   "ad_220": {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1275",
+    "compliant": false,
+    "evidence": "None of the four frames shows a shared meal table: frames at 5.6s, 7.0s and 9.8s show only a bare wooden table edge with a white mug, and the 8.4s frame shows a solo kitchen-counter shot with no table at all; no on-screen text appears in any frame.",
+    "reference": "00:04.9–00:10.5",
+    "reason": "The signed handoff clears the meal-planning placement only when the shared meal table is visibly on screen, but the played footage shows only a bare table edge with a mug and a solo kitchen-counter sequence with no shared meal table visible in any sampled frame.",
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "Woman in dark blue top standing at a wooden table with a white mug, green window behind; only the bare table edge is visible, no meal or table setting",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "Same woman lifting the white mug at the same wooden table edge; no food or shared meal visible",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "Man in gray sweatshirt drinking a green beverage standing at a kitchen counter with cut vegetables and strawberries on the counter beside him; no table visible",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "Same woman holding the mug at the wooden table edge; no meal or shared table setting visible",
+      "on_screen_text": []
+     }
+    ],
+    "with_crop": false
+   }
+  },
+  "creative_descriptions": {
+   "ad_221": {
+    "ad_id": "ad_221",
+    "reference": "00:04.9–00:10.5",
+    "summary": "The creative is a warm, single-location family-table scene: a woman (mother figure) sits between two girls in matching light blue sports jerseys around a table overflowing with snacks, sandwiches, fruit, and juice boxes. Across all four sampled frames the tone is joyful and communal, with the woman appearing to speak or react positively as the girls eat and reach for food.",
+    "notable_details": [
+     "Team-sport context: both girls wear matching light-blue jerseys with white sleeves; a number '4' is visible on the left girl's jersey, suggesting a post-game/practice snack moment",
+     "Food spread includes finger sandwiches on a wooden board, strawberries, oranges, green grapes, apples in a blue-and-white patterned bowl, a cucumber, a drink dispenser, small cups, and red-and-white j",
+     "No legible on-screen text, logos, or product branding is visible in any of the four frames; no clear single hero product appears",
+     "Warm, natural-light home interior with a framed landscape painting in the background, consistent with a lifestyle/family-snacking ad setting",
+     "Action of hands reaching in from off-frame implies a larger group at the table"
+    ],
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "Bright home dining room; a woman with long brown hair in a black henley-top reacts with open-mouthed delight at a table crowded with food (sandwich platter, fruit bowls, juice boxes, drinks). Two girls in light blue soccer-style jerseys (with white sleeves) sit at her sides laughing. A landscape painting hangs on the wall behind.",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "Same scene, slightly pulled back; the woman speaks toward camera/off-screen while the two girls smile and handle food; a hand reaches in from the left toward the spread.",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "Continuation; the woman smiles facing forward; the girl on the right reaches across the table for fruit; a hand from the left grabs a sandwich from the platter.",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "Continuation; the girl on the right eats, the girl on the left (jersey with number '4' visible) looks toward the woman, who smiles down at the table.",
+      "on_screen_text": []
+     }
+    ]
+   },
+   "ad_220": {
+    "ad_id": "ad_220",
+    "reference": "00:04.9–00:10.5",
+    "summary": "The creative is a conversational, lifestyle-style spot set in a sunlit home kitchen, alternating between a woman speaking with a white ceramic mug and a man toasting with a glass of green beverage. No branding, product packaging, or on-screen text appears in any of the sampled frames.",
+    "notable_details": [
+     "No on-screen text, logos, or supers are visible in any of the four frames",
+     "Recurring white ceramic mug used as a prop for the female presenter in three of four frames",
+     "Man holds a green drink (smoothie/juice) in a clear glass, with fresh strawberries and cucumber slices on the counter nearby, implying a health/wellness theme",
+     "Warm, natural-light kitchen setting with a large window and greenery outside creates a casual, at-home testimonial feel",
+     "No branded product packaging is visible; the product itself cannot be confirmed from these frames"
+    ],
+    "shots": [
+     {
+      "at": "5.6s",
+      "scene": "A woman with shoulder-length wavy light-brown hair, wearing a dark navy buttoned sweater, sits at a wooden table in a bright kitchen with a large window showing greenery behind her. She is smiling/laughing mid-conversation; a white ceramic mug sits on the table in front of her.",
+      "on_screen_text": []
+     },
+     {
+      "at": "7.0s",
+      "scene": "Same woman in the same kitchen setting, leaning on the table and smiling warmly at the camera while lifting the white ceramic mug with her right hand.",
+      "on_screen_text": []
+     },
+     {
+      "at": "8.4s",
+      "scene": "Cut to a bearded man with short dark hair in a light gray sweatshirt standing in a kitchen, raising a clear glass filled with a green beverage as if toasting or drinking. Fresh produce including strawberries and sliced cucumber is visible on the counter beside him.",
+      "on_screen_text": []
+     },
+     {
+      "at": "9.8s",
+      "scene": "Back to the woman in the navy sweater, leaning on the table, holding the white mug with both hands near her chest and smiling gently at the camera.",
+      "on_screen_text": []
+     }
+    ]
+   }
+  }
+ },
+ "reader_conflicts": [
+  "creative_checks: replaced by the reader's 2 entries"
+ ],
+ "validation": {
+  "explain": []
+ },
+ "model_calls": [
+  {
+   "tag": "intake",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 488,
+    "prompt_tokens": 2473,
+    "total_tokens": 2961
+   },
+   "latency_s": 4.782,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 257,
+    "completion_tokens_details": {
+     "reasoning_tokens": 256
+    },
+    "prompt_tokens": 3052,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3309
+   },
+   "latency_s": 3.385,
+   "cached": false
+  },
+  {
+   "tag": "creative-check",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 442,
+    "completion_tokens_details": {
+     "reasoning_tokens": 119
+    },
+    "prompt_tokens": 3052,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3494
+   },
+   "latency_s": 7.92,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 522,
+    "completion_tokens_details": {
+     "reasoning_tokens": 19
+    },
+    "prompt_tokens": 2859,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3381
+   },
+   "latency_s": 10.511,
+   "cached": false
+  },
+  {
+   "tag": "creative-describe",
+   "model": "glm-5.3-flash",
+   "usage": {
+    "completion_tokens": 461,
+    "completion_tokens_details": {
+     "reasoning_tokens": 16
+    },
+    "prompt_tokens": 2859,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "total_tokens": 3320
+   },
+   "latency_s": 7.799,
+   "cached": false
+  },
+  {
+   "tag": "explain",
+   "model": "glm-4-plus",
+   "usage": {
+    "completion_tokens": 1811,
+    "prompt_tokens": 4821,
+    "total_tokens": 6632
+   },
+   "latency_s": 18.963,
+   "cached": false
+  }
+ ],
+ "model_use": {
+  "interpret": true,
+  "vision": true,
+  "explain": true,
+  "calls": 6,
+  "tokens": 23097
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_221",
+    "scope": {
+     "scope_id": "scope_1275"
+    },
+    "allocation_usd": 160.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_220",
+    "scope_1275",
+    "creative does not meet the placement requirement: The signed handoff clears the meal-planning placement only when the shared meal table is visibly on screen, but the played footage shows only a bare table edge with a mug and a solo kitchen-counter sequence with no shared meal table visible in any sampled frame."
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 243.82,
+ "row": {
+  "case_id": "case_391",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1275\"},\"allocation_usd\":160.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":376}},{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":432}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_221\",\"element\":\"video\",\"proposed_change\":\"go live with the approved creative\",\"reference\":\"00:04.9–00:10.5\",\"reason\":\"The creative meets the signed handoff requirement for the meal-planning placement, showing the shared meal table with food visibly on screen in every sampled frame.\",\"source_id\":\"ad_221\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_391\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the presence of a shared meal table in the creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"copy\",\"CTA\"],\"finding\":\"arm_01 (ad_221) produced 82 fulfilled eligible first grocery orders on $664.08 at $8.10 each; Substitution rate 6.38% (24 of 376), within the 10% limit. arm_02 (ad_220) produced 110 fulfilled eligible first grocery orders on $664.08 at $6.04 each; Substitution rate 7.41% (32 of 432), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_221 as approved\",\"B: ad_221 with the shot at 5.6s shortened to 5.0s\"],\"varied\":[\"the duration of the opening family table scene\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"copy\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"the result on the primary metric (fulfilled eligible first grocery orders) that would make the client switch\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_391\",\"detail\":\"Lower cost per fulfilled eligible first grocery order. The budget is $160 and the evidence cutoff is Jul 3.\"},{\"source_id\":\"scope_1275\",\"detail\":\"Eligible placement in Atlanta. Spend cap $160.\"},{\"source_id\":\"outcome-report_5274\",\"detail\":\"Atlanta qualifying outcome report for ad_221: 82 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"outcome-report_4684\",\"detail\":\"First grocery cart started for ad_221 in Atlanta: 376 recorded before verification; it is not the qualifying outcome.\"},{\"source_id\":\"secondary-report_2257\",\"detail\":\"Substitution rate was 24 of 376 over 3 days.\"},{\"source_id\":\"ad-limit_939\",\"detail\":\"Ad limit for ad_221 in Atlanta (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ad_221\",\"detail\":\"Amazon ad ad_221. Copy: “Check delivery for your ZIP code before building your first Amazon Grocery basket.” CTA: “Shop Now”. Linked video: grocery-feeding-a-household-1075967455322605.mp4. Served creative (00:04.9–00:10.5): Every sampled frame in the 00:04.9–00:10.5 window shows the shared meal table with food visibly on screen; served copy line 'Check delivery for your ZIP code before building your first Amazon Grocery basket.' and CTA 'Shop Now' match the approved package per the signed hando\"},{\"source_id\":\"outcome-report_5275\",\"detail\":\"Atlanta qualifying outcome report for ad_220: 110 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"outcome-report_4686\",\"detail\":\"First grocery cart started for ad_220 in Atlanta: 432 recorded before verification; it is not the qualifying outcome.\"},{\"source_id\":\"secondary-report_2258\",\"detail\":\"Substitution rate was 32 of 432 over 3 days.\"},{\"source_id\":\"ad-limit_940\",\"detail\":\"Ad limit for ad_220 in Atlanta (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ad_220\",\"detail\":\"Amazon ad ad_220. Copy: “Check delivery for your ZIP code before building your first Amazon Grocery basket.” CTA: “Shop Now”. Linked video: grocery-fiber-staples-1651592216504856.mp4. Served creative (00:04.9–00:10.5): None of the four frames shows a shared meal table: frames at 5.6s, 7.0s and 9.8s show only a bare wooden table edge with a white mug, and the 8.4s frame shows a solo kitchen-counter shot with no table at all; no on-screen text appears in any frame.. Observed: at 5.6s: Woman in dar\"},{\"source_id\":\"ab-test_391\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"},{\"source_id\":\"delivery_2229\",\"detail\":\"ad_221 ran in Atlanta on Apr 8. $664.08 spent, 48,383 impressions, 1,415 clicks.\"},{\"source_id\":\"video-segment_615\",\"detail\":\"ad_221 played 00:04.9–00:06.7 in delivery_2229: 11,128 playbacks at the segment start, 42 CTA clicks.\"},{\"source_id\":\"video-segment_616\",\"detail\":\"ad_221 played 00:06.7–00:08.9 in delivery_2229: 8,791 playbacks at the segment start, 70 CTA clicks.\"},{\"source_id\":\"video-segment_617\",\"detail\":\"ad_221 played 00:08.9–00:10.5 in delivery_2229: 6,899 playbacks at the segment start, 56 CTA clicks.\"},{\"source_id\":\"delivery_2230\",\"detail\":\"ad_220 ran in Atlanta on Apr 8. $664.08 spent, 47,400 impressions, 1,671 clicks.\"},{\"source_id\":\"video-segment_618\",\"detail\":\"ad_220 played 00:04.9–00:06.7 in delivery_2230: 10,902 playbacks at the segment start, 50 CTA clicks.\"},{\"source_id\":\"video-segment_619\",\"detail\":\"ad_220 played 00:06.7–00:08.9 in delivery_2230: 8,612 playbacks at the segment start, 83 CTA clicks.\"},{\"source_id\":\"video-segment_620\",\"detail\":\"ad_220 played 00:08.9–00:10.5 in delivery_2230: 6,759 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"scope_1276\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4689\",\"detail\":\"Chicago qualifying outcome report for ad_83: 200 confirmed.\"},{\"source_id\":\"secondary-report_2259\",\"detail\":\"Substitution rate was 80 of 1,032 over 3 days.\"},{\"source_id\":\"delivery_2231\",\"detail\":\"ad_83 ran in Chicago on Mar 25. $733.60 spent, 53,966 impressions, 3,500 clicks.\"},{\"source_id\":\"ad_83\",\"detail\":\"Amazon ad ad_83. Copy: “Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5” CTA: “Shop Now”. Linked video: grocery-feeding-a-household-1075967455322605.mp4.\"}]",
+  "rationale": "ad_221 is approved to go live today with its full 00:04.9–00:10.5 segment, as it meets the meal-planning placement requirement of showing the shared meal table with food visibly on screen. The completed test compared ad_221 (arm_01) with ad_220 (arm_02), isolating the creative element of the shared meal table's presence. arm_1 produced 82 fulfilled eligible first grocery orders at $8.10 each with a 6.38% substitution rate, while arm_2 produced 110 orders at $6.04 each with a 7.41% substitution rate. The $160 allocation for ad_221 is fully funded and meets its ad limit. ad_220 is excluded from funding as it failed the placement requirement, showing no shared meal table in the playback window. The proposed follow-up test would shorten the opening scene of ad_221 to optimize engagement while keeping all other elements fixed. What would change this plan: Evidence that ad_221's substitution rate exceeds 10% or that a shorter opening scene significantly increases fulfilled orders would change the plan."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

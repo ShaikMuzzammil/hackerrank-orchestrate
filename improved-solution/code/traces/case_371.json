@@ -1,0 +1,100 @@
+{
+ "case_id": "case_371",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "peer_benchmark",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "peer_benchmark",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": {
+   "delivery_id": "delivery_2211",
+   "purpose": "benchmark"
+  },
+  "describe_ads": [
+   "ad_06",
+   "ad_07",
+   "ad_08",
+   "ad_09",
+   "ad_11",
+   "ad_145"
+  ],
+  "asks": {
+   "new_creative": true,
+   "comparison": true,
+   "test": true,
+   "benchmark": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_1261"
+    },
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_76",
+    "scope_1261",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_371",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"allocation_usd\":155.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":175}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":192}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_75\",\"reference\":\"Current copy: “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_75 with the current creative\",\"B: ad_75 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per attended eligible Kangoo E-Tech test drive is lower and its Dealer no show rate stays within the 18% limit; otherwise keep A.\",\"available_for_test_usd\":0.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_371\",\"detail\":\"Lower cost per attended eligible Kangoo E-Tech test drive. The budget is $155 and the evidence cutoff is Apr 26.\"},{\"source_id\":\"scope_1261\",\"detail\":\"Eligible placement in Greater London. Spend cap $155.\"},{\"source_id\":\"outcome-report_4640\",\"detail\":\"Greater London qualifying outcome report for ad_75: 120 confirmed.\"},{\"source_id\":\"secondary-report_2239\",\"detail\":\"Dealer no show rate was 25 of 175 over 3 days.\"},{\"source_id\":\"outcome-report_4642\",\"detail\":\"Greater London qualifying outcome report for ad_76: 88 confirmed.\"},{\"source_id\":\"secondary-report_2240\",\"detail\":\"Dealer no show rate was 27 of 192 over 3 days.\"},{\"source_id\":\"delivery_2208\",\"detail\":\"ad_75 ran in Greater London on Apr 15. $600.88 spent, 55,760 impressions, 776 clicks.\"},{\"source_id\":\"ad_75\",\"detail\":\"Renault ad ad_75. Copy: “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.” CTA: “Learn More”. Linked image: discover-kangoo-28046608111677272.jpg.\"},{\"source_id\":\"delivery_2209\",\"detail\":\"ad_76 ran in Greater London on Apr 15. $600.88 spent, 43,443 impressions, 950 clicks.\"},{\"source_id\":\"ad_76\",\"detail\":\"Renault ad ad_76. Copy: “Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.” CTA: “Book Now”. Linked image: kangoo-electric-test-drive-958576530566999.jpg.\"},{\"source_id\":\"scope_1262\",\"detail\":\"West Midlands is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4644\",\"detail\":\"West Midlands qualifying outcome report for ad_76: 200 confirmed.\"},{\"source_id\":\"secondary-report_2241\",\"detail\":\"Dealer no show rate was 66 of 429 over 3 days.\"},{\"source_id\":\"delivery_2210\",\"detail\":\"ad_76 ran in West Midlands on Mar 18. $707.68 spent, 55,882 impressions, 1,955 clicks.\"},{\"source_id\":\"delivery_2211\",\"detail\":\"ad_78 ran in Greater London on Apr 15 and spent $85.\"}]",
+  "rationale": "Fund ad_75 in Greater London with $155: $5.01 per attended eligible Kangoo E-Tech test drive, 14.29% dealer no show rate against the 18% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_76 in Greater London. delivery_2211 is not a usable benchmark: it ran in a placement that is not eligible for this client."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

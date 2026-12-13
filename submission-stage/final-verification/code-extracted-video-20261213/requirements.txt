@@ -1,0 +1,2 @@
+# Video creatives use a system ffmpeg when available, otherwise this wheel provides one.
+imageio-ffmpeg==0.8.2

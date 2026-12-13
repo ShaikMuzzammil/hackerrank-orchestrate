@@ -1,0 +1,117 @@
+{
+ "case_id": "case_171",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 18
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_67": null,
+    "ad_68": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1151",
+    "requirement": "The shipped creative must use weekend retailer availability multipack video."
+   },
+   {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1151",
+    "requirement": "The shipped creative must use weekend retailer availability multipack video."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_67": {
+    "ad_id": "ad_67",
+    "scope_id": "scope_1151",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_68": {
+    "ad_id": "ad_68",
+    "scope_id": "scope_1151",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 145.0,
+  "excluded": [
+   [
+    "ad_67",
+    "scope_1151",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_68",
+    "scope_1151",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_171",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "145",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1151\"},\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":21,\"denominator\":420}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1151\"},\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":21,\"denominator\":350}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_171\",\"detail\":\"Lower cost per fulfilled featured multipack order. The budget is $145 and the evidence cutoff is Dec 18.\"},{\"source_id\":\"scope_1151\",\"detail\":\"Eligible placement in Greater London. Spend cap $145.\"},{\"source_id\":\"outcome-report_4325\",\"detail\":\"Greater London qualifying outcome report for ad_67: 119 confirmed.\"},{\"source_id\":\"secondary-report_2113\",\"detail\":\"Stock related cancellation rate was 21 of 420 over 3 days.\"},{\"source_id\":\"outcome-report_4327\",\"detail\":\"Greater London qualifying outcome report for ad_68: 119 confirmed.\"},{\"source_id\":\"secondary-report_2114\",\"detail\":\"Stock related cancellation rate was 21 of 350 over 3 days.\"},{\"source_id\":\"delivery_2058\",\"detail\":\"ad_67 ran in Greater London on Dec 4. $546.98 spent, 41,100 impressions, 1,745 clicks.\"},{\"source_id\":\"ad_67\",\"detail\":\"Red Bull ad ad_67. Copy: “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” CTA: “Learn more”. Linked video: festive-plans-1-1141689365129194.mp4.\"},{\"source_id\":\"delivery_2059\",\"detail\":\"ad_68 ran in Greater London on Dec 4. $546.98 spent, 40,784 impressions, 1,469 clicks.\"},{\"source_id\":\"ad_68\",\"detail\":\"Red Bull ad ad_68. Copy: “Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.” CTA: “Learn more”. Linked video: festive-plans-2-4732549503647523.mp4.\"},{\"source_id\":\"scope_1152\",\"detail\":\"West Midlands is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4329\",\"detail\":\"West Midlands qualifying outcome report for ad_70: 161 confirmed.\"},{\"source_id\":\"secondary-report_2115\",\"detail\":\"Stock related cancellation rate was 49 of 847 over 3 days.\"},{\"source_id\":\"delivery_2060\",\"detail\":\"ad_70 ran in West Midlands on Nov 20. $649.53 spent, 60,491 impressions, 4,209 clicks.\"},{\"source_id\":\"ad_70\",\"detail\":\"Red Bull ad ad_70. Copy: “A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull” CTA: “Learn more”. Linked video: festive-plans-2-4732549503647523.mp4.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_67 in Greater London cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_68 in Greater London cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $145 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

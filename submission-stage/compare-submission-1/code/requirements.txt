@@ -1,0 +1,2 @@
+# No third-party packages are required: the agent uses the Python standard library only.
+# Video creatives are sampled with the ffmpeg command line tool (install it separately if needed).

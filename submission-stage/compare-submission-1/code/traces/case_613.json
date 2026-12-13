@@ -1,0 +1,78 @@
+{
+ "case_id": "case_613",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "credit_claim": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_180",
+    "scope": {
+     "scope_id": "scope_225"
+    },
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_113",
+    "scope_225",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_613",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_180\",\"scope\":{\"scope_id\":\"scope_225\"},\"allocation_usd\":145.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_180\",\"scope\":{\"scope_id\":\"scope_225\"},\"spend_usd\":783.37,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":84,\"denominator\":896}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_225\"},\"spend_usd\":783.37,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":77,\"denominator\":875}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_613\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"an opening line added to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_113) produced 77 verified first published working projects on $783.37 at $10.17 each; Post publish verification failure rate 8.80% (77 of 875), within the 10% limit. arm_02 (ad_180) produced 175 verified first published working projects on $783.37 at $4.48 each; Post publish verification failure rate 9.38% (84 of 896), within the 10% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_613\",\"detail\":\"Lower cost per verified first published working project. The budget is $145 and the evidence cutoff is Feb 7.\"},{\"source_id\":\"scope_225\",\"detail\":\"Eligible placement in Northeast. Spend cap $145.\"},{\"source_id\":\"outcome-report_1400\",\"detail\":\"Northeast qualifying outcome report for ad_113: 77 confirmed.\"},{\"source_id\":\"secondary-report_767\",\"detail\":\"Post publish verification failure rate was 77 of 875 over 3 days.\"},{\"source_id\":\"outcome-report_1402\",\"detail\":\"Northeast qualifying outcome report for ad_180: 175 confirmed.\"},{\"source_id\":\"secondary-report_768\",\"detail\":\"Post publish verification failure rate was 84 of 896 over 3 days.\"},{\"source_id\":\"delivery_672\",\"detail\":\"ad_113 ran in Northeast on Dec 11. $783.37 spent, 86,718 impressions, 2,918 clicks.\"},{\"source_id\":\"ad_113\",\"detail\":\"Lovable ad ad_113. Copy: “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"delivery_673\",\"detail\":\"ad_180 ran in Northeast on Dec 11. $783.37 spent, 86,718 impressions, 3,817 clicks.\"},{\"source_id\":\"ad_180\",\"detail\":\"Lovable ad ad_180. Copy: “Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.” CTA: “Learn More”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"scope_226\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1404\",\"detail\":\"West Coast qualifying outcome report for ad_114: 210 confirmed.\"},{\"source_id\":\"secondary-report_769\",\"detail\":\"Post publish verification failure rate was 70 of 812 over 3 days.\"},{\"source_id\":\"delivery_674\",\"detail\":\"ad_114 ran in West Coast on Dec 11. $665.84 spent, 61,799 impressions, 2,671 clicks.\"},{\"source_id\":\"ad_114\",\"detail\":\"Lovable ad ad_114. Copy: “Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"ab-test_613\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "Fund ad_180 in Northeast with $145: $4.48 per verified first published working project, 9.38% post publish verification failure rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_113 in Northeast. ab-test_613 varied only an opening line added to the existing ad copy and held the rest fixed, so the difference between its arms can be credited to that edit."
+ }
+}

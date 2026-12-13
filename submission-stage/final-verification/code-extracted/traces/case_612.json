@@ -1,0 +1,119 @@
+{
+ "case_id": "case_612",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_196": null,
+    "ad_197": null
+   }
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_196",
+    "scope_id": "scope_1371",
+    "requirement": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen."
+   },
+   {
+    "ad_id": "ad_197",
+    "scope_id": "scope_1371",
+    "requirement": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_196": {
+    "ad_id": "ad_196",
+    "scope_id": "scope_1371",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_197": {
+    "ad_id": "ad_197",
+    "scope_id": "scope_1371",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 145.0,
+  "excluded": [
+   [
+    "ad_196",
+    "scope_1371",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_197",
+    "scope_1371",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_612",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "145",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_196\",\"scope\":{\"scope_id\":\"scope_1371\"},\"spend_usd\":599.76,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":31.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":340}},{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1371\"},\"spend_usd\":599.76,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":23.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":372}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_612\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"the traffic handoff also reports a CTA difference\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_197) produced 26 outcomes on $599.76 at $23.07 each; Number transfer failure rate 6.45% (24 of 372), within the 10% limit. arm_02 (ad_196) produced 19 outcomes on $599.76 at $31.57 each; Number transfer failure rate 7.35% (25 of 340), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_196 as it runs today\",\"B: ad_196 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per four distinct lines active and ports complete is lower and its Number transfer failure rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":145.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_612\",\"detail\":\"Lower cost per four distinct lines active and ports complete. The budget is $145 and the evidence cutoff is Mar 13.\"},{\"source_id\":\"scope_1371\",\"detail\":\"Eligible placement in Dallas–Fort Worth. Spend cap $145.\"},{\"source_id\":\"outcome-report_5228\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_196: 19 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2371\",\"detail\":\"Number transfer failure rate was 25 of 340 over 3 days.\"},{\"source_id\":\"ad-limit_801\",\"detail\":\"Ad limit for ad_196 in Dallas–Fort Worth (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5229\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_197: 26 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2372\",\"detail\":\"Number transfer failure rate was 24 of 372 over 3 days.\"},{\"source_id\":\"ad-limit_802\",\"detail\":\"Ad limit for ad_197 in Dallas–Fort Worth (in force at the cutoff): $145. Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_2360\",\"detail\":\"ad_196 ran in Dallas–Fort Worth on Jul 13. $599.76 spent, 50,368 impressions, 1,194 clicks.\"},{\"source_id\":\"video-segment_540\",\"detail\":\"ad_196 played 00:01.7–00:02.9 in delivery_2360: 11,585 playbacks at the segment start, 35 CTA clicks.\"},{\"source_id\":\"video-segment_541\",\"detail\":\"ad_196 played 00:02.9–00:04.3 in delivery_2360: 9,152 playbacks at the segment start, 59 CTA clicks.\"},{\"source_id\":\"video-segment_542\",\"detail\":\"ad_196 played 00:04.3–00:05.4 in delivery_2360: 7,182 playbacks at the segment start, 47 CTA clicks.\"},{\"source_id\":\"ad_196\",\"detail\":\"AT&T ad ad_196. Copy: “Check which of your household’s unlocked phones qualify before transferring four lines.” CTA: “Learn More”. Linked video: bring-your-phone-video-1001434886017838.mp4.\"},{\"source_id\":\"delivery_2361\",\"detail\":\"ad_197 ran in Dallas–Fort Worth on Jul 13. $599.76 spent, 54,460 impressions, 1,336 clicks.\"},{\"source_id\":\"video-segment_537\",\"detail\":\"ad_197 played 00:07.2–00:08.6 in delivery_2361: 12,526 playbacks at the segment start, 40 CTA clicks.\"},{\"source_id\":\"video-segment_538\",\"detail\":\"ad_197 played 00:08.6–00:10.3 in delivery_2361: 9,895 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"video-segment_539\",\"detail\":\"ad_197 played 00:10.3–00:11.6 in delivery_2361: 7,766 playbacks at the segment start, 53 CTA clicks.\"},{\"source_id\":\"ad_197\",\"detail\":\"AT&T ad ad_197. Copy: “Check which of your household’s unlocked phones qualify before transferring four lines.” CTA: “Shop Now”. Linked video: bring-your-phone-video-1001434886017838.mp4.\"},{\"source_id\":\"scope_1372\",\"detail\":\"Houston is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4960\",\"detail\":\"Houston qualifying outcome report for ad_151: 45 confirmed.\"},{\"source_id\":\"secondary-report_2373\",\"detail\":\"Number transfer failure rate was 27 of 369 over 3 days.\"},{\"source_id\":\"delivery_2362\",\"detail\":\"ad_151 ran in Houston on Jul 12. $327.60 spent, 24,858 impressions, 1,456 clicks.\"},{\"source_id\":\"ad_151\",\"detail\":\"AT&T ad ad_151. Copy: “Check all four devices before you start switching your household.\\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.” CTA: “Shop Now”. Linked image: bring-your-phone-still-1448495016928983.jpg.\"},{\"source_id\":\"ab-test_612\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_196 in Dallas–Fort Worth cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_197 in Dallas–Fort Worth cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $145 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

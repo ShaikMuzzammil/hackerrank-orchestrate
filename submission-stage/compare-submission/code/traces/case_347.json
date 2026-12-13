@@ -1,0 +1,86 @@
+{
+ "case_id": "case_347",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 19
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "credit_claim": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_155",
+    "scope": {
+     "scope_id": "scope_158"
+    },
+    "allocation_usd": 155.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_37",
+    "scope_158",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_347",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"allocation_usd\":155.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":515}},{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":399}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_347\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"an opening line added to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_37) produced 66 first completed eligible trade in estimates on $475.92 at $7.21 each; Invalid estimate rate 7.02% (28 of 399), within the 8% limit. arm_02 (ad_155) produced 150 first completed eligible trade in estimates on $475.92 at $3.17 each; Invalid estimate rate 6.80% (35 of 515), within the 8% limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_347\",\"detail\":\"Lower cost per first completed eligible trade in estimate. The budget is $155 and the evidence cutoff is Nov 7.\"},{\"source_id\":\"scope_158\",\"detail\":\"Eligible placement in California. Spend cap $155.\"},{\"source_id\":\"outcome-report_1196\",\"detail\":\"California qualifying outcome report for ad_37: 66 confirmed.\"},{\"source_id\":\"secondary-report_661\",\"detail\":\"Invalid estimate rate was 28 of 399 over 3 days.\"},{\"source_id\":\"outcome-report_1198\",\"detail\":\"California qualifying outcome report for ad_155: 150 confirmed.\"},{\"source_id\":\"secondary-report_662\",\"detail\":\"Invalid estimate rate was 35 of 515 over 3 days.\"},{\"source_id\":\"delivery_570\",\"detail\":\"ad_37 ran in California on Oct 20. $475.92 spent, 39,889 impressions, 1,257 clicks.\"},{\"source_id\":\"ad_37\",\"detail\":\"Apple ad ad_37. Copy: “Save on a new iPhone 18 Pro by trading in your Android phone.” CTA: “Check trade-in value”. Linked image: android-trade-in-1059952120380116.jpg.\"},{\"source_id\":\"delivery_571\",\"detail\":\"ad_155 ran in California on Oct 20. $475.92 spent, 39,889 impressions, 1,506 clicks.\"},{\"source_id\":\"ad_155\",\"detail\":\"Apple ad ad_155. Copy: “Check whether your Android model qualifies before starting an estimate.\\nSave on a new iPhone 18 Pro by trading in your Android phone.” CTA: “Learn More”. Linked image: android-trade-in-1059952120380116.jpg.\"},{\"source_id\":\"scope_159\",\"detail\":\"New York is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_1200\",\"detail\":\"New York qualifying outcome report for ad_38: 180 confirmed.\"},{\"source_id\":\"secondary-report_663\",\"detail\":\"Invalid estimate rate was 36 of 522 over 3 days.\"},{\"source_id\":\"delivery_572\",\"detail\":\"ad_38 ran in New York on Oct 20. $404.52 spent, 31,506 impressions, 2,340 clicks.\"},{\"source_id\":\"ad_38\",\"detail\":\"Apple ad ad_38. Copy: “Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.” CTA: “Shop Now”. Linked image: iphone-trade-in-1446205074020714.jpg.\"},{\"source_id\":\"ab-test_347\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "Fund ad_155 in California with $155: $3.17 per first completed eligible trade in estimate, 6.80% invalid estimate rate against the 8% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_37 in California. ab-test_347 varied only an opening line added to the existing ad copy and held the rest fixed, so the difference between its arms can be credited to that edit."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "case_id": "case_352",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "test_feasibility",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "test_feasibility",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": {
+   "media_per_arm_usd": 32.0
+  },
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "test_feasibility": true
+  },
+  "test_slots": [
+   {
+    "media_per_arm_usd": 32.0
+   }
+  ],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_299"
+    },
+    "allocation_usd": 69.0
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_300"
+    },
+    "allocation_usd": 75.0
+   }
+  ],
+  "unallocated_budget_usd": 71.0,
+  "excluded": [
+   [
+    "ad_29",
+    "scope_299",
+    "secondary metric misses the limit"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_352",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_299\"},\"allocation_usd\":69.0},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_300\"},\"allocation_usd\":75.0}]",
+  "unallocated_budget_usd": "71",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_299\"},\"spend_usd\":93.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":53}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_300\"},\"spend_usd\":93.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":51}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_299\"},\"spend_usd\":93.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":13.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":8,\"denominator\":61}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_29\",\"element\":\"creative\",\"proposed_change\":\"Build the B arm with a revised creative; keep the audience, placement, offer unchanged.\",\"reason\":\"The request asks for a test of the creative, so only that element should differ between the arms.\",\"source_id\":\"ad_29\",\"reference\":\"Current copy: “Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch”\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_29 with the current creative\",\"B: ad_29 with the single proposed edit\"],\"varied\":[\"creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per four distinct lines active and ports complete is lower and its Number transfer failure rate stays within the 10% limit; otherwise keep A.\",\"estimated_cost_usd\":64.0,\"available_for_test_usd\":71.0,\"fits_budget\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_352\",\"detail\":\"Lower cost per four distinct lines active and ports complete. The budget is $215 and the evidence cutoff is Mar 11.\"},{\"source_id\":\"scope_299\",\"detail\":\"Eligible placement in Dallas–Fort Worth. Spend cap $114.\"},{\"source_id\":\"outcome-report_1535\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_28: 26 confirmed.\"},{\"source_id\":\"secondary-report_837\",\"detail\":\"Number transfer failure rate was 4 of 53 over 8 days.\"},{\"source_id\":\"ad-limit_28\",\"detail\":\"Ad limit for ad_28 in Dallas–Fort Worth (in force at the cutoff): $69. Signed placement clearance for the current rollout.\"},{\"source_id\":\"outcome-report_1539\",\"detail\":\"Dallas–Fort Worth qualifying outcome report for ad_29: 33 confirmed.\"},{\"source_id\":\"secondary-report_839\",\"detail\":\"Number transfer failure rate was 8 of 61 over 8 days.\"},{\"source_id\":\"scope_300\",\"detail\":\"Eligible placement in Houston. Spend cap $75.\"},{\"source_id\":\"outcome-report_1537\",\"detail\":\"Houston qualifying outcome report for ad_29: 21 confirmed.\"},{\"source_id\":\"secondary-report_838\",\"detail\":\"Number transfer failure rate was 4 of 51 over 8 days.\"},{\"source_id\":\"delivery_768\",\"detail\":\"ad_28 ran in Dallas–Fort Worth on Feb 27. $93 spent, 6,440 impressions, 194 clicks.\"},{\"source_id\":\"ad_28\",\"detail\":\"AT&T ad ad_28. Copy: “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.” CTA: “Shop Now”. Linked image: bring-your-phone-still-1448495016928983.jpg.\"},{\"source_id\":\"delivery_770\",\"detail\":\"ad_29 ran in Dallas–Fort Worth on Feb 27. $93 spent, 7,260 impressions, 272 clicks.\"},{\"source_id\":\"ad_29\",\"detail\":\"AT&T ad ad_29. Copy: “Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.” CTA: “Learn More”. Linked video: bring-your-phone-video-1001434886017838.mp4.\"},{\"source_id\":\"delivery_769\",\"detail\":\"ad_29 ran in Houston on Feb 27. $93 spent, 6,850 impressions, 233 clicks.\"}]",
+  "rationale": "Fund ad_28 in Dallas–Fort Worth with $69: $3.58 per four distinct lines active and ports complete, 7.55% number transfer failure rate against the 10% limit. The amount is bounded by its signed ad limit. Fund ad_29 in Houston with $75: $4.43 per four distinct lines active and ports complete, 7.84% number transfer failure rate against the 10% limit. The amount is bounded by the placement spend cap. Not funded: ad_29 in Dallas–Fort Worth missed the 10% number transfer failure rate limit at 13.11%. $71 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit. The proposed test costs $64 and $71 remains after the rollout allocations, so it fits the budget."
+ }
+}

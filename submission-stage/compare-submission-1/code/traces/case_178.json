@@ -1,0 +1,87 @@
+{
+ "case_id": "case_178",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 6,
+   "catalog": 30
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "allocation_usd": 120.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_46",
+    "scope_745",
+    "scope spend cap is zero"
+   ],
+   [
+    "ad_47",
+    "scope_745",
+    "scope spend cap is zero"
+   ]
+  ],
+  "blocked": [
+   [
+    "ad_47",
+    "scope_744",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_178",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"allocation_usd\":120.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"spend_usd\":320.44,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":252}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_744\"},\"spend_usd\":320.44,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":192}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_745\"},\"spend_usd\":320.44,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":568}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_745\"},\"spend_usd\":320.44,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":429}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_178\",\"detail\":\"Lower cost per unique confirmed AI factory guide download. The budget is $120 and the evidence cutoff is Aug 22.\"},{\"source_id\":\"scope_744\",\"detail\":\"Eligible placement in Northeast. Spend cap $120.\"},{\"source_id\":\"outcome-report_3055\",\"detail\":\"Northeast qualifying outcome report for ad_46: 68 confirmed.\"},{\"source_id\":\"secondary-report_1521\",\"detail\":\"Failed guide delivery rate was 12 of 252 over 3 days.\"},{\"source_id\":\"outcome-report_3057\",\"detail\":\"Northeast qualifying outcome report for ad_47: 36 confirmed.\"},{\"source_id\":\"secondary-report_1522\",\"detail\":\"Failed guide delivery rate was 12 of 192 over 3 days.\"},{\"source_id\":\"scope_745\",\"detail\":\"Eligible placement in Northeast. Spend cap $0.\"},{\"source_id\":\"outcome-report_3059\",\"detail\":\"Northeast qualifying outcome report for ad_46: 32 confirmed.\"},{\"source_id\":\"secondary-report_1523\",\"detail\":\"Failed guide delivery rate was 32 of 568 over 3 days.\"},{\"source_id\":\"outcome-report_3061\",\"detail\":\"Northeast qualifying outcome report for ad_47: 84 confirmed.\"},{\"source_id\":\"secondary-report_1524\",\"detail\":\"Failed guide delivery rate was 27 of 429 over 3 days.\"},{\"source_id\":\"delivery_1452\",\"detail\":\"ad_46 ran in Northeast on Jun 26. $320.44 spent, 36,153 impressions, 909 clicks.\"},{\"source_id\":\"ad_46\",\"detail\":\"NVIDIA ad ad_46. Copy: “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.” CTA: “Learn more”. Linked image: ai-factory-build-1713723466935127.jpg.\"},{\"source_id\":\"delivery_1453\",\"detail\":\"ad_47 ran in Northeast on Jun 26. $320.44 spent, 23,635 impressions, 733 clicks.\"},{\"source_id\":\"ad_47\",\"detail\":\"NVIDIA ad ad_47. Copy: “Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.” CTA: “Download”. Linked image: ai-factory-roi-1124811817134233.jpg.\"},{\"source_id\":\"delivery_1454\",\"detail\":\"ad_46 ran in Northeast on Jun 26. $320.44 spent, 33,062 impressions, 1,882 clicks.\"},{\"source_id\":\"delivery_1455\",\"detail\":\"ad_47 ran in Northeast on Jun 26. $320.44 spent, 28,656 impressions, 1,333 clicks.\"},{\"source_id\":\"scope_746\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3063\",\"detail\":\"West Coast qualifying outcome report for ad_46: 80 confirmed.\"},{\"source_id\":\"secondary-report_1525\",\"detail\":\"Failed guide delivery rate was 12 of 172 over 3 days.\"},{\"source_id\":\"outcome-report_3065\",\"detail\":\"West Coast qualifying outcome report for ad_47: 116 confirmed.\"},{\"source_id\":\"secondary-report_1526\",\"detail\":\"Failed guide delivery rate was 24 of 432 over 3 days.\"},{\"source_id\":\"delivery_1456\",\"detail\":\"ad_46 ran in West Coast on Jun 26. $854.48 spent, 52,765 impressions, 1,461 clicks.\"},{\"source_id\":\"delivery_1457\",\"detail\":\"ad_47 ran in West Coast on Jun 26. $605.24 spent, 47,583 impressions, 1,383 clicks.\"}]",
+  "rationale": "Fund ad_46 in Northeast with $120: $4.71 per unique confirmed AI factory guide download, 4.76% failed guide delivery rate against the 8% limit. The amount is bounded by the placement spend cap. Not funded: ad_46 in Northeast is not fundable (scope spend cap is zero); ad_47 in Northeast is not fundable (scope spend cap is zero). Left unfunded because the money ran out: ad_47 in Northeast."
+ }
+}

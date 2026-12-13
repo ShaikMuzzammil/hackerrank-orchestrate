@@ -1,0 +1,111 @@
+{
+ "case_id": "case_456",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_195": null,
+    "ad_194": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_195",
+    "scope_id": "scope_1303",
+    "requirement": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share."
+   },
+   {
+    "ad_id": "ad_194",
+    "scope_id": "scope_1303",
+    "requirement": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_195": {
+    "ad_id": "ad_195",
+    "scope_id": "scope_1303",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_194": {
+    "ad_id": "ad_194",
+    "scope_id": "scope_1303",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 160.0,
+  "excluded": [
+   [
+    "ad_195",
+    "scope_1303",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_194",
+    "scope_1303",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_456",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "160",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_195\",\"scope\":{\"scope_id\":\"scope_1303\"},\"spend_usd\":775.44,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":427}},{\"ad_variant_id\":\"ad_194\",\"scope\":{\"scope_id\":\"scope_1303\"},\"spend_usd\":775.44,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":536}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_456\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_194) produced 69 retained eligible Fold8 switcher orders on $775.44 at $11.24 each; Eligible fold8 return rate 7.46% (40 of 536), within the 10% limit. arm_02 (ad_195) produced 93 retained eligible Fold8 switcher orders on $775.44 at $8.34 each; Eligible fold8 return rate 6.56% (28 of 427), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_195 as it runs today\",\"B: ad_195 with a revised rollout-ready creative\"],\"varied\":[\"rollout-ready creative\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per retained eligible Fold8 switcher order is lower and its Eligible fold8 return rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":160.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_456\",\"detail\":\"Lower cost per retained eligible Fold8 switcher order. The budget is $160 and the evidence cutoff is Mar 26.\"},{\"source_id\":\"scope_1303\",\"detail\":\"Eligible placement in California. Spend cap $160.\"},{\"source_id\":\"outcome-report_5224\",\"detail\":\"California qualifying outcome report for ad_195: 93 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2293\",\"detail\":\"Eligible fold8 return rate was 28 of 427 over 7 days.\"},{\"source_id\":\"ad-limit_789\",\"detail\":\"Ad limit for ad_195 in California (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5225\",\"detail\":\"California qualifying outcome report for ad_194: 69 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2294\",\"detail\":\"Eligible fold8 return rate was 40 of 536 over 7 days.\"},{\"source_id\":\"ad-limit_790\",\"detail\":\"Ad limit for ad_194 in California (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_2268\",\"detail\":\"ad_195 ran in California on Mar 6. $775.44 spent, 51,646 impressions, 1,574 clicks.\"},{\"source_id\":\"video-segment_528\",\"detail\":\"ad_195 played 00:00–00:01.7 in delivery_2268: 11,879 playbacks at the segment start, 47 CTA clicks.\"},{\"source_id\":\"video-segment_529\",\"detail\":\"ad_195 played 00:01.7–00:03.7 in delivery_2268: 9,384 playbacks at the segment start, 78 CTA clicks.\"},{\"source_id\":\"video-segment_530\",\"detail\":\"ad_195 played 00:03.7–00:05.2 in delivery_2268: 7,364 playbacks at the segment start, 62 CTA clicks.\"},{\"source_id\":\"ad_195\",\"detail\":\"Samsung ad ad_195. Copy: “Explore what you can do on the Galaxy Z Fold8.” CTA: “Learn More”. Linked video: fold8-quick-share-2640137879781161.mp4.\"},{\"source_id\":\"delivery_2269\",\"detail\":\"ad_194 ran in California on Mar 6. $775.44 spent, 64,860 impressions, 1,832 clicks.\"},{\"source_id\":\"video-segment_525\",\"detail\":\"ad_194 played 00:07.8–00:09.1 in delivery_2269: 14,918 playbacks at the segment start, 54 CTA clicks.\"},{\"source_id\":\"video-segment_526\",\"detail\":\"ad_194 played 00:09.1–00:10.8 in delivery_2269: 11,785 playbacks at the segment start, 91 CTA clicks.\"},{\"source_id\":\"video-segment_527\",\"detail\":\"ad_194 played 00:10.8–00:12 in delivery_2269: 9,249 playbacks at the segment start, 73 CTA clicks.\"},{\"source_id\":\"ad_194\",\"detail\":\"Samsung ad ad_194. Copy: “Explore what you can do on the Galaxy Z Fold8.” CTA: “Learn More”. Linked video: fold8-quick-share-2640137879781161.mp4.\"},{\"source_id\":\"scope_1304\",\"detail\":\"Texas is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4769\",\"detail\":\"Texas qualifying outcome report for ad_45: 144 confirmed.\"},{\"source_id\":\"secondary-report_2295\",\"detail\":\"Eligible fold8 return rate was 64 of 824 over 7 days.\"},{\"source_id\":\"delivery_2270\",\"detail\":\"ad_45 ran in Texas on Feb 25. $753.76 spent, 51,499 impressions, 3,949 clicks.\"},{\"source_id\":\"ad_45\",\"detail\":\"Samsung ad ad_45. Copy: “Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch” CTA: “Learn More”. Linked video: fold8-quick-share-2640137879781161.mp4.\"},{\"source_id\":\"ab-test_456\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_195 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_194 in California cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $160 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

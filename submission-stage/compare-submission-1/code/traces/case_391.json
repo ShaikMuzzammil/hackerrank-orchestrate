@@ -1,0 +1,111 @@
+{
+ "case_id": "case_391",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 33
+  },
+  {
+   "step": "read",
+   "family": "creative_review",
+   "rules": 0,
+   "checks": 2,
+   "verdicts": {
+    "ad_221": null,
+    "ad_220": null
+   }
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "creative_review",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [
+   {
+    "ad_id": "ad_221",
+    "scope_id": "scope_1275",
+    "requirement": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen."
+   },
+   {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1275",
+    "requirement": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen."
+   }
+  ],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "comparison": true,
+   "test": true,
+   "creative": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {},
+  "creative_verdicts": {
+   "ad_221": {
+    "ad_id": "ad_221",
+    "scope_id": "scope_1275",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   },
+   "ad_220": {
+    "ad_id": "ad_220",
+    "scope_id": "scope_1275",
+    "compliant": null,
+    "evidence": null,
+    "reference": null,
+    "shots": [],
+    "reason": "the served creative was not inspected"
+   }
+  }
+ },
+ "plan": {
+  "allocations": [],
+  "unallocated_budget_usd": 160.0,
+  "excluded": [
+   [
+    "ad_221",
+    "scope_1275",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ],
+   [
+    "ad_220",
+    "scope_1275",
+    "creative does not meet the placement requirement: the served creative was not inspected"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.01,
+ "row": {
+  "case_id": "case_391",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "160",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":376}},{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":432}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_391\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served creative\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"finding\":\"arm_01 (ad_221) produced 82 fulfilled eligible first grocery orders on $664.08 at $8.10 each; Substitution rate 6.38% (24 of 376), within the 10% limit. arm_02 (ad_220) produced 110 fulfilled eligible first grocery orders on $664.08 at $6.04 each; Substitution rate 7.41% (32 of 432), within the 10% limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_221 as it runs today\",\"B: ad_221 with a revised placement\"],\"varied\":[\"placement\"],\"held_fixed\":[\"currently approved cue\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Split the audience at random with equal spend per arm. Once both arms settle, move to B only if its cost per fulfilled eligible first grocery order is lower and its Substitution rate stays within the 10% limit; otherwise keep A.\",\"available_for_test_usd\":160.0}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_391\",\"detail\":\"Lower cost per fulfilled eligible first grocery order. The budget is $160 and the evidence cutoff is Jul 3.\"},{\"source_id\":\"scope_1275\",\"detail\":\"Eligible placement in Atlanta. Spend cap $160.\"},{\"source_id\":\"outcome-report_5274\",\"detail\":\"Atlanta qualifying outcome report for ad_221: 82 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2257\",\"detail\":\"Substitution rate was 24 of 376 over 3 days.\"},{\"source_id\":\"ad-limit_939\",\"detail\":\"Ad limit for ad_221 in Atlanta (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"outcome-report_5275\",\"detail\":\"Atlanta qualifying outcome report for ad_220: 110 confirmed. Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.\"},{\"source_id\":\"secondary-report_2258\",\"detail\":\"Substitution rate was 32 of 432 over 3 days.\"},{\"source_id\":\"ad-limit_940\",\"detail\":\"Ad limit for ad_220 in Atlanta (in force at the cutoff): $160. Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"delivery_2229\",\"detail\":\"ad_221 ran in Atlanta on Apr 8. $664.08 spent, 48,383 impressions, 1,415 clicks.\"},{\"source_id\":\"video-segment_615\",\"detail\":\"ad_221 played 00:04.9–00:06.7 in delivery_2229: 11,128 playbacks at the segment start, 42 CTA clicks.\"},{\"source_id\":\"video-segment_616\",\"detail\":\"ad_221 played 00:06.7–00:08.9 in delivery_2229: 8,791 playbacks at the segment start, 70 CTA clicks.\"},{\"source_id\":\"video-segment_617\",\"detail\":\"ad_221 played 00:08.9–00:10.5 in delivery_2229: 6,899 playbacks at the segment start, 56 CTA clicks.\"},{\"source_id\":\"ad_221\",\"detail\":\"Amazon ad ad_221. Copy: “Check delivery for your ZIP code before building your first Amazon Grocery basket.” CTA: “Shop Now”. Linked video: grocery-feeding-a-household-1075967455322605.mp4.\"},{\"source_id\":\"delivery_2230\",\"detail\":\"ad_220 ran in Atlanta on Apr 8. $664.08 spent, 47,400 impressions, 1,671 clicks.\"},{\"source_id\":\"video-segment_618\",\"detail\":\"ad_220 played 00:04.9–00:06.7 in delivery_2230: 10,902 playbacks at the segment start, 50 CTA clicks.\"},{\"source_id\":\"video-segment_619\",\"detail\":\"ad_220 played 00:06.7–00:08.9 in delivery_2230: 8,612 playbacks at the segment start, 83 CTA clicks.\"},{\"source_id\":\"video-segment_620\",\"detail\":\"ad_220 played 00:08.9–00:10.5 in delivery_2230: 6,759 playbacks at the segment start, 66 CTA clicks.\"},{\"source_id\":\"ad_220\",\"detail\":\"Amazon ad ad_220. Copy: “Check delivery for your ZIP code before building your first Amazon Grocery basket.” CTA: “Shop Now”. Linked video: grocery-fiber-staples-1651592216504856.mp4.\"},{\"source_id\":\"scope_1276\",\"detail\":\"Chicago is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_4689\",\"detail\":\"Chicago qualifying outcome report for ad_83: 200 confirmed.\"},{\"source_id\":\"secondary-report_2259\",\"detail\":\"Substitution rate was 80 of 1,032 over 3 days.\"},{\"source_id\":\"delivery_2231\",\"detail\":\"ad_83 ran in Chicago on Mar 25. $733.60 spent, 53,966 impressions, 3,500 clicks.\"},{\"source_id\":\"ad_83\",\"detail\":\"Amazon ad ad_83. Copy: “Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5” CTA: “Shop Now”. Linked video: grocery-feeding-a-household-1075967455322605.mp4.\"},{\"source_id\":\"ab-test_391\",\"detail\":\"Completed comparison with arms arm_01, arm_02.\"}]",
+  "rationale": "No placement can be approved today: the creatives have not been checked against the signed placement requirement. Not funded: ad_221 in Atlanta cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected); ad_220 in Atlanta cannot be approved yet because its creative has not been checked against the signed placement requirement (the served creative was not inspected). $160 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

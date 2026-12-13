@@ -1,0 +1,95 @@
+{
+ "case_id": "case_289",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 6,
+   "catalog": 30
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_822"
+    },
+    "allocation_usd": 125.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_135",
+    "scope_821",
+    "scope spend cap is zero"
+   ],
+   [
+    "ad_136",
+    "scope_821",
+    "scope spend cap is zero"
+   ]
+  ],
+  "blocked": [
+   [
+    "ad_135",
+    "scope_822",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_289",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_822\"},\"allocation_usd\":125.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_822\"},\"spend_usd\":298.44,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":340}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_822\"},\"spend_usd\":298.44,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":244}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_821\"},\"spend_usd\":298.44,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.34,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":116}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_821\"},\"spend_usd\":298.44,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":336}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_289\",\"detail\":\"Lower cost per first submitted review of passing agent change. The budget is $125 and the evidence cutoff is Oct 9.\"},{\"source_id\":\"scope_821\",\"detail\":\"Eligible placement in Northeast. Spend cap $0.\"},{\"source_id\":\"outcome-report_3317\",\"detail\":\"Northeast qualifying outcome report for ad_135: 80 confirmed.\"},{\"source_id\":\"secondary-report_1645\",\"detail\":\"First exercise test failure rate was 12 of 116 over 3 days.\"},{\"source_id\":\"outcome-report_3319\",\"detail\":\"Northeast qualifying outcome report for ad_136: 48 confirmed.\"},{\"source_id\":\"secondary-report_1646\",\"detail\":\"First exercise test failure rate was 32 of 336 over 3 days.\"},{\"source_id\":\"scope_822\",\"detail\":\"Eligible placement in Northeast. Spend cap $125.\"},{\"source_id\":\"outcome-report_3321\",\"detail\":\"Northeast qualifying outcome report for ad_135: 44 confirmed.\"},{\"source_id\":\"secondary-report_1647\",\"detail\":\"First exercise test failure rate was 24 of 244 over 3 days.\"},{\"source_id\":\"outcome-report_3323\",\"detail\":\"Northeast qualifying outcome report for ad_136: 96 confirmed.\"},{\"source_id\":\"secondary-report_1648\",\"detail\":\"First exercise test failure rate was 32 of 340 over 3 days.\"},{\"source_id\":\"delivery_1576\",\"detail\":\"ad_135 ran in Northeast on Mar 29. $298.44 spent, 22,091 impressions, 364 clicks.\"},{\"source_id\":\"ad_135\",\"detail\":\"Cursor ad ad_135. Copy: “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.” CTA: “Open the starter exercise”. Linked video: review-agent-work-faster-1594766782215046.mp4.\"},{\"source_id\":\"delivery_1577\",\"detail\":\"ad_136 ran in Northeast on Mar 29. $298.44 spent, 32,064 impressions, 848 clicks.\"},{\"source_id\":\"ad_136\",\"detail\":\"Cursor ad ad_136. Copy: “Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.” CTA: “Sign Up”. Linked video: demo-first-review-1533986461599660.mp4.\"},{\"source_id\":\"delivery_1578\",\"detail\":\"ad_135 ran in Northeast on Mar 29. $298.44 spent, 23,404 impressions, 876 clicks.\"},{\"source_id\":\"delivery_1579\",\"detail\":\"ad_136 ran in Northeast on Mar 29. $298.44 spent, 24,800 impressions, 936 clicks.\"},{\"source_id\":\"scope_823\",\"detail\":\"West Coast is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_3325\",\"detail\":\"West Coast qualifying outcome report for ad_135: 92 confirmed.\"},{\"source_id\":\"secondary-report_1649\",\"detail\":\"First exercise test failure rate was 28 of 296 over 3 days.\"},{\"source_id\":\"outcome-report_3327\",\"detail\":\"West Coast qualifying outcome report for ad_136: 128 confirmed.\"},{\"source_id\":\"secondary-report_1650\",\"detail\":\"First exercise test failure rate was 16 of 192 over 3 days.\"},{\"source_id\":\"delivery_1580\",\"detail\":\"ad_135 ran in West Coast on Mar 29. $795.84 spent, 41,086 impressions, 1,036 clicks.\"},{\"source_id\":\"delivery_1581\",\"detail\":\"ad_136 ran in West Coast on Mar 29. $563.72 spent, 29,735 impressions, 936 clicks.\"}]",
+  "rationale": "Fund ad_136 in Northeast with $125: $3.11 per first submitted review of passing agent change, 9.41% first exercise test failure rate against the 12% limit. The amount is bounded by the placement spend cap. Not funded: ad_135 in Northeast is not fundable (scope spend cap is zero); ad_136 in Northeast is not fundable (scope spend cap is zero). Left unfunded because the money ran out: ad_135 in Northeast."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

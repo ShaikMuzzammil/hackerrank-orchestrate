@@ -1,0 +1,78 @@
+{
+ "case_id": "case_548",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {
+   "funnel_gap": true
+  },
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_609"
+    },
+    "allocation_usd": 145.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_114",
+    "scope_609",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_548",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_609\"},\"allocation_usd\":145.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_609\"},\"spend_usd\":638.8,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":480}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_609\"},\"spend_usd\":638.8,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":70,\"denominator\":1000}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_548\",\"detail\":\"Lower cost per verified first published working project. The budget is $145 and the evidence cutoff is Feb 6.\"},{\"source_id\":\"scope_609\",\"detail\":\"Eligible placement in Northeast. no scope spend cap.\"},{\"source_id\":\"outcome-report_2604\",\"detail\":\"Northeast qualifying outcome report for ad_113: 180 confirmed.\"},{\"source_id\":\"secondary-report_1311\",\"detail\":\"Post publish verification failure rate was 35 of 480 over 3 days.\"},{\"source_id\":\"outcome-report_2606\",\"detail\":\"Northeast qualifying outcome report for ad_114: 120 confirmed.\"},{\"source_id\":\"secondary-report_1312\",\"detail\":\"Post publish verification failure rate was 70 of 1,000 over 3 days.\"},{\"source_id\":\"delivery_1242\",\"detail\":\"ad_113 ran in Northeast on Jan 26. $638.80 spent, 37,995 impressions, 1,149 clicks.\"},{\"source_id\":\"ad_113\",\"detail\":\"Lovable ad ad_113. Copy: “Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"delivery_1243\",\"detail\":\"ad_114 ran in Northeast on Jan 26. $638.80 spent, 49,720 impressions, 2,520 clicks.\"},{\"source_id\":\"ad_114\",\"detail\":\"Lovable ad ad_114. Copy: “Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.” CTA: “”. Linked video: tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"scope_610\",\"detail\":\"Singapore is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2609\",\"detail\":\"Singapore qualifying outcome report for ad_113: 230 confirmed.\"},{\"source_id\":\"secondary-report_1313\",\"detail\":\"Post publish verification failure rate was 90 of 1,188 over 3 days.\"},{\"source_id\":\"delivery_1244\",\"detail\":\"ad_113 ran in Singapore on Jan 26. $638.80 spent, 58,533 impressions, 2,800 clicks.\"}]",
+  "rationale": "Fund ad_113 in Northeast with $145: $3.55 per verified first published working project, 7.29% post publish verification failure rate against the 10% limit. Left unfunded because the money ran out: ad_114 in Northeast. For ad_113 in Northeast, 480 starter project created were recorded before verification, but 180 verified first published working projects survived the signed review, a gap of 300. The earlier step is counted before the review, so it includes cases that did not end as qualifying outcomes."
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "case_id": "case_477",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 20
+  },
+  {
+   "step": "read",
+   "family": "blocks",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  },
+  {
+   "step": "resume_finalize",
+   "citations_restored": 0
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "blocks",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope": {
+     "scope_id": "scope_568"
+    },
+    "allocation_usd": 116.0
+   }
+  ],
+  "unallocated_budget_usd": 14.0,
+  "excluded": [],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_477",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_568\"},\"allocation_usd\":116.0}]",
+  "unallocated_budget_usd": "14",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_568\"},\"spend_usd\":1183.49,\"qualifying_outcomes\":253,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":99,\"denominator\":1254},\"reservation_usd\":57.0,\"projected_outcomes\":12},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_568\"},\"spend_usd\":1183.49,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":18,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":770},\"reservation_usd\":116.0,\"projected_outcomes\":18}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_477\",\"detail\":\"Maximize confirmed results for first fulfilled attributed app order. The budget is $130 and the evidence cutoff is Jun 4.\"},{\"source_id\":\"scope_568\",\"detail\":\"Eligible placement in Seattle. no scope spend cap.\"},{\"source_id\":\"outcome-report_2462\",\"detail\":\"Seattle qualifying outcome report for ad_13: 253 confirmed.\"},{\"source_id\":\"secondary-report_1247\",\"detail\":\"Seven day uninstall rate was 99 of 1,254 over 7 days.\"},{\"source_id\":\"ad-limit_721\",\"detail\":\"Ad limit for ad_13 in Seattle (in force at the cutoff): $57. Signed indivisible booking for the next flight: $57 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\"},{\"source_id\":\"outcome-report_2464\",\"detail\":\"Seattle qualifying outcome report for ad_12: 187 confirmed.\"},{\"source_id\":\"secondary-report_1248\",\"detail\":\"Seven day uninstall rate was 55 of 770 over 7 days.\"},{\"source_id\":\"ad-limit_719\",\"detail\":\"Ad limit for ad_12 in Seattle (in force at the cutoff): $116. Signed indivisible booking for the next flight: $116 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\"},{\"source_id\":\"delivery_1178\",\"detail\":\"ad_13 ran in Seattle on May 22. $1,183.49 spent, 79,243 impressions, 3,149 clicks.\"},{\"source_id\":\"ad_13\",\"detail\":\"Starbucks ad ad_13. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked video: scheduled-pickup-1094349916323568.mp4.\"},{\"source_id\":\"delivery_1179\",\"detail\":\"ad_12 ran in Seattle on May 22. $1,183.49 spent, 86,355 impressions, 4,379 clicks.\"},{\"source_id\":\"ad_12\",\"detail\":\"Starbucks ad ad_12. Copy: “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” CTA: “Install Now”. Linked image: .\"},{\"source_id\":\"scope_569\",\"detail\":\"Vancouver is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2467\",\"detail\":\"Vancouver qualifying outcome report for ad_13: 308 confirmed.\"},{\"source_id\":\"secondary-report_1249\",\"detail\":\"Seven day uninstall rate was 66 of 968 over 7 days.\"},{\"source_id\":\"delivery_1180\",\"detail\":\"ad_13 ran in Vancouver on May 22. $1,183.49 spent, 105,281 impressions, 4,499 clicks.\"}]",
+  "rationale": "Projected whole outcomes for each reservation: ad_13 projects 12 outcomes at its $57 block price; ad_12 projects 18 outcomes at its $116 block price. Book the ad_12 block in Seattle for $116 because it gives the best result of the reservations that pass the 10% seven day uninstall rate limit. $14 stays unallocated because the request allows no partial booking."
+ },
+ "resume_finalization": {
+  "required_citations_restored": 0,
+  "source": "saved per-case result plus deterministic evidence catalog"
+ }
+}

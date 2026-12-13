@@ -1,0 +1,76 @@
+{
+ "case_id": "case_315",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 14
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": 9,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_487"
+    },
+    "allocation_usd": 150.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [],
+  "blocked": [
+   [
+    "ad_118",
+    "scope_487",
+    "budget exhausted"
+   ]
+  ]
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_315",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_487\"},\"allocation_usd\":150.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_487\"},\"spend_usd\":85.12,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":2,\"denominator\":28}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_487\"},\"spend_usd\":85.12,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":50}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_315\",\"detail\":\"Lower cost per retained eligible Soundgear Clips order. The budget is $150 and the evidence cutoff is Jul 14.\"},{\"source_id\":\"scope_487\",\"detail\":\"Eligible placement in California. Spend cap $150.\"},{\"source_id\":\"outcome-report_2189\",\"detail\":\"California qualifying outcome report for ad_117: 20 confirmed. Final unique qualifying outcomes after reconciliation.\"},{\"source_id\":\"secondary-report_1125\",\"detail\":\"Eligible soundgear clips return rate was 2 of 28 over 7 days.\"},{\"source_id\":\"outcome-report_2187\",\"detail\":\"California qualifying outcome report for ad_118: 11 confirmed.\"},{\"source_id\":\"secondary-report_1126\",\"detail\":\"Eligible soundgear clips return rate was 4 of 50 over 7 days.\"},{\"source_id\":\"ad-limit_103\",\"detail\":\"Ad limit for ad_118 in California (in force at the cutoff): $75. Current approved ceiling for this delivery line.\"},{\"source_id\":\"delivery_1056\",\"detail\":\"ad_117 ran in California on Jul 3. $85.12 spent, 5,042 impressions, 126 clicks.\"},{\"source_id\":\"ad_117\",\"detail\":\"JBL ad ad_117. Copy: “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” CTA: “Shop now”. Linked video: soundgear-sisters-getaway-1148597707925628.mp4.\"},{\"source_id\":\"delivery_1057\",\"detail\":\"ad_118 ran in California on Jul 3. $85.12 spent, 6,455 impressions, 197 clicks.\"},{\"source_id\":\"ad_118\",\"detail\":\"JBL ad ad_118. Copy: “Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.” CTA: “Shop now”. Linked video: soundgear-sisters-training-1022795287549995.mp4.\"}]",
+  "rationale": "Fund ad_117 in California with $150: $4.26 per retained eligible Soundgear Clips order, 7.14% eligible soundgear clips return rate against the 10% limit. The amount is bounded by the placement spend cap. Left unfunded because the money ran out: ad_118 in California."
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "case_id": "case_290",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 2,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_825"
+    },
+    "allocation_usd": 80.0
+   }
+  ],
+  "unallocated_budget_usd": 80.0,
+  "excluded": [
+   [
+    "ad_127",
+    "scope_824",
+    "ad limit is zero"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_290",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"allocation_usd\":80.0}]",
+  "unallocated_budget_usd": "80",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"spend_usd\":1167.48,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":88,\"denominator\":1160}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_824\"},\"spend_usd\":1167.48,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":423}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_290\",\"detail\":\"Lower cost per retained order with featured Creme Bar. The budget is $160 and the evidence cutoff is May 6.\"},{\"source_id\":\"scope_824\",\"detail\":\"Eligible placement in Northeast. Spend cap $160.\"},{\"source_id\":\"outcome-report_3329\",\"detail\":\"Northeast qualifying outcome report for ad_127: 216 confirmed.\"},{\"source_id\":\"secondary-report_1651\",\"detail\":\"Featured bar substitution rate was 27 of 423 over 3 days.\"},{\"source_id\":\"ad-limit_253\",\"detail\":\"Ad limit for ad_127 in Northeast (in force at the cutoff): $0. Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred.\"},{\"source_id\":\"scope_825\",\"detail\":\"Eligible placement in Midwest. Spend cap $160.\"},{\"source_id\":\"outcome-report_3331\",\"detail\":\"Midwest qualifying outcome report for ad_128: 162 confirmed.\"},{\"source_id\":\"secondary-report_1652\",\"detail\":\"Featured bar substitution rate was 88 of 1,160 over 3 days.\"},{\"source_id\":\"ad-limit_255\",\"detail\":\"Ad limit for ad_128 in Midwest (in force at the cutoff): $80. Approved local backup capacity.\"},{\"source_id\":\"delivery_1582\",\"detail\":\"ad_127 ran in Northeast on Apr 20. $1,167.48 spent, 77,409 impressions, 1,627 clicks.\"},{\"source_id\":\"ad_127\",\"detail\":\"Hershey’s ad ad_127. Copy: “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.” CTA: “Shop Now”. Linked video: creme-bars-15s-1419606686685883.mp4.\"},{\"source_id\":\"delivery_1583\",\"detail\":\"ad_128 ran in Midwest on Apr 20. $1,167.48 spent, 92,634 impressions, 2,629 clicks.\"},{\"source_id\":\"ad_128\",\"detail\":\"Hershey’s ad ad_128. Copy: “Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.” CTA: “Shop Now”. Linked video: creme-bars-6s-1071196952278470.mp4.\"}]",
+  "rationale": "Fund ad_128 in Midwest with $80: $7.21 per retained order with featured Creme Bar, 7.59% featured bar substitution rate against the 10% limit. The amount is bounded by its signed ad limit. Not funded: ad_127 in Northeast is not fundable (ad limit is zero). $80 stays unallocated because no remaining placement has confirmed evidence inside the secondary limit."
+ }
+}

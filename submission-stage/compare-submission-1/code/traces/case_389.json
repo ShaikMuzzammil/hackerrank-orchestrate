@@ -1,0 +1,76 @@
+{
+ "case_id": "case_389",
+ "mode": "offline",
+ "steps": [
+  {
+   "step": "gather",
+   "placements": 3,
+   "catalog": 17
+  },
+  {
+   "step": "read",
+   "family": "standard",
+   "rules": 0,
+   "checks": 0,
+   "verdicts": {}
+  }
+ ],
+ "notes": [],
+ "directive": {
+  "family": "standard",
+  "goal_summary": "",
+  "rules": [],
+  "min_confirmed_outcomes": null,
+  "per_ad_value": {},
+  "shared_caps": [],
+  "focus_ads": [],
+  "focus_regions": [],
+  "excluded_ads": [],
+  "blocks": [],
+  "fixed_options": [],
+  "worst_case": null,
+  "test_slot": null,
+  "creative_checks": [],
+  "crop": null,
+  "conditional_followup": null,
+  "peer_reference": null,
+  "describe_ads": [],
+  "asks": {},
+  "test_slots": [],
+  "slot_rule": null,
+  "extra_audits": [],
+  "per_market_limit": null,
+  "worst_cases": {}
+ },
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_527"
+    },
+    "allocation_usd": 130.0
+   }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "excluded": [
+   [
+    "ad_55",
+    "scope_527",
+    "secondary metric misses the limit"
+   ]
+  ],
+  "blocked": []
+ },
+ "seconds": 0.0,
+ "row": {
+  "case_id": "case_389",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"allocation_usd\":130.0}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":75.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":80}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":72.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75.0,\"meets_limit\":false,\"numerator\":72,\"denominator\":100}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_389\",\"detail\":\"Lower cost per attended qualified token spend demo. The budget is $130 and the evidence cutoff is Jan 15.\"},{\"source_id\":\"scope_527\",\"detail\":\"Eligible placement in Northeast. Spend cap $130.\"},{\"source_id\":\"outcome-report_2327\",\"detail\":\"Northeast qualifying outcome report for ad_54: 45 confirmed. Signed review replacing the cumulative snapshot. Exclusions include duplicate company, unsupported provider, or demo no-show.\"},{\"source_id\":\"secondary-report_2509\",\"detail\":\"Target company share of booked demos was 60 of 80 over 7 days.\"},{\"source_id\":\"outcome-report_2326\",\"detail\":\"Northeast qualifying outcome report for ad_55: 57 confirmed.\"},{\"source_id\":\"secondary-report_2510\",\"detail\":\"Target company share of booked demos was 72 of 100 over 7 days.\"},{\"source_id\":\"delivery_1116\",\"detail\":\"ad_54 ran in Northeast on Jan 1. $187.77 spent, 13,352 impressions, 381 clicks.\"},{\"source_id\":\"ad_54\",\"detail\":\"Ramp ad ad_54. Copy: “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.” CTA: “Learn More”. Linked image: ai-cost-ownership-2699190287187759.jpg.\"},{\"source_id\":\"delivery_1117\",\"detail\":\"ad_55 ran in Northeast on Jan 1. $187.77 spent, 15,121 impressions, 402 clicks.\"},{\"source_id\":\"ad_55\",\"detail\":\"Ramp ad ad_55. Copy: “Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.” CTA: “Request a demo”. Linked image: ai-spend-visibility-29895819873336825.jpg.\"},{\"source_id\":\"scope_528\",\"detail\":\"Singapore is not an eligible placement for this request.\"},{\"source_id\":\"outcome-report_2329\",\"detail\":\"Singapore qualifying outcome report for ad_54: 90 confirmed.\"},{\"source_id\":\"delivery_1118\",\"detail\":\"ad_54 ran in Singapore on Jan 1. $187.77 spent, 14,583 impressions, 369 clicks.\"}]",
+  "rationale": "Fund ad_54 in Northeast with $130: $4.17 per attended qualified token spend demo, 75.00% target company share of booked demos against the 75% limit. The amount is bounded by the placement spend cap. Not funded: ad_55 in Northeast missed the 75% target company share of booked demos limit at 72.00%."
+ }
+}
